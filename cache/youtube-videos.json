@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-11-24T18:00:36Z",
-  "fetchedAt": "2026-11-29T00:40:31.447Z",
+  "lastModified": "2026-11-29T18:00:29Z",
+  "fetchedAt": "2026-11-30T01:22:58.842Z",
   "complete": true,
   "videos": [
+    {
+      "id": "WR7kPTTuURM",
+      "title": "Blätterabendaufzeichnung - PC Xtreme - Teil 3",
+      "description": "00:00:00 - Intro\n00:05:00 - Vorgespräch\n00:14:30 - Blätterabend",
+      "duration": "PT2H5M10S",
+      "durationSeconds": 7510,
+      "publishedAt": "2026-11-29T18:00:29Z"
+    },
     {
       "id": "vHcgJGRhNt8",
       "title": "Labyrinth [re.play - #7] Dead End im Labyrinth [German/Deutsch]",
