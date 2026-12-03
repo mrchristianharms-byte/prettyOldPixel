@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-02T15:39:19.314Z",
-  "lastModified": "2026-12-02T15:39:19.314Z",
+  "fetchedAt": "2026-12-03T20:11:51.142Z",
+  "lastModified": "2026-12-03T20:11:51.142Z",
   "complete": true,
   "playlists": [
     {
@@ -160,42 +160,48 @@
         }
       ],
       "lastModified": "2026-11-21T00:49:12.884Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLKAk_zU7LotY",
       "title": "re.play - Ultima Underworld II: Labyrinth of Worlds",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLKAk_zU7LotY",
-      "videoCount": 4,
+      "videoCount": 5,
       "videos": [
         {
           "position": 1,
+          "videoId": "M2JmqzdYmrQ",
+          "title": "Ultima Underworld II [re.play - #4] Das Schloss Britania [German]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "9WAwhlY584U",
           "title": "Ultima Underworld II [re.play - #4] Der Avatar entsteht [German]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "7lSMVfCtNr4",
           "title": "Ultima Underworld II [re.play - #3] Die Geschichte von Ultima - Teil 2 [German]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "eqlwk2CCocE",
           "title": "Ultima Underworld II [re.play - #2] Die Geschichte von Ultima - Teil 1 [German]",
           "availability": "listed"
         },
         {
-          "position": 4,
+          "position": 5,
           "videoId": "g3qVlBsl_Io",
           "title": "Ultima Underworld II: Labyrinth of Worlds [re.play - #1] Intro und Box [German]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-11-19T01:14:27.558Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "lastModified": "2026-12-03T20:11:51.142Z",
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -260,36 +266,42 @@
         }
       ],
       "lastModified": "2026-12-02T15:39:19.314Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLKsmhkv13pEw",
       "title": "re.play - Star Trek: Generations",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLKsmhkv13pEw",
-      "videoCount": 3,
+      "videoCount": 4,
       "videos": [
         {
           "position": 1,
+          "videoId": "_lEJad4DyzQ",
+          "title": "Star Trek: Generations [re.play - #4] Ohne Lösung - Arvada II - Data [German]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "Z_UKTajsvvQ",
           "title": "Star Trek: Generations [re.play - #3] Mit Lösung - Armagosa Stellar Observatory - Riker [German]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "y6A6QEB36Gw",
           "title": "Star Trek: Generations [re.play - #2] Armagosa Stellar Observatory - Riker [German]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "X_oKNsvMVqg",
           "title": "Star Trek: Generations [re.play - #1] Intro und Box [German]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-11-20T01:16:51.996Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "lastModified": "2026-12-03T20:11:51.142Z",
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -342,7 +354,7 @@
         }
       ],
       "lastModified": "2026-11-25T03:03:27.593Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLO77B_AOBv8s",
@@ -12839,7 +12851,7 @@
         }
       ],
       "lastModified": "2026-11-30T01:22:59.111Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "checkedAt": "2026-12-03T20:11:51.142Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",

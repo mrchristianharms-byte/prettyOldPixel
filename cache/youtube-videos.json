@@ -5,10 +5,26 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-01T18:00:25Z",
-  "fetchedAt": "2026-12-02T15:39:19.023Z",
+  "lastModified": "2026-12-03T18:00:04Z",
+  "fetchedAt": "2026-12-03T20:11:50.766Z",
   "complete": true,
   "videos": [
+    {
+      "id": "_lEJad4DyzQ",
+      "title": "Star Trek: Generations [re.play - #4] Ohne Lösung - Arvada II - Data [German]",
+      "description": "Spiel: Star Trek: Generations\nPublisher: MicroProse Software, Inc.\nEntwickler: MicroProse (Alameda)\nReleasedatum: 1997\nSysteme: Windows 9X\n\nPlaylist: https://www.youtube.com/playlist?list=PLKsmhkv13pEw\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT34M",
+      "durationSeconds": 2040,
+      "publishedAt": "2026-12-03T18:00:04Z"
+    },
+    {
+      "id": "M2JmqzdYmrQ",
+      "title": "Ultima Underworld II [re.play - #4] Das Schloss Britania [German]",
+      "description": "Spiel: Ultima Underworld II: Labyrinth of Worlds\nPublisher: ORIGIN Systems, Inc.\nEntwickler: Looking Glass Technologies, Inc.\nReleasedatum: 1993\nSysteme: MS-DOS, FM-Towns, PC-98\n\nPlaylist: https://www.youtube.com/playlist?list=PLUrbqDDC9Ei0\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT43M16S",
+      "durationSeconds": 2596,
+      "publishedAt": "2026-12-02T18:00:01Z"
+    },
     {
       "id": "huwU_-ndP-A",
       "title": "Ports of Call [re.play - #9] Die PC Version [German/Deutsch]",
