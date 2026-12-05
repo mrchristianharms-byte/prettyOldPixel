@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-03T20:11:51.142Z",
-  "lastModified": "2026-12-03T20:11:51.142Z",
+  "fetchedAt": "2026-12-05T01:49:53.791Z",
+  "lastModified": "2026-12-05T01:49:53.791Z",
   "complete": true,
   "playlists": [
     {
@@ -14,29 +14,35 @@
       "title": "re.play - Wizardry: Proving Grounds of the Mad Overlord",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLAvthCnzW8Bs",
-      "videoCount": 3,
+      "videoCount": 4,
       "videos": [
         {
           "position": 1,
+          "videoId": "n12rGhqh6jI",
+          "title": "Wizardry I [re.play - #4] Der Neuanfang [German/Deutsch]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "UOAZQWDd_XE",
           "title": "Wizardry I [re.play - #3] Ein Massaker [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "y99Akilq6pw",
           "title": "Wizardry I [re.play - #2] Tutorial und 1. Schritte [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "eXRHHZ8l_Jc",
           "title": "Wizardry I - Proving Grounds of the Mad Overlord [re.play - #1] Intro und Unboxing [German/Deutsch]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-11-14T00:21:10.867Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "lastModified": "2026-12-05T01:49:53.791Z",
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLCdHnxdZabN4",
@@ -160,7 +166,7 @@
         }
       ],
       "lastModified": "2026-11-21T00:49:12.884Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLKAk_zU7LotY",
@@ -201,7 +207,7 @@
         }
       ],
       "lastModified": "2026-12-03T20:11:51.142Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -266,7 +272,7 @@
         }
       ],
       "lastModified": "2026-12-02T15:39:19.314Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLKsmhkv13pEw",
@@ -301,7 +307,7 @@
         }
       ],
       "lastModified": "2026-12-03T20:11:51.142Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -354,7 +360,7 @@
         }
       ],
       "lastModified": "2026-11-25T03:03:27.593Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLO77B_AOBv8s",
@@ -6670,7 +6676,7 @@
         }
       ],
       "lastModified": "2026-11-15T23:23:52.185Z",
-      "checkedAt": "2026-12-02T15:39:19.314Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLZW5k3rtbudpZXtUiaBQ0DlyyIdFYM3xE",
@@ -12851,7 +12857,7 @@
         }
       ],
       "lastModified": "2026-11-30T01:22:59.111Z",
-      "checkedAt": "2026-12-03T20:11:51.142Z"
+      "checkedAt": "2026-12-05T01:49:53.791Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",
