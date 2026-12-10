@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-08T18:00:03Z",
-  "fetchedAt": "2026-12-09T04:07:49.507Z",
+  "lastModified": "2026-12-09T18:00:38Z",
+  "fetchedAt": "2026-12-10T08:19:04.632Z",
   "complete": true,
   "videos": [
+    {
+      "id": "MCZ_MjCYESg",
+      "title": "Ultima Underworld II [re.play - #5] Auf in den Dungeon [German]",
+      "description": "Spiel: Ultima Underworld II: Labyrinth of Worlds\nPublisher: ORIGIN Systems, Inc.\nEntwickler: Looking Glass Technologies, Inc.\nReleasedatum: 1993\nSysteme: MS-DOS, FM-Towns, PC-98\n\nPlaylist: https://www.youtube.com/playlist?list=PLUrbqDDC9Ei0\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT35M45S",
+      "durationSeconds": 2145,
+      "publishedAt": "2026-12-09T18:00:38Z"
+    },
     {
       "id": "QgB7IxEuP6I",
       "title": "Pirates! Gold [re.play - #20] Meuterei!!! - SEGA Mega Drive [German/Deutsch]",
