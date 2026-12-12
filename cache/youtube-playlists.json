@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-10T08:19:04.950Z",
-  "lastModified": "2026-12-10T08:19:04.950Z",
+  "fetchedAt": "2026-12-12T10:08:20.178Z",
+  "lastModified": "2026-12-12T10:08:20.178Z",
   "complete": true,
   "playlists": [
     {
@@ -42,7 +42,7 @@
         }
       ],
       "lastModified": "2026-12-05T01:49:53.791Z",
-      "checkedAt": "2026-12-10T08:19:04.950Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLCdHnxdZabN4",
@@ -156,17 +156,23 @@
       "title": "re.play - RMS Titanic",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLdcuPIKUpZJQ",
-      "videoCount": 1,
+      "videoCount": 2,
       "videos": [
         {
           "position": 1,
+          "videoId": "wHnjtuDdeb4",
+          "title": "RMS Titanic [re.play - #2] Tutorial und 1. Schritte [German/Deutsch]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "69m9aSeJAu0",
           "title": "RMS Titanic [re.play - #1] Intro und Unboxing [German/Deutsch]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-11-21T00:49:12.884Z",
-      "checkedAt": "2026-12-09T04:07:49.700Z"
+      "lastModified": "2026-12-12T10:08:20.178Z",
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLKAk_zU7LotY",
@@ -213,7 +219,7 @@
         }
       ],
       "lastModified": "2026-12-10T08:19:04.950Z",
-      "checkedAt": "2026-12-10T08:19:04.950Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -278,7 +284,7 @@
         }
       ],
       "lastModified": "2026-12-02T15:39:19.314Z",
-      "checkedAt": "2026-12-09T04:07:49.700Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLKsmhkv13pEw",
@@ -313,7 +319,7 @@
         }
       ],
       "lastModified": "2026-12-03T20:11:51.142Z",
-      "checkedAt": "2026-12-10T08:19:04.950Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -366,7 +372,7 @@
         }
       ],
       "lastModified": "2026-11-25T03:03:27.593Z",
-      "checkedAt": "2026-12-09T04:07:49.700Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLO77B_AOBv8s",
@@ -5033,7 +5039,7 @@
         }
       ],
       "lastModified": "2026-12-09T04:07:49.700Z",
-      "checkedAt": "2026-12-10T08:19:04.950Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLZW5k3rtbudpGgkzpDmKmzUQuZtmD8Oz4",
@@ -12875,7 +12881,7 @@
         }
       ],
       "lastModified": "2026-12-07T01:14:11.683Z",
-      "checkedAt": "2026-12-10T08:19:04.950Z"
+      "checkedAt": "2026-12-12T10:08:20.178Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",

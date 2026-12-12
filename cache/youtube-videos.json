@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-09T18:00:38Z",
-  "fetchedAt": "2026-12-11T09:44:43.034Z",
+  "lastModified": "2026-12-11T18:00:25Z",
+  "fetchedAt": "2026-12-12T10:08:19.638Z",
   "complete": true,
   "videos": [
+    {
+      "id": "wHnjtuDdeb4",
+      "title": "RMS Titanic [re.play - #2] Tutorial und 1. Schritte [German/Deutsch]",
+      "description": "Los geht es mit den ersten Schritten bei „RMS Titanic” auf dem C64. In der heutigen Folge stelle ich euch die Hintergrundgeschichte, das User Interface und das Gameplay vor. Viel Spaß beim Anschauen!\n\n00:00:00 Intro\n00:00:55 Gameplay\n00:25:41 Schlussworte\n\nSpiel: RMS Titanic\nPublisher: Electric Dreams Software\nEntwickler:  Oxford Digital Enterprises Ltd.\nReleasedatum: 1986\nSysteme: C64\n\nPlaylist: https://www.youtube.com/playlist?list=PLdcuPIKUpZJQ\n \nJeden Montag und (fast) jeden Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT26M33S",
+      "durationSeconds": 1593,
+      "publishedAt": "2026-12-11T18:00:25Z"
+    },
     {
       "id": "MCZ_MjCYESg",
       "title": "Ultima Underworld II [re.play - #5] Auf in den Dungeon [German]",
