@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-11T18:00:25Z",
-  "fetchedAt": "2026-12-13T07:58:51.702Z",
+  "lastModified": "2026-12-13T18:00:06Z",
+  "fetchedAt": "2026-12-14T08:36:33.817Z",
   "complete": true,
   "videos": [
+    {
+      "id": "yP_M8yIUDJM",
+      "title": "Blätterabendaufzeichnung - Computer Gaming World 12/93 - Teil 1/4",
+      "description": "00:00:00 - Intro\n00:05:00 - Vorgespräch\n00:44:30 - Blätterabend",
+      "duration": "PT2H28M20S",
+      "durationSeconds": 8900,
+      "publishedAt": "2026-12-13T18:00:06Z"
+    },
     {
       "id": "wHnjtuDdeb4",
       "title": "RMS Titanic [re.play - #2] Tutorial und 1. Schritte [German/Deutsch]",
