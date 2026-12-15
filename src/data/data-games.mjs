@@ -184,6 +184,14 @@ const supplements = {
   "millennia-altered-destinies-ms-dos": ["Je4WwD1YC-A"],
 };
 
+// Die gemeinsame Playlist wechselt ab Folge 15 zu Pirates! Gold.
+const piratesGoldVideoIds = ["sBUb7Y2sso0", "_dsoBi2XMYA", "vdqa1EaqXQs", "h9Xhy7UzWmE", "iHz_Ese3e-4", "QgB7IxEuP6I"];
+const exclusions = {
+  pirates: piratesGoldVideoIds,
+  // Die allgemeine Formatvorstellung in der Spielplaylist gehört nicht zum Spiel.
+  "sid-meier-s-railroad-tycoon-deluxe-ms-dos": ["0As7rZo2hro"],
+};
+
 const aliases = {
   "bedlam-ms-dos": ["Bedlem"],
   "ufo-enemy-unknown-ms-dos": ["UFO: Enemy Unkown"],
@@ -234,10 +242,13 @@ export const gameDefinitions = [...playlists.map(([playlistId, name, platform]) 
     }] } : {}),
     playlistIds: [playlistId, ...(id === "sid-meier-s-railroad-tycoon-deluxe-ms-dos" ? ["PLZW5k3rtbudqOJb8J0g3KKhWvwBtporbE"] : [])],
     videoIds: supplements[id] ?? [],
-    // Die Formatvorstellung in dieser ansonsten spielbezogenen Playlist gehört nicht zum Spiel.
-    excludedVideoIds: id === "sid-meier-s-railroad-tycoon-deluxe-ms-dos" ? ["0As7rZo2hro"] : [],
+    excludedVideoIds: exclusions[id] ?? [],
   };
 }), {
+  id: "pirates-gold-genesis", name: "Pirates! Gold", aliases: [], platforms: ["Genesis"],
+  release: null, playlistIds: [],
+  videoIds: piratesGoldVideoIds,
+}, {
   id: "der-patrizier", name: "Der Patrizier", aliases: [],
   platforms: ["Amiga", "Atari ST", "MS-DOS"],
   release: null,

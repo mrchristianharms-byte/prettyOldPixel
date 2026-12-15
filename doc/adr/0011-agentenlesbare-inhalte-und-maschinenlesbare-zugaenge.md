@@ -173,6 +173,15 @@ Die bestehenden Cache-Einstellungen bleiben gemäß ADR 0012 unverändert;
 eine spätere Repräsentationsauswahl darf HTML und Markdown nicht im
 gleichen Cache-Eintrag vermischen.
 
+### Ergänzung am 15.12.2026: JSON-LD-Identität der Startseite
+
+Der `WebSite`-Knoten verweist im JSON-LD auf eine `Organization` für das private,
+nicht kommerzielle Pretty-Old-Pixel-Projekt. Das bezeichnet das Projekt und
+behauptet weder ein eingetragenes Unternehmen noch eine Geschäftsadresse oder
+Kontaktstelle. `sameAs` verwendet die belegten YouTube- und Twitch-Kanäle; das
+Logo ist das vorhandene quadratische Apple-Touch-Icon. Produktangebote und
+weitere unbelegte Organisationsdaten werden nicht ergänzt.
+
 ### Erweiterung: statische Inhalts-API und RFC 9727
 
 Am 30.10.2026 wurde auf ausdrücklichen Wunsch ein API-Katalog ergänzt.

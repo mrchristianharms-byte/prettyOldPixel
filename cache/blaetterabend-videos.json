@@ -6,9 +6,117 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "generatedAt": "2026-11-05T17:00:19.481Z",
-  "count": 250,
+  "generatedAt": "2026-12-15T09:12:13.758Z",
+  "count": 255,
   "videos": [
+    {
+      "id": "yP_M8yIUDJM",
+      "url": "https://www.youtube.com/watch?v=yP_M8yIUDJM",
+      "title": "Blätterabendaufzeichnung - Computer Gaming World 12/93 - Teil 1/4",
+      "publishedAt": "2026-12-13T18:00:06Z",
+      "durationSeconds": 8900,
+      "magazines": [
+        {
+          "name": "Computer Gaming World",
+          "issue": {
+            "label": "12/1993",
+            "number": null,
+            "months": [
+              12
+            ],
+            "year": 1993,
+            "special": false
+          },
+          "kultmags": null,
+          "reetroz": {
+            "match": "issue",
+            "matchedBy": "month",
+            "title": "Computer Gaming World #113 (Dec 1993)",
+            "pageUrl": "https://reetroz.com/issue/cgw-113",
+            "readerUrl": "https://reetroz.com/issue/cgw-113",
+            "downloadUrl": null,
+            "coverUrl": "https://assets.reetroz.com/covers/cgw-113.jpg"
+          }
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": "5xqX_OdFBaE",
+      "url": "https://www.youtube.com/watch?v=5xqX_OdFBaE",
+      "title": "Blätterabendaufzeichnung - PC Xtreme - Teil 4",
+      "publishedAt": "2026-12-06T19:45:26Z",
+      "durationSeconds": 9036,
+      "magazines": [
+        {
+          "name": "PC Xtreme",
+          "issue": null,
+          "kultmags": {
+            "match": "folder",
+            "title": "PC Xtreme",
+            "pageUrl": "https://www.kultmags.com/mags.php?folder=UEMgWHRyZW1l"
+          }
+        }
+      ],
+      "part": 4
+    },
+    {
+      "id": "WR7kPTTuURM",
+      "url": "https://www.youtube.com/watch?v=WR7kPTTuURM",
+      "title": "Blätterabendaufzeichnung - PC Xtreme - Teil 3",
+      "publishedAt": "2026-11-29T18:00:29Z",
+      "durationSeconds": 7510,
+      "magazines": [
+        {
+          "name": "PC Xtreme",
+          "issue": null,
+          "kultmags": {
+            "match": "folder",
+            "title": "PC Xtreme",
+            "pageUrl": "https://www.kultmags.com/mags.php?folder=UEMgWHRyZW1l"
+          }
+        }
+      ],
+      "part": 3
+    },
+    {
+      "id": "_zs5BPTKbKI",
+      "url": "https://www.youtube.com/watch?v=_zs5BPTKbKI",
+      "title": "Blätterabendaufzeichnung - PC Xtreme - Teil 2",
+      "publishedAt": "2026-11-22T18:00:11Z",
+      "durationSeconds": 8035,
+      "magazines": [
+        {
+          "name": "PC Xtreme",
+          "issue": null,
+          "kultmags": {
+            "match": "folder",
+            "title": "PC Xtreme",
+            "pageUrl": "https://www.kultmags.com/mags.php?folder=UEMgWHRyZW1l"
+          }
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": "I7IQ5KtWxPw",
+      "url": "https://www.youtube.com/watch?v=I7IQ5KtWxPw",
+      "title": "Blätterabendaufzeichnung - PC Xtreme - Teil 1",
+      "publishedAt": "2026-11-08T18:00:23Z",
+      "durationSeconds": 8991,
+      "magazines": [
+        {
+          "name": "PC Xtreme",
+          "issue": null,
+          "kultmags": {
+            "match": "folder",
+            "title": "PC Xtreme",
+            "pageUrl": "https://www.kultmags.com/mags.php?folder=UEMgWHRyZW1l"
+          }
+        }
+      ],
+      "part": 1
+    },
     {
       "id": "ayKvCb3xjtk",
       "url": "https://www.youtube.com/watch?v=ayKvCb3xjtk",

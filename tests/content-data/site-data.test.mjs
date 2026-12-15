@@ -148,6 +148,36 @@ test("ordnet RMS Titanic für C64 der ersten aktuellen Playlist-Folge zu", () =>
   assert.ok(!model.warnings.some((warning) => warning.includes(playlist.id)));
 });
 
+test("trennt Pirates! Gold ab Folge 15 aus der Pirates!-Playlist", () => {
+  const input = sources(9);
+  const piratesIds = ["7EcP2a44mek", "V5b1QyrYoK8", "YuZmxq4cWuU"];
+  const goldIds = ["sBUb7Y2sso0", "_dsoBi2XMYA", "vdqa1EaqXQs", "h9Xhy7UzWmE", "iHz_Ese3e-4", "QgB7IxEuP6I"];
+  const ids = [...piratesIds, ...goldIds];
+  const episodeNumbers = [0, 1, 11, 15, 16, 17, 18, 19, 20];
+  input.videos.videos.forEach((video, index) => {
+    video.id = ids[index];
+    video.title = index === 2
+      ? "Pirates! [re.play - #11] Selmar: Pirates Gold! auf dem PC"
+      : `${index < 3 ? "Pirates!" : "Pirates! Gold"} [re.play - #${episodeNumbers[index]}]`;
+  });
+  const playlist = input.playlists.playlists[0];
+  playlist.id = "PLZW5k3rtbudpEwTv1kriOit-73ynRh-qi";
+  playlist.title = "re.play - Pirates!";
+  playlist.videos = ids.map((videoId, index) => ({
+    videoId, position: index + 1, availability: "listed", title: input.videos.videos[index].title,
+  }));
+  input.magazines.videos = [];
+
+  const model = normalizeSources(input);
+  const pirates = model.games.find((game) => game.id === "pirates");
+  const gold = model.games.find((game) => game.id === "pirates-gold-genesis");
+
+  assert.deepEqual(pirates.videos, piratesIds);
+  assert.deepEqual(gold.videos, goldIds);
+  assert.deepEqual(model.videoById.get("YuZmxq4cWuU").games.map((game) => game.id), [pirates.id]);
+  assert.deepEqual(model.videoById.get(goldIds.at(-1)).games.map((game) => game.id), [gold.id]);
+});
+
 test("sortiert News numerisch nach Zeitzonen und begrenzt auf 20 eindeutige Videos", () => {
   const input = sources(25);
   input.videos.videos[23].publishedAt = "2020-03-01T01:00:00+02:00";

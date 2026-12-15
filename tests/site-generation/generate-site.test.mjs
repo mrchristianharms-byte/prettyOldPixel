@@ -158,10 +158,24 @@ test("beschreibt Websiteidentität und verlinkt quellengestützte Projekt- und K
     const home = pages.get("index.html").html;
     const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u)[1])["@graph"];
     const website = graph.find((entry) => entry["@type"] === "WebSite");
+    const organization = graph.find((entry) => entry["@type"] === "Organization");
     assert.equal(new URL(website.url, base).href, base);
+    assert.equal(website.publisher["@id"], organization["@id"]);
+    assert.equal(organization["@id"], "./#org");
+    assert.equal(new URL(organization.url, base).href, base);
+    assert.equal(new URL(organization.logo, base).href, new URL("apple-touch-icon.png", base).href);
+    assert.equal(organization.name, "Pretty Old Pixel");
+    assert.equal(organization.description, "Privates, nicht kommerzielles Projekt über Retrospiele, Computerzeitschriften und Retro-Hardware.");
+    assert.deepEqual(organization.sameAs, [
+      "https://www.youtube.com/@PrettyOldPixel",
+      "https://www.twitch.tv/prettyoldpixel",
+    ]);
+    assert.ok(!("contactPoint" in organization));
+    assert.ok(!("address" in organization));
+    assert.ok(!("offers" in organization));
     assert.equal(graph.find((entry) => entry["@type"] === "WebPage").isPartOf["@id"], website["@id"]);
     assert.equal(website.inLanguage, "de");
-    assert.ok(home.includes("Videokatalog zum YouTube-Kanal"));
+    assert.ok(home.includes("Retrospiele entdecken, alte Computerzeitschriften durchblättern"));
     for (const [route, type] of [["about/", "AboutPage"], ["contact/", "ContactPage"]]) {
       const html = pages.get(`${route}index.html`).html;
       const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/u)[1];

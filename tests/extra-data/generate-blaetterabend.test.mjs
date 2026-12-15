@@ -137,6 +137,12 @@ test("erfasst im echten Cache zusätzliche Zeitschriftenvideos ohne Ace-of-Aces-
     "QnQeWXLN3a8", "herlOLMWhnk", "YzelSZYeuFo",
   ].sort());
   assert.ok(!videos.some((video) => video.title.startsWith("Ace of Aces")));
+
+  const magazineCache = JSON.parse(await readFile(new URL("../../cache/blaetterabend-videos.json", import.meta.url), "utf8"));
+  const upload = magazineCache.videos.find((video) => video.id === "yP_M8yIUDJM");
+  assert.equal(upload.magazines[0].issue.label, "12/1993");
+  assert.equal(upload.magazines[0].reetroz.title, "Computer Gaming World #113 (Dec 1993)");
+  assert.equal(upload.magazines[0].reetroz.readerUrl, "https://reetroz.com/issue/cgw-113");
 });
 
 test("schreibt die Ergebnisliste als JSON-Datei", async () => {

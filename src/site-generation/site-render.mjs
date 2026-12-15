@@ -797,7 +797,12 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
     description: "Retrospiele, klassische Computerzeitschriften und Retro-Hardware bei Pretty Old Pixel: Let's Plays, Blätterabende, Retrospektiven und Interviews entdecken.",
     crumbs: [root], schema: [
       { "@type": "WebSite", "@id": "./#website", name: config.name, url: "./", inLanguage: "de",
-        description: "Videokatalog zum YouTube-Kanal Pretty Old Pixel: Retrospiele, Computerzeitschriften, Hardware und Gespräche." },
+        description: "Retrospiele entdecken, alte Computerzeitschriften durchblättern und Videos wiederfinden. Videokatalog zum YouTube-Kanal Pretty Old Pixel.",
+        publisher: { "@id": "./#org" } },
+      { "@type": "Organization", "@id": "./#org", name: config.name, url: "./",
+        logo: config.href("apple-touch-icon.png"),
+        description: "Privates, nicht kommerzielles Projekt über Retrospiele, Computerzeitschriften und Retro-Hardware.",
+        sameAs: ["https://www.youtube.com/@PrettyOldPixel", "https://www.twitch.tv/prettyoldpixel"] },
       { "@type": "WebPage", "@id": "./#page", name: "Pretty Old Pixel in Zahlen", url: "./",
         isPartOf: { "@id": "./#website" } },
     ],

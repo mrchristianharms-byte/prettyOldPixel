@@ -35,7 +35,7 @@ test("freigegebene Originalspiele und beschreibungsbelegte Plattformen bleiben e
   }
 });
 
-test("vollständige Dump-Titel lösen die 13 bestätigten Spiele mit plattformgebundenen Werten auf", async () => {
+test("vollständige Dump-Titel lösen die bestätigten Spiele mit plattformgebundenen Werten auf", async () => {
   const reader = await loadReadyGameMetadata();
   const report = JSON.parse(await readFile(new URL("../../cache/game-metadata/local-dump/report.json", import.meta.url), "utf8"));
   for (const [id, mobyid, platforms] of [
@@ -46,6 +46,7 @@ test("vollständige Dump-Titel lösen die 13 bestätigten Spiele mit plattformge
     ["duck-tales-nes", 8606, ["NES"]],
     ["little-nemo-nes", 7879, ["NES"]],
     ["need-for-speed-3-hot-pursuit-pc", 636, ["Windows"]],
+    ["pirates-gold-genesis", 166, ["Genesis"]],
     ["star-control-ii-ur-quan-masters", 179, ["MS-DOS"]],
     ["terror-from-the-deep", 543, ["MS-DOS"]],
     ["they-stole-a-million-c64", 21773, ["C64"]],

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "provider": "mobygames-local-dump",
-  "importedAt": "2026-11-23T12:52:09.731Z",
+  "importedAt": "2026-12-15T09:13:50.606Z",
   "source": {
     "fileName": "gdb.sql",
     "sha256": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
@@ -15,8 +15,8 @@
     "mobygames_releases": 510587
   },
   "summary": {
-    "games": 158,
-    "withCandidates": 158,
+    "games": 159,
+    "withCandidates": 159,
     "withoutExactMatch": 0,
     "ambiguous": 39
   },
@@ -27017,6 +27017,188 @@
               "developer": "Blue Sky Productions",
               "countries": "United States",
               "publabel": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "pirates-gold-genesis",
+      "title": "Pirates! Gold",
+      "platforms": [
+        "Genesis"
+      ],
+      "status": "needs-identity-review",
+      "candidates": [
+        {
+          "mobyid": 166,
+          "title": "Pirates! Gold",
+          "sourceUrl": "https://www.mobygames.com/game/166/",
+          "genres": [
+            "Action",
+            "Strategie"
+          ],
+          "alternativeTitles": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            8327
+          ],
+          "releases": [
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 43128,
+              "year": 1994,
+              "platform": "Amiga CD32",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "Germany,  United Kingdom",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 2967,
+              "year": 1993,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 56760,
+              "year": 1993,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United Kingdom",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 129362,
+              "year": 1993,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "France",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 381881,
+              "year": 1993,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "Germany",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 167107,
+              "year": 1994,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 236612,
+              "year": 1994,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "France,  Germany,  United Kingdom",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 56761,
+              "year": 1996,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "France,  Germany,  United Kingdom",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 72679,
+              "year": 1998,
+              "platform": "DOS",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "Germany",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 8327,
+              "year": 1993,
+              "platform": "Genesis",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 84646,
+              "year": 1994,
+              "platform": "Macintosh",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 19147,
+              "year": 1994,
+              "platform": "Windows 16-bit",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
+            },
+            {
+              "mobyid": 166,
+              "mobyreleaseid": 20058,
+              "year": 1997,
+              "platform": "Windows 16-bit",
+              "publisher": "MicroProse",
+              "developer": "MicroProse",
+              "countries": "United States",
+              "publabel": "",
+              "sourceDeveloper": "MPS Labs",
+              "sourcePublisher": "MicroProse Software, Inc."
             }
           ]
         }

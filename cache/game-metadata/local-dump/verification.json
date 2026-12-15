@@ -1,8 +1,8 @@
 {
   "version": 2,
   "provider": "mobygames-local-dump-validation",
-  "verifiedAt": "2026-11-23T12:52:22.118Z",
-  "reportHash": "482b1e9f6b02869a40d68b8691f299e24ce7ed0e253c610e7e07ad46a88e4dfc",
+  "verifiedAt": "2026-12-15T09:13:50.943Z",
+  "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
   "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-  "games": 158
+  "games": 159
 }
