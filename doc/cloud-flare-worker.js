@@ -1,3 +1,4 @@
+// Einrichtung, Grenzen und Live-Prüfung: cloud-flare-config.md.
 function wantsMarkdown(accept) {
   const ranges = accept.toLowerCase().split(",").map((entry) => {
     const [type, ...parameters] = entry.trim().split(";");

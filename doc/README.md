@@ -28,6 +28,7 @@ Dateipfade im Text beziehen sich auf dessen Wurzel.
 - [Blätterabend-Aufbereitung und Archive](#blätterabend-videos-auswerten)
 - [Architekturentscheidungen](#architekturentscheidungen)
 - [GitHub Pages](#github-pages-veröffentlichen)
+- [Cloudflare-Worker für Markdown-Negotiation](cloud-flare-config.md)
 
 Statische Website für GitHub Pages. Die Quelldateien und der Websitegenerator liegen
 in `src/`; `npm run generate:site` erzeugt die veröffentlichbaren Dateien in `docs/`.
