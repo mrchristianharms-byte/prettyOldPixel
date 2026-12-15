@@ -182,6 +182,14 @@ Kontaktstelle. `sameAs` verwendet die belegten YouTube- und Twitch-Kanäle; das
 Logo ist das vorhandene quadratische Apple-Touch-Icon. Produktangebote und
 weitere unbelegte Organisationsdaten werden nicht ergänzt.
 
+Die `WebPage` der Startseite beschreibt außerdem die Menüpunkte der
+Hauptnavigation, die sichtbaren Themenlinks und jede angezeigte
+Top-5-Filterliste als benannte `ItemList` in `mainEntity`.
+Namen, Reihenfolge und relative Seitenziele stammen aus derselben Auswahl wie
+das HTML; ausgeblendete Filterwerte werden nicht ergänzt. Die Kanalstatistik
+wird nicht als Linkliste ausgezeichnet. Das ergänzt die vorhandenen
+Brotkrümeldaten, ohne Bewertungen oder andere nicht gezeigte Inhalte zu erfinden.
+
 ### Erweiterung: statische Inhalts-API und RFC 9727
 
 Am 30.10.2026 wurde auf ausdrücklichen Wunsch ein API-Katalog ergänzt.

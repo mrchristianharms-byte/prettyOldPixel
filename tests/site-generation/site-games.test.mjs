@@ -395,6 +395,8 @@ test("zeigt pro Genre, Entwickler und Publisher die Top 5 als einzelne Links unt
   }
   const home = renderModel(model).pages.get("index.html").html;
   const section = home.match(/<section aria-labelledby="bereiche">([\s\S]*?)<\/section>/u)[1];
+  const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u)[1])["@graph"];
+  const lists = graph.find((entry) => entry["@type"] === "WebPage").mainEntity;
   for (const [segment, label] of [
     ["genre", "Genre"], ["entwickler", "Entwickler"], ["publisher", "Publisher"],
   ]) {
@@ -406,6 +408,11 @@ test("zeigt pro Genre, Entwickler und Publisher die Top 5 als einzelne Links unt
       ["4 Spiele", "3 Spiele", "2 Spiele", "2 Spiele", "2 Spiele"]);
     assert.ok(ranking.includes('>Alpha &amp; &quot;Partner&quot;</a>'));
     assert.ok(!section.includes(`href="spiele/${segment}/zeta/"`));
+    assert.deepEqual(lists.find((list) => list.name === label).itemListElement,
+      ['Alpha & "Partner"', "Beta", "Delta", "Epsilon", "Gamma"].map((name, index) => ({
+        "@type": "ListItem", position: index + 1, name,
+        url: `spiele/${segment}/${["alpha-partner", "beta", "delta", "epsilon", "gamma"][index]}/`,
+      })));
   }
   assert.ok(section.includes('href="spiele/">re.play</a>'));
   assert.match(section, /<p class="theme-count">2 Videos<\/p>/u);

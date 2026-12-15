@@ -142,6 +142,52 @@ test("Startseiten-Kategoriekacheln übernehmen die Schreibweise der Navigation",
   }
 });
 
+test("beschreibt nur sichtbare Menüpunkte, Startseitenthemen und Filterlisten mit passenden ItemLists", async () => {
+  const models = [
+    normalizeSources(fixture(1)),
+    await loadContentData(new URL("../../cache/", import.meta.url).pathname),
+  ];
+  const entities = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'" };
+  const decode = (value) => value.replace(/&(?:amp|lt|gt|quot|#39);/gu, (entity) => entities[entity]);
+  for (const model of models) {
+    for (const baseUrl of ["https://prettyoldpixel.com/", "https://example.org/projekt/"]) {
+      const config = createSiteConfig(baseUrl);
+      const pages = renderSite(model, config, "assets/site.css");
+      const home = pages.get("index.html").html;
+      const section = home.match(/<section aria-labelledby="bereiche">([\s\S]*?)<\/section>/u)[1];
+      const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u)[1])["@graph"];
+      const lists = graph.find((entry) => entry["@type"] === "WebPage").mainEntity;
+      const themes = [...section.matchAll(/<article><h3><a href="([^"]+)">([^<]+)<\/a>/gu)]
+        .map(([, url, name]) => ({ url: decode(url), name: decode(name) }));
+      const menu = home.match(/<nav aria-label="Hauptnavigation">([\s\S]*?)<\/nav>/u)[1];
+      const menuItems = [...menu.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/gu)]
+        .map(([, url, name]) => ({ url: decode(url), name: decode(name) }));
+      const expected = [
+        ...(menuItems.length ? [{ name: "Hauptnavigation", entries: menuItems }] : []),
+        ...(themes.length ? [{ name: "Die Themen entdecken", entries: themes }] : []),
+        ...[...section.matchAll(/<article><h3>([^<]+)<\/h3><ol class="theme-ranking">([\s\S]*?)<\/ol><\/article>/gu)]
+          .map(([, name, ranking]) => ({
+            name: decode(name),
+            entries: [...ranking.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/gu)]
+              .map(([, url, label]) => ({ url: decode(url), name: decode(label) })),
+          })),
+      ];
+      assert.deepEqual(lists, expected.map(({ name, entries }) => ({
+        "@type": "ItemList", name,
+        itemListElement: entries.map((entry, index) => ({
+          "@type": "ListItem", position: index + 1, ...entry,
+        })),
+      })));
+      for (const list of lists) {
+        for (const item of list.itemListElement) {
+          const route = new URL(item.url, baseUrl).pathname.slice(new URL(baseUrl).pathname.length);
+          assert.ok(pages.has(`${route}index.html`), item.url);
+        }
+      }
+    }
+  }
+});
+
 test("zeigt auf der Startseite den Markennamen nur im Kopf statt als zusätzliche Überschrift", () => {
   const { pages, config } = render();
   const html = pages.get("index.html").html;
@@ -431,7 +477,11 @@ test("zeigt auf der Startseite korrekte Statistik statt neuer Videos und zählt 
   assert.ok(!home.includes('class="video-list"'));
   assert.ok(!home.includes("Neu auf dem Kanal"));
   assert.ok(!home.includes("VideoObject"));
-  assert.ok(!home.includes("ItemList"));
+  const graph = JSON.parse(home.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u)[1])["@graph"];
+  const lists = graph.find((entry) => entry["@type"] === "WebPage").mainEntity;
+  assert.deepEqual(lists.map((list) => list.name), ["Hauptnavigation", "Die Themen entdecken"]);
+  assert.deepEqual(lists.find((list) => list.name === "Die Themen entdecken").itemListElement
+    .map((item) => item.url), ["zeitschriften/"]);
   assert.ok(!home.includes("iframe"));
   assert.ok(!/Cache|lokal|bestätigt|fachlich geprüft/u.test(home));
   assert.ok(!home.includes('script type="module"'));

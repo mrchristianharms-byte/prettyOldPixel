@@ -103,32 +103,54 @@ function homeOverview(model, config, filters) {
     ...model.sections.map((section) => ({
       ...section, count: videoCount(section.entries.length),
     })),
-  ];
+  ].map((theme) => ({
+    ...theme, name: model.navigation.find((entry) => entry.route === theme.route)?.name ?? theme.name,
+  }));
   const topFilters = [...filters].map(([field, entries]) => ({ field, entries: [...entries.values()]
     .sort((a, b) => b.games.length - a.games.length
       || a.name.localeCompare(b.name, "de") || a.name.localeCompare(b.name, "en"))
-    .slice(0, 5) })).filter(({ entries }) => entries.length);
-  return `<section class="home-statistics" aria-labelledby="statistik">
+    .slice(0, 5) })).filter(({ entries }) => entries.length)
+    .map(({ field, entries }) => ({
+      name: field === "year" ? "Erscheinungsjahre" : entries[0].label, entries,
+    }));
+  // Dieselbe Auswahl hält sichtbare Listen und strukturierte Daten synchron.
+  return {
+    schema: [
+      { name: "Hauptnavigation", entries: model.navigation },
+      { name: "Die Themen entdecken", entries: themes },
+      ...topFilters,
+    ]
+      .filter(({ entries }) => entries.length)
+      .map(({ name, entries }) => ({
+        ...itemListSchema(entries.map((entry) => ({ title: entry.name, route: entry.route })), config),
+        name,
+      })),
+    html: `<section class="home-statistics" aria-labelledby="statistik">
 <h2 id="statistik">Pretty Old Pixel in Zahlen</h2>
 <dl class="stats-grid">${stats.map(([label, value, note]) => `<div><dt>${label}</dt><dd>${value}</dd><dd class="stat-note">${note}</dd></div>`).join("")}</dl>
 </section>
 <section aria-labelledby="bereiche"><h2 id="bereiche">Die Themen entdecken</h2>
-<div class="theme-grid">${themes.map((theme) => `<article><h3><a href="${config.href(theme.route)}">${escapeHtml(model.navigation.find((entry) => entry.route === theme.route)?.name ?? theme.name)}</a></h3><p class="theme-count">${escapeHtml(theme.count)}</p><p>${escapeHtml(theme.description)}</p></article>`).join("")}
-${topFilters.map(({ field, entries }) => `<article><h3>${escapeHtml(field === "year" ? "Erscheinungsjahre" : entries[0].label)}</h3><ol class="theme-ranking">${entries.map((entry) => `<li><span class="theme-ranking-entry"><a href="${config.href(entry.route)}" title="${escapeHtml(entry.name)}">${escapeHtml(entry.name)}</a><span class="meta">${countLabel(entry.games.length, "Spiel", "Spiele")}</span></span></li>`).join("")}</ol></article>`).join("")}</div>
-<p class="meta">Ein Video kann zu mehreren Themen gehören; die Videozahlen der Themen sind daher nicht addierbar.</p></section>`;
+<div class="theme-grid">${themes.map((theme) => `<article><h3><a href="${config.href(theme.route)}">${escapeHtml(theme.name)}</a></h3><p class="theme-count">${escapeHtml(theme.count)}</p><p>${escapeHtml(theme.description)}</p></article>`).join("")}
+${topFilters.map(({ name, entries }) => `<article><h3>${escapeHtml(name)}</h3><ol class="theme-ranking">${entries.map((entry) => `<li><span class="theme-ranking-entry"><a href="${config.href(entry.route)}" title="${escapeHtml(entry.name)}">${escapeHtml(entry.name)}</a><span class="meta">${countLabel(entry.games.length, "Spiel", "Spiele")}</span></span></li>`).join("")}</ol></article>`).join("")}</div>
+<p class="meta">Ein Video kann zu mehreren Themen gehören; die Videozahlen der Themen sind daher nicht addierbar.</p></section>`,
+  };
+}
+
+function itemListSchema(videos, config, issueRoute) {
+  return {
+    "@type": "ItemList",
+    itemListElement: videos.map((video, index) => ({
+      "@type": "ListItem", position: index + 1, name: video.title,
+      url: video.route ? config.href(video.route) : videoHref(video, config, issueRoute),
+    })),
+  };
 }
 
 function collectionSchema(videos, config, route, issueRoute) {
   return {
     "@type": "CollectionPage",
     "@id": `${config.href(route)}#page`,
-    mainEntity: {
-      "@type": "ItemList",
-      itemListElement: videos.map((video, index) => ({
-        "@type": "ListItem", position: index + 1, name: video.title,
-        url: video.route ? config.href(video.route) : videoHref(video, config, issueRoute),
-      })),
-    },
+    mainEntity: itemListSchema(videos, config, issueRoute),
   };
 }
 
@@ -792,6 +814,7 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
     });
   }
   const root = { route: "", name: "Startseite" };
+  const overview = homeOverview(model, config, filters);
   add({
     route: "", title: "Retrospiele, Computerzeitschriften und Retro-Hardware",
     description: "Retrospiele, klassische Computerzeitschriften und Retro-Hardware bei Pretty Old Pixel: Let's Plays, Blätterabende, Retrospektiven und Interviews entdecken.",
@@ -804,12 +827,12 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
         description: "Privates, nicht kommerzielles Projekt über Retrospiele, Computerzeitschriften und Retro-Hardware.",
         sameAs: ["https://www.youtube.com/@PrettyOldPixel", "https://www.twitch.tv/prettyoldpixel"] },
       { "@type": "WebPage", "@id": "./#page", name: "Pretty Old Pixel in Zahlen", url: "./",
-        isPartOf: { "@id": "./#website" } },
+        isPartOf: { "@id": "./#website" }, mainEntity: overview.schema },
     ],
     body: `<h1 class="visually-hidden">Pretty Old Pixel</h1>
 <p class="lead">Retrospiele entdecken, alte Computerzeitschriften durchblättern und Videos wiederfinden.</p>
 <p>Der Videokatalog zum YouTube-Kanal Pretty Old Pixel bündelt Spielreihen, Blätterabende, Hardware und Gespräche mit Links zu den Originalquellen.</p>
-${homeOverview(model, config, filters)}`,
+${overview.html}`,
   }, model.videos);
   const newsConfig = config.forPage("news/");
   add({
