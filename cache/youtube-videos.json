@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-13T18:00:06Z",
-  "fetchedAt": "2026-12-16T08:56:12.652Z",
+  "lastModified": "2026-12-16T18:05:47Z",
+  "fetchedAt": "2026-12-17T00:56:57.441Z",
   "complete": true,
   "videos": [
+    {
+      "id": "yMJKlcjQAbA",
+      "title": "Ultima Underworld II [re.play - #6] Mana, Mana, Mana [German]",
+      "description": "Spiel: Ultima Underworld II: Labyrinth of Worlds\nPublisher: ORIGIN Systems, Inc.\nEntwickler: Looking Glass Technologies, Inc.\nReleasedatum: 1993\nSysteme: MS-DOS, FM-Towns, PC-98\n\nPlaylist: https://www.youtube.com/playlist?list=PLUrbqDDC9Ei0\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT41M1S",
+      "durationSeconds": 2461,
+      "publishedAt": "2026-12-16T18:05:47Z"
+    },
     {
       "id": "yP_M8yIUDJM",
       "title": "Blätterabendaufzeichnung - Computer Gaming World 12/93 - Teil 1/4",
