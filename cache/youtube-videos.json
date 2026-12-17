@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-16T18:05:47Z",
-  "fetchedAt": "2026-12-17T00:56:57.441Z",
+  "lastModified": "2026-12-17T18:00:28Z",
+  "fetchedAt": "2026-12-17T22:49:37.670Z",
   "complete": true,
   "videos": [
+    {
+      "id": "iKZjv0YByiQ",
+      "title": "Star Trek: Generations [re.play - #5] Ohne Lösung - Arvada II - Data - Teil 2 [German]",
+      "description": "Spiel: Star Trek: Generations\nPublisher: MicroProse Software, Inc.\nEntwickler: MicroProse (Alameda)\nReleasedatum: 1997\nSysteme: Windows 9X\n\nPlaylist: https://www.youtube.com/playlist?list=PLKsmhkv13pEw\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT30M56S",
+      "durationSeconds": 1856,
+      "publishedAt": "2026-12-17T18:00:28Z"
+    },
     {
       "id": "yMJKlcjQAbA",
       "title": "Ultima Underworld II [re.play - #6] Mana, Mana, Mana [German]",

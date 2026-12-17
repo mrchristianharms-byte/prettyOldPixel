@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-17T00:56:57.569Z",
-  "lastModified": "2026-12-17T00:56:57.569Z",
+  "fetchedAt": "2026-12-17T22:49:38.382Z",
+  "lastModified": "2026-12-17T22:49:38.382Z",
   "complete": true,
   "playlists": [
     {
@@ -42,7 +42,7 @@
         }
       ],
       "lastModified": "2026-12-05T01:49:53.791Z",
-      "checkedAt": "2026-12-12T10:08:20.178Z"
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLCdHnxdZabN4",
@@ -172,7 +172,7 @@
         }
       ],
       "lastModified": "2026-12-12T10:08:20.178Z",
-      "checkedAt": "2026-12-17T00:56:57.569Z"
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLKAk_zU7LotY",
@@ -225,7 +225,7 @@
         }
       ],
       "lastModified": "2026-12-17T00:56:57.569Z",
-      "checkedAt": "2026-12-17T00:56:57.569Z"
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -297,35 +297,41 @@
       "title": "re.play - Star Trek: Generations",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLKsmhkv13pEw",
-      "videoCount": 4,
+      "videoCount": 5,
       "videos": [
         {
           "position": 1,
+          "videoId": "iKZjv0YByiQ",
+          "title": "Star Trek: Generations [re.play - #5] Ohne Lösung - Arvada II - Data - Teil 2 [German]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "_lEJad4DyzQ",
           "title": "Star Trek: Generations [re.play - #4] Ohne Lösung - Arvada II - Data [German]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "Z_UKTajsvvQ",
           "title": "Star Trek: Generations [re.play - #3] Mit Lösung - Armagosa Stellar Observatory - Riker [German]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "y6A6QEB36Gw",
           "title": "Star Trek: Generations [re.play - #2] Armagosa Stellar Observatory - Riker [German]",
           "availability": "listed"
         },
         {
-          "position": 4,
+          "position": 5,
           "videoId": "X_oKNsvMVqg",
           "title": "Star Trek: Generations [re.play - #1] Intro und Box [German]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-12-03T20:11:51.142Z",
-      "checkedAt": "2026-12-12T10:08:20.178Z"
+      "lastModified": "2026-12-17T22:49:38.382Z",
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -5045,7 +5051,7 @@
         }
       ],
       "lastModified": "2026-12-09T04:07:49.700Z",
-      "checkedAt": "2026-12-14T08:36:34.015Z"
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLZW5k3rtbudpGgkzpDmKmzUQuZtmD8Oz4",
@@ -12893,7 +12899,7 @@
         }
       ],
       "lastModified": "2026-12-14T08:36:34.015Z",
-      "checkedAt": "2026-12-17T00:56:57.569Z"
+      "checkedAt": "2026-12-17T22:49:38.382Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",
