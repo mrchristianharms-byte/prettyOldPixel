@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-17T22:49:38.382Z",
-  "lastModified": "2026-12-17T22:49:38.382Z",
+  "fetchedAt": "2026-12-18T22:50:28.043Z",
+  "lastModified": "2026-12-18T22:50:28.043Z",
   "complete": true,
   "playlists": [
     {
@@ -42,7 +42,7 @@
         }
       ],
       "lastModified": "2026-12-05T01:49:53.791Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLCdHnxdZabN4",
@@ -172,7 +172,7 @@
         }
       ],
       "lastModified": "2026-12-12T10:08:20.178Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLKAk_zU7LotY",
@@ -225,72 +225,78 @@
         }
       ],
       "lastModified": "2026-12-17T00:56:57.569Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLKPrSm4Rptws",
       "title": "re.play - Ports of Call",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLKPrSm4Rptws",
-      "videoCount": 9,
+      "videoCount": 10,
       "videos": [
         {
           "position": 1,
+          "videoId": "vqCq_g62cok",
+          "title": "Ports of Call [re.play - #10 ] Das Abschlussgespräch - mit Jürgen [German/Deutsch]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "huwU_-ndP-A",
           "title": "Ports of Call [re.play - #9] Die PC Version [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "cTlLvbz7n0s",
           "title": "Ports of Call [re.play - #8] Die Multiplayer-Partie mit Selmar [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "PjtS58grwiw",
           "title": "Ports of Call [re.play - #7] Der Griff zur Seeherrschaft [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 4,
+          "position": 5,
           "videoId": "bvf27Rs6-lQ",
           "title": "Ports of Call [re.play - #6] Auf Kurs! [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 5,
+          "position": 6,
           "videoId": "9447w0rqO5g",
           "title": "Ports of Call [re.play - #5] Der Neuanfang [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 6,
+          "position": 7,
           "videoId": "CskyMesAyBo",
           "title": "Ports of Call [re.play - #4] Pleiten, Pech und Pannen [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 7,
+          "position": 8,
           "videoId": "HXjtWbFsmVA",
           "title": "Ports of Call [re.play - #3] Die 1. Partie - Vom Pech verfolgt [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 8,
+          "position": 9,
           "videoId": "QwK8aDIXRD4",
           "title": "Ports of Call [re.play - #2] Tutorial - 1. Schritte [German/Deutsch]",
           "availability": "listed"
         },
         {
-          "position": 9,
+          "position": 10,
           "videoId": "se0wLaIULAQ",
           "title": "Ports of Call [re.play - #1] Intro und Unboxing [German/Deutsch]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-12-02T15:39:19.314Z",
-      "checkedAt": "2026-12-12T10:08:20.178Z"
+      "lastModified": "2026-12-18T22:50:28.043Z",
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLKsmhkv13pEw",
@@ -331,7 +337,7 @@
         }
       ],
       "lastModified": "2026-12-17T22:49:38.382Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -5051,7 +5057,7 @@
         }
       ],
       "lastModified": "2026-12-09T04:07:49.700Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLZW5k3rtbudpGgkzpDmKmzUQuZtmD8Oz4",
@@ -12899,7 +12905,7 @@
         }
       ],
       "lastModified": "2026-12-14T08:36:34.015Z",
-      "checkedAt": "2026-12-17T22:49:38.382Z"
+      "checkedAt": "2026-12-18T22:50:28.043Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",
