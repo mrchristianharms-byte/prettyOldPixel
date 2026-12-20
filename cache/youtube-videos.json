@@ -5,10 +5,18 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-18T18:00:28Z",
-  "fetchedAt": "2026-12-19T22:12:27.489Z",
+  "lastModified": "2026-12-20T18:00:19Z",
+  "fetchedAt": "2026-12-20T22:26:34.611Z",
   "complete": true,
   "videos": [
+    {
+      "id": "bREmAonnRsk",
+      "title": "Blätterabendaufzeichnung - Computer Gaming World 12/93 - Teil 2/4",
+      "description": "00:00:00 - Intro\n00:05:00 - Vorgespräch\n00:21:30 - Blätterabend",
+      "duration": "PT2H11M20S",
+      "durationSeconds": 7880,
+      "publishedAt": "2026-12-20T18:00:19Z"
+    },
     {
       "id": "vqCq_g62cok",
       "title": "Ports of Call [re.play - #10 ] Das Abschlussgespräch - mit Jürgen [German/Deutsch]",
