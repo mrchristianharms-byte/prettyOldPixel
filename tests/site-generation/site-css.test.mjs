@@ -31,6 +31,8 @@ test("erhält Themen, responsive Regeln, Überschriftenabstände und interaktive
     ":focus", ":checked", "[disabled]", "details", "summary", "table", "~:is(h1,h2,h3,h4,h5,h6)"]) {
     assert.ok(reduced.includes(selector), `Benötigte Regel fehlt: ${selector}`);
   }
+  assert.match(reduced, /:where\(a:not\(\[role=button\]\)\):focus-visible/u);
+  assert.match(reduced, /button:is\(:hover,:active,:focus\)/u);
   assert.match(custom, /\.game-info\s*\{[^}]*border:\s*1px solid var\(--pico-muted-border-color\)[^}]*background:\s*var\(--pico-code-background-color\)/u);
   assert.match(custom, /\.player-toolbar,\s*\.player-controls,\s*\.player-setting\s*\{[^}]*flex-wrap:\s*wrap/u);
   assert.match(custom, /\.player-title\s*\{[^}]*text-align:\s*left/u);

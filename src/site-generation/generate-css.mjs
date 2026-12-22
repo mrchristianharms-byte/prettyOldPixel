@@ -19,8 +19,6 @@ export async function generateCss({
     keyframes: true,
     safelist: {
       standard: [":root", ":host", "html", "body", "data-theme", "light", "dark", /^h[1-6]$/u],
-      // Preserve compound pseudo-only rules such as Pico's heading spacing.
-      greedy: [/^:is$/u],
       variables: [...custom.matchAll(/var\((--[\w-]+)/gu)].map((match) => match[1]),
     },
   });

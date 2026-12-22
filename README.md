@@ -57,7 +57,8 @@ Erklärungstexte entfallen.
 
 ## Schnellstart
 
-Voraussetzung: **Node.js 22 oder neuer mit npm**. Projektabhängigkeiten zuerst
+Voraussetzung für die lokale Installation: **Node.js 22.12 oder neuer mit npm**.
+Der produktive Build benötigt Node.js 22 oder neuer. Projektabhängigkeiten zuerst
 mit `npm ci` installieren; optionale Abruf- und Analyseschritte
 benötigen die unten aufgeführten externen Werkzeuge.
 Alle Befehle im Projektverzeichnis ausführen.

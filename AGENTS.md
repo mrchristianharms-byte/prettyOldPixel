@@ -124,7 +124,8 @@ Die Links im [ADR-Index](doc/adr/README.md) führen zu allen Entscheidungen.
 - Verhaltensänderungen mit passenden Tests absichern. Bei Verschiebungen auch
   Imports, npm-Targets, Dokumentationslinks und `applyTo`-Muster aktualisieren.
 - Maßgeblich für Befehle sind [package.json](package.json) und
-  [GitHub-Workflows](.github/workflows/). Node.js 22 oder neuer verwenden.
+  [GitHub-Workflows](.github/workflows/). Node.js 22 oder neuer verwenden;
+  die lokale Installation mit Entwicklungsabhängigkeiten benötigt 22.12 oder neuer.
 
 | Befehl | Verwendung |
 |---|---|

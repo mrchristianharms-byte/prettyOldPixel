@@ -4,13 +4,13 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "terser": "^5.44.0",
-    "turndown": "^7.2.4",
+    "terser": "^5.51.0",
+    "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2"
   },
   "devDependencies": {
-    "purgecss": "^7.0.2",
-    "sharp": "^0.35.5"
+    "purgecss": "^9.1.0",
+    "sharp": "^0.35.6"
   },
   "overrides": {
     "purgecss": {

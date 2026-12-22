@@ -228,7 +228,8 @@ Grundlagen: [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288),
 
 ## Lokal bauen
 
-Voraussetzung: Node.js 22 oder neuer.
+Voraussetzung für die lokale Installation einschließlich Entwicklungsabhängigkeiten:
+Node.js 22.12 oder neuer. Der produktive Build benötigt Node.js 22 oder neuer.
 
 ```sh
 npm ci
