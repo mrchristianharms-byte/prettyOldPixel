@@ -187,9 +187,9 @@ ${stats.publishers.length ? `<figure class="statistics-chart">${publisherStatist
 <section aria-labelledby="statistik-gemeinsamkeiten"><h2 id="statistik-gemeinsamkeiten">Gemeinsamkeiten zwischen Genre und Publisher</h2>
 <p>Die Tabelle zeigt gemeinsame Spiele je Genre-Publisher-Kombination. Die Zuordnung beschreibt den Katalog, nicht eine Ursache oder die Gesamtheit aller Veröffentlichungen eines Unternehmens.</p>
 ${stats.combinations.length ? `<div class="statistics-table-scroll"><table class="statistics-table combination-statistics">
-<thead><tr><th scope="col">Genre</th><th scope="col">Publisher</th><th scope="col">Gemeinsame Spiele</th><th scope="col">Spiele</th></tr></thead><tbody>
+<thead><tr><th scope="col">Genre</th><th scope="col">Publisher</th><th scope="col" class="table-number">Gemeinsame Spiele</th><th scope="col">Spiele</th></tr></thead><tbody>
 ${stats.combinations.slice(0, 10).map((entry) => `<tr><th scope="row">${escapeHtml(entry.genre)}</th><td>${escapeHtml(entry.publisher)}</td>
-<td>${number(entry.count)}</td>
+<td class="table-number">${number(entry.count)}</td>
 <td><details><summary>Gemeinsame Spiele ansehen</summary>${gameList(entry.games, href)}</details></td></tr>`).join("")}
 </tbody></table></div>` : "<p>Es gibt keine Genre-Publisher-Kombination mit mindestens zwei gemeinsamen Spielen.</p>"}
 <p>Die vollständige Spieleübersicht verlinkt auf die vorhandenen Genre- und Publisherlisten; die Beschriftungen der Genre- und Publisher-Diagramme führen direkt zu diesen Listen bzw. bei Einzelzuordnungen zur Spieleseite.</p></section>`;

@@ -88,6 +88,33 @@ test("rankt Spiele nach Videos des Jahres und kennzeichnet neue Reihen", () => {
   assert.deepEqual(year.newGames.map(({ id }) => id), ["alpha", "beta"]);
 });
 
+test("summiert Aufrufe der Spielvideos je Jahr und kennzeichnet unvollständige Werte in der Tabelle", () => {
+  const gamma = game("gamma", "Gamma");
+  const delta = game("delta", "Delta");
+  const videos = [
+    video("old", "2019-12-30T10:00:00Z", 60, { games: [alpha], viewCount: 10000 }),
+    video("boundary", "2019-12-31T23:30:00Z", 60, { games: [alpha], viewCount: 1200 }),
+    video("shared", "2020-03-01T10:00:00Z", 60, { games: [alpha, beta], viewCount: 300 }),
+    video("missing", "2020-04-01T10:00:00Z", 60, { games: [alpha] }),
+    video("zero", "2020-05-01T10:00:00Z", 60, { games: [beta], viewCount: 0 }),
+    video("unknown", "2020-06-01T10:00:00Z", 60, { games: [gamma] }),
+    video("only-zero", "2020-07-01T10:00:00Z", 60, { games: [delta], viewCount: 0 }),
+  ];
+  const stats = yearStatistics({ ...model, games: [alpha, beta, gamma, delta], videos });
+  const year = stats.years.find((entry) => entry.year === 2020);
+  assert.deepEqual(year.topGames.map(({ game: { id }, views: { total, known, missing } }) => [id, total, known, missing]), [
+    ["alpha", 1500, 2, 1], ["beta", 300, 2, 0], ["delta", 0, 1, 0], ["gamma", 0, 0, 1],
+  ]);
+  const page = yearPageMarkup(stats, 2020, { href: (route) => `/${route}`, videoItem: (item) => item.title });
+  const section = page.match(/<section aria-labelledby="statistik-top10">([\s\S]*?)<\/section>/u)?.[1];
+  assert.ok(section);
+  assert.match(section, /<th scope="col" class="table-number">Videos<\/th><th scope="col" class="table-number">Aufrufe<\/th>/u);
+  assert.match(section, /Alpha<\/a><\/th><td class="table-number">3<\/td><td class="table-number">1\.500 \(Teilsumme\)<\/td>/u);
+  assert.match(section, /Beta &lt;b&gt;<\/a><\/th><td class="table-number">2<\/td><td class="table-number">300<\/td>/u);
+  assert.match(section, /Delta<\/a><\/th><td class="table-number">1<\/td><td class="table-number">0<\/td>/u);
+  assert.match(section, /Gamma<\/a><\/th><td class="table-number">1<\/td><td class="table-number">k\. A\.<\/td>/u);
+});
+
 test("lässt bei großen Aufrufzahlen Platz zwischen Achsenwerten und Achsentitel", () => {
   const stats = yearStatistics({ ...model, videos: [video("large", "2020-01-01T10:00:00Z", 60, { viewCount: 68432 })] });
   const overview = yearOverviewMarkup(stats, { href: (route) => `/${route}` });
@@ -128,7 +155,7 @@ test("zeigt Kategorien in der Jahresübersicht als Tabellen und auf Jahresseiten
   const categories = overview.match(/<section aria-labelledby="statistik-kategorien">([\s\S]*?)<\/section>/u)?.[1];
   assert.ok(categories);
   assert.doesNotMatch(categories, /<svg\b/u);
-  assert.match(categories, /<a href="\/spiele\/">re\.play<\/a><\/th><td>4<\/td><td>1:40 h<\/td>/u);
+  assert.match(categories, /<a href="\/spiele\/">re\.play<\/a><\/th><td class="table-number">4<\/td><td class="table-number">1:40 h<\/td>/u);
   assert.match(categories, /Videos je Kategorie und Jahr/u);
   assert.match(overview, /id="videos-per-year-chart-title"/u);
   assert.match(overview, /id="hours-per-year-chart-title"/u);

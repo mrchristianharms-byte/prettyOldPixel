@@ -73,6 +73,7 @@ export function yearStatistics(model) {
     const games = [...groups].map(([id, gameVideos]) => ({
       game: gameById.get(id),
       count: gameVideos.length, seconds: sum(gameVideos), unknownDurations: unknownDurations(gameVideos),
+      views: viewStatistics(gameVideos),
       startedInYear: firstGameYear.get(id) === year, firstYear: firstGameYear.get(id),
     })).filter((entry) => entry.game)
       .sort((a, b) => b.count - a.count || b.seconds - a.seconds || byGermanName(a.game.name, b.game.name));

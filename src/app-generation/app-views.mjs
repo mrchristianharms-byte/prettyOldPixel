@@ -82,11 +82,11 @@ export function gameTableBody(games, model, sort = "video", direction = -1) {
     if (av === null || bv === null) return av === null ? (bv === null ? a.game.name.localeCompare(b.game.name, "de") : 1) : -1;
     return direction * (typeof av === "string" ? av.localeCompare(bv, "de") : av - bv) || a.game.name.localeCompare(b.game.name, "de");
   });
-  return rows.map(({ game, videos, first }) => `<tr><td>${first ? new Date(first.publishedAt).getUTCFullYear() : "Unbekannt"}</td>
-<th scope="row">${link(game.route, game.name)}</th><td>${game.releaseYear ?? "Unbekannt"}</td>
+  return rows.map(({ game, videos, first }) => `<tr><td class="table-number">${first ? new Date(first.publishedAt).getUTCFullYear() : "Unbekannt"}</td>
+<th scope="row">${link(game.route, game.name)}</th><td class="table-number">${game.releaseYear ?? "Unbekannt"}</td>
 <td>${platforms(game).map(e).join("<br>") || "Unbekannt"}</td><td>${(gameData(game).genres ?? []).map(e).join("<br>") || "Unbekannt"}</td>
 <td>${first ? `<a href="${e(appHref(game.route, first.id))}"><img data-online-src="${e(first.thumbnailUrl)}" width="128" height="72" alt="${e(`Videovorschau: ${game.name}`)}" loading="lazy"></a>` : "Unbekannt"}</td>
-<td>${e(total(videos))}</td><td>${[
+<td class="table-number">${e(total(videos))}</td><td>${[
     ...game.playlists.map((playlist) => externalLink(playlist.url, playlist.title)),
     ...(gameData(game).evidence?.sourceUrl ? [externalLink(gameData(game).evidence.sourceUrl, "MobyGames")] : []),
     ...game.series.entries.filter((entry) => entry.phase.id === "conclusion").slice(0, 1)
@@ -102,8 +102,8 @@ ${gamePageNavigation(route, appHref)}
 <label>Spiele suchen<input type="search" name="search" placeholder="Spiel suchen"></label><button type="reset" aria-label="Filter zurücksetzen" title="Filter zurücksetzen">↺</button></form>
 <p id="app-game-count" role="status">${games.length} von ${count(games.length, "Spiel", "Spielen")}</p>
 ${table ? `<div class="overflow-auto" role="region" aria-label="Spieletabelle" tabindex="0"><table class="app-game-table"><thead><tr>
-${[["video", "Erstvideo"], ["title", "Titel"], ["release", "Jahr"]].map(([key, label]) => `<th scope="col" aria-sort="${key === "video" ? "descending" : "none"}"><button data-sort="${key}">${label} ↕</button></th>`).join("")}
-<th scope="col">Plattform</th><th scope="col">Genre</th><th scope="col">Videovorschau</th><th scope="col" aria-sort="none"><button data-sort="duration">Länge ↕</button></th><th scope="col">Weiteres</th></tr></thead><tbody id="app-game-results">${gameTableBody(games, model)}</tbody></table></div>`
+${[["video", "Erstvideo"], ["title", "Titel"], ["release", "Jahr"]].map(([key, label]) => `<th scope="col"${key === "title" ? "" : ' class="table-number"'} aria-sort="${key === "video" ? "descending" : "none"}"><button data-sort="${key}">${label} ↕</button></th>`).join("")}
+<th scope="col">Plattform</th><th scope="col">Genre</th><th scope="col">Videovorschau</th><th scope="col" class="table-number" aria-sort="none"><button data-sort="duration">Länge ↕</button></th><th scope="col">Weiteres</th></tr></thead><tbody id="app-game-results">${gameTableBody(games, model)}</tbody></table></div>`
     : `<div class="app-grid" id="app-game-results">${gameCards(games, model)}</div>`}`;
 }
 
@@ -255,8 +255,8 @@ ${model.unresolvedMagazines.length ? `<h2>Weitere Blätterabende</h2>${videoList
     const years = [...new Set(magazine.issues.map((issue) => issue.year))].sort((a, b) => (a ?? Infinity) - (b ?? Infinity));
     const known = years.filter((year) => year !== null);
     const calendar = known.length ? `<div class="overflow-auto" role="region" aria-label="Ausgabenkalender" tabindex="0"><table><caption>Ausgaben nach Jahr und Monat / Nummer</caption>
-<thead><tr><th scope="col">Ausgabe</th>${known.map((year) => `<th scope="col">${year}</th>`).join("")}</tr></thead><tbody>
-${Array.from({ length: 12 }, (_, index) => `<tr><th scope="row">${index + 1}</th>${known.map((year) => `<td>${magazine.issues.filter((issue) =>
+<thead><tr><th scope="col">Ausgabe</th>${known.map((year) => `<th scope="col" class="table-number">${year}</th>`).join("")}</tr></thead><tbody>
+${Array.from({ length: 12 }, (_, index) => `<tr><th scope="row" class="table-number">${index + 1}</th>${known.map((year) => `<td class="table-number">${magazine.issues.filter((issue) =>
       !issue.special && issue.year === year && (issue.months[0] ?? issue.number) === index + 1).map((issue) => link(issue.route, issue.label)).join(" · ")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : "";
     return { title: magazine.name, body: `${calendar}${years.map((year) => `<section><h2>Jahrgang ${year ?? "unbekannt"} – Ausgaben</h2>${itemList(magazine.issues.filter((issue) => issue.year === year).map((issue) =>
       `${link(issue.route, issue.label)}${issue.special ? " (Sonderheft)" : ""} (${videosCount(issue.videos)}) ${archiveLinks(issue.archives)}`))}</section>`).join("")}<h2>Alle Videos</h2>${listing(byIds(magazine.videos), route)}` };

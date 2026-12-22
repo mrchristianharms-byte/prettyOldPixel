@@ -97,6 +97,7 @@ h1, h2, h3, h4, h5, h6 { font-size: clamp(1.05rem, 1.8vw, 1.25rem); line-height:
 .magazine-calendar th, .magazine-calendar td { padding: .15rem .4rem; text-align: center; white-space: nowrap; }
 .magazine-calendar td:empty::after { color: var(--pico-muted-color); content: "—"; }
 .magazine-calendar a { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5rem; min-height: 1.5rem; }
+table .table-number { text-align: right; font-variant-numeric: tabular-nums; }
 .magazine-calendar-mobile { display: none; }
 @media (max-width: 767px) {
   .magazine-calendar-scroll { display: none; }

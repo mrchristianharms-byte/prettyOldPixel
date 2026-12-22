@@ -376,12 +376,12 @@ function renderMagazinePages(model, siteConfig, add) {
     }
     return `<div class="magazine-calendar-scroll"><table class="magazine-calendar">
 <caption>Ausgaben nach Jahr und Nummer; Jahreszahlen springen zum jeweiligen Jahrgang.</caption>
-<thead><tr><th scope="col">Ausgabe</th>${magazine.years.map((year) => `<th scope="col"><a href="${escapeHtml(yearHref(year))}">${year.year}</a></th>`).join("")}</tr></thead>
+<thead><tr><th scope="col">Ausgabe</th>${magazine.years.map((year) => `<th scope="col" class="table-number"><a href="${escapeHtml(yearHref(year))}">${year.year}</a></th>`).join("")}</tr></thead>
 <tbody>${Array.from({ length: 12 }, (_, index) => {
       const month = index + 1;
-      return `<tr><th scope="row">${month}</th>${magazine.years.map((year) => {
+      return `<tr><th scope="row" class="table-number">${month}</th>${magazine.years.map((year) => {
         const links = cells.get(`${year.year}:${month}`) ?? [];
-        return `<td>${links.join(" · ")}</td>`;
+        return `<td class="table-number">${links.join(" · ")}</td>`;
       }).join("")}</tr>`;
     }).join("")}</tbody>
 </table></div><nav class="magazine-calendar-mobile" aria-label="Jahrgänge von ${escapeHtml(magazine.name)}"><ul class="year-list">${magazine.years.map((year) => `<li><a href="${escapeHtml(yearHref(year))}">${year.year}</a></li>`).join("")}</ul></nav>`;
@@ -632,8 +632,8 @@ ${!data ? "<p>Weitere Spielinformationen sind derzeit nicht verfügbar.</p>" : "
 ${evidence?.companySource ? `<p>Quelle für Entwickler und Publisher: ${externalLink(evidence.companySource.url, evidence.companySource.label)}</p>` : ""}
 ${additional.length ? `<details><summary>Weitere Veröffentlichungen (${additional.length})</summary>
 <div class="overflow-auto"><table class="release-table"><caption>Veröffentlichungen für ${escapeHtml([...new Set([...scope.platforms, ...additionalReleases.flatMap((entry) => entry.platforms)])].join(", "))}</caption>
-<thead><tr>${supplementary.length ? '<th scope="col">Veröffentlichung</th>' : ""}<th scope="col">Plattform</th><th scope="col">Jahr</th><th scope="col">Entwickler</th><th scope="col">Publisher</th><th scope="col">Länder</th></tr></thead>
-<tbody>${additional.map((release) => `<tr>${supplementary.length ? `<td>${release.sourceTitle ? `${escapeHtml(release.sourceTitle)} ${gameReleaseSource(release.sourceUrl, true)}` : escapeHtml(game.name)}</td>` : ""}<td>${missing(release.platform)}</td><td>${missing(release.year)}</td><td>${linked("developer", release.developer)}</td><td>${linked("publisher", release.publisher)}${release.publisherLabel ? ` (${escapeHtml(release.publisherLabel)})` : ""}</td><td>${countries(release, true)}</td></tr>`).join("")}</tbody>
+<thead><tr>${supplementary.length ? '<th scope="col">Veröffentlichung</th>' : ""}<th scope="col">Plattform</th><th scope="col" class="table-number">Jahr</th><th scope="col">Entwickler</th><th scope="col">Publisher</th><th scope="col">Länder</th></tr></thead>
+<tbody>${additional.map((release) => `<tr>${supplementary.length ? `<td>${release.sourceTitle ? `${escapeHtml(release.sourceTitle)} ${gameReleaseSource(release.sourceUrl, true)}` : escapeHtml(game.name)}</td>` : ""}<td>${missing(release.platform)}</td><td class="table-number">${missing(release.year)}</td><td>${linked("developer", release.developer)}</td><td>${linked("publisher", release.publisher)}${release.publisherLabel ? ` (${escapeHtml(release.publisherLabel)})` : ""}</td><td>${countries(release, true)}</td></tr>`).join("")}</tbody>
 </table></div></details>` : ""}</section>`;
 }
 

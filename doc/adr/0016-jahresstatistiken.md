@@ -82,7 +82,9 @@ Likes und Kommentare werden weiterhin nicht ausgewertet.
 - Top 10: Pro Jahr werden die Videos dieses Jahres mit Spielzuordnung nach
   Spiel gruppiert und nach Videoanzahl, dann Laufzeit, dann Name sortiert.
   Läuft eine Reihe über mehrere Jahre, zählen je Jahr nur die Folgen dieses
-  Jahres; die Tabelle nennt „Neu in diesem Jahr“ oder „Seit <Jahr>“.
+  Jahres; die Tabelle nennt „Neu in diesem Jahr“ oder „Seit <Jahr>“ und
+  summiert die gespeicherten Gesamtaufrufe dieser Folgen je Spiel.
+  Fehlende Aufrufzahlen werden als Teilsumme oder „k. A.“ kenntlich gemacht.
   Ein Video mit mehreren Spielen zählt für jedes dieser Spiele.
 - Das neueste Jahr kann unvollständig sein; die Seite weist darauf hin.
 - Abschlussgespräche und Fazits verwenden die vorhandene Phase

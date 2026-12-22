@@ -85,8 +85,8 @@ function keyFigures(entries, id) {
 
 function categoryTable(categories, href) {
   return `<div class="statistics-table-scroll"><table class="statistics-table">
-<thead><tr><th scope="col">Kategorie</th><th scope="col">Videos</th><th scope="col">Laufzeit</th></tr></thead><tbody>
-${categories.map((entry) => `<tr><th scope="row">${entry.route ? `<a href="${href(entry.route)}">${escapeHtml(entry.name)}</a>` : escapeHtml(entry.name)}</th><td>${numberLabel(entry.count)}</td><td>${totalDurationLabel(entry.seconds)}</td></tr>`).join("")}
+<thead><tr><th scope="col">Kategorie</th><th scope="col" class="table-number">Videos</th><th scope="col" class="table-number">Laufzeit</th></tr></thead><tbody>
+${categories.map((entry) => `<tr><th scope="row">${entry.route ? `<a href="${href(entry.route)}">${escapeHtml(entry.name)}</a>` : escapeHtml(entry.name)}</th><td class="table-number">${numberLabel(entry.count)}</td><td class="table-number">${totalDurationLabel(entry.seconds)}</td></tr>`).join("")}
 </tbody></table></div>`;
 }
 
@@ -130,8 +130,8 @@ ${chartFigure(columnChartSvg(hoursByYear, {
     description: `Balkendiagramm der Videolaufzeit in Stunden pro Jahr: ${stats.years.map((entry) => `${entry.year}: ${totalDurationLabel(entry.seconds)}`).join(", ")}. Die senkrechte Achse beginnt bei null.`,
   }), "Videolaufzeit pro Jahr")}
 <div class="statistics-table-scroll"><table class="statistics-table">
-<thead><tr><th scope="col">Jahr</th><th scope="col">Videos</th><th scope="col">Laufzeit</th><th scope="col">Ø Länge</th><th scope="col">Spiele mit Videos</th><th scope="col">Abschluss / Fazit</th></tr></thead><tbody>
-${stats.years.map((entry) => `<tr><th scope="row"><a href="${escapeHtml(sectionHref(entry.route, "statistik-kennzahlen"))}">${entry.year}</a></th><td>${numberLabel(entry.videos)}</td><td>${totalDurationLabel(entry.seconds)}</td><td>${entry.averageSeconds === null ? "unbekannt" : durationLabel(entry.averageSeconds)}</td><td>${numberLabel(entry.activeGames)}</td><td>${numberLabel(entry.conclusions.length)}</td></tr>`).join("")}
+<thead><tr><th scope="col" class="table-number">Jahr</th><th scope="col" class="table-number">Videos</th><th scope="col" class="table-number">Laufzeit</th><th scope="col" class="table-number">Ø Länge</th><th scope="col" class="table-number">Spiele mit Videos</th><th scope="col" class="table-number">Abschluss / Fazit</th></tr></thead><tbody>
+${stats.years.map((entry) => `<tr><th scope="row" class="table-number"><a href="${escapeHtml(sectionHref(entry.route, "statistik-kennzahlen"))}">${entry.year}</a></th><td class="table-number">${numberLabel(entry.videos)}</td><td class="table-number">${totalDurationLabel(entry.seconds)}</td><td class="table-number">${entry.averageSeconds === null ? "unbekannt" : durationLabel(entry.averageSeconds)}</td><td class="table-number">${numberLabel(entry.activeGames)}</td><td class="table-number">${numberLabel(entry.conclusions.length)}</td></tr>`).join("")}
 </tbody></table></div></section>
 <section aria-labelledby="statistik-aufrufe"><h2 id="statistik-aufrufe">Aufrufe nach Veröffentlichungsjahr</h2>
 <p>Die Zahlen zeigen die bisher insgesamt auf YouTube gezählten Aufrufe der Videos ihres jeweiligen Veröffentlichungsjahres, nicht die Aufrufe innerhalb dieses Jahres.</p>
@@ -150,8 +150,8 @@ ${chartFigure(columnChartSvg(conclusionsByYear, {
 ${categoryTable(categories, href)}
 <h3>Videos je Kategorie und Jahr</h3>
 <div class="statistics-table-scroll"><table class="statistics-table">
-<thead><tr><th scope="col">Jahr</th>${categories.map((entry) => `<th scope="col">${escapeHtml(entry.name)}</th>`).join("")}</tr></thead><tbody>
-${stats.years.map((year) => `<tr><th scope="row"><a href="${escapeHtml(sectionHref(year.route, "statistik-kategorien"))}">${year.year}</a></th>${year.categories.map((entry) => `<td>${numberLabel(entry.count)}</td>`).join("")}</tr>`).join("")}
+<thead><tr><th scope="col" class="table-number">Jahr</th>${categories.map((entry) => `<th scope="col" class="table-number">${escapeHtml(entry.name)}</th>`).join("")}</tr></thead><tbody>
+${stats.years.map((year) => `<tr><th scope="row" class="table-number"><a href="${escapeHtml(sectionHref(year.route, "statistik-kategorien"))}">${year.year}</a></th>${year.categories.map((entry) => `<td class="table-number">${numberLabel(entry.count)}</td>`).join("")}</tr>`).join("")}
 </tbody></table></div>
 <p class="meta">Ein Video zählt nur einmal: zuerst nach Bereich (z. B. Hardware, Interviews), dann als Blätterabend, sonst als Video zu einem Spiel.</p></section>`;
 }
@@ -224,8 +224,8 @@ ${chartFigure(categoryChartSvg(topEntries, {
     idPrefix: "top-games", title: `Top 10 re.play-Spiele ${year}`, emptyDescription: "Keine Spiele.", right: 110,
   }), `Top 10 re.play-Spiele ${year}`, "Die Beschriftungen verlinken auf die Spieleseiten.")}
 <div class="statistics-table-scroll"><table class="statistics-table">
-<thead><tr><th scope="col">Rang</th><th scope="col">Spiel</th><th scope="col">Videos</th><th scope="col">Laufzeit</th><th scope="col">Reihe</th></tr></thead><tbody>
-${entry.topGames.map((game, rank) => `<tr><td>${rank + 1}</td><th scope="row"><a href="${href(game.game.route)}">${escapeHtml(game.game.name)}</a></th><td>${numberLabel(game.count)}</td><td>${durationNote(game.seconds, game.unknownDurations)}</td><td>${game.startedInYear ? "Neu in diesem Jahr" : `Seit ${game.firstYear}`}</td></tr>`).join("")}
+<thead><tr><th scope="col" class="table-number">Rang</th><th scope="col">Spiel</th><th scope="col" class="table-number">Videos</th><th scope="col" class="table-number">Aufrufe</th><th scope="col" class="table-number">Laufzeit</th><th scope="col">Reihe</th></tr></thead><tbody>
+${entry.topGames.map((game, rank) => `<tr><td class="table-number">${rank + 1}</td><th scope="row"><a href="${href(game.game.route)}">${escapeHtml(game.game.name)}</a></th><td class="table-number">${numberLabel(game.count)}</td><td class="table-number">${game.views.known ? `${numberLabel(game.views.total)}${game.views.missing ? " (Teilsumme)" : ""}` : "k. A."}</td><td class="table-number">${durationNote(game.seconds, game.unknownDurations)}</td><td>${game.startedInYear ? "Neu in diesem Jahr" : `Seit ${game.firstYear}`}</td></tr>`).join("")}
 </tbody></table></div>` : `<p>${year} wurden keine Videos zu Spielen veröffentlicht.</p>`}</section>
 ${entry.newGames.length ? `<section aria-labelledby="statistik-neue-spiele"><h2 id="statistik-neue-spiele">Neue Spiele in ${year}</h2>
 <p>${countLabel(entry.newGames.length, "Spiel hat", "Spiele haben")} ${year} das erste Video erhalten.</p>

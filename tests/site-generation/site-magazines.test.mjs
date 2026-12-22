@@ -620,6 +620,8 @@ test("zeigt für Zeitschriften mit mehr als 30 Videos einen verlinkten Jahreskal
 
   assert.ok(table);
   assert.equal((table.match(/<tr>/gu) ?? []).length, 13);
+  assert.match(table, /<th scope="row" class="table-number">1<\/th><td class="table-number">/u);
+  assert.match(table, /<th scope="col" class="table-number"><a href="#jahr-1990">1990<\/a><\/th>/u);
   for (const year of [1990, 1991, 1992]) {
     assert.ok(table.includes(`<a href="#jahr-${year}">${year}</a>`));
     assert.ok(overview.includes(`<section id="jahr-${year}">`));

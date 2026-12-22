@@ -129,6 +129,10 @@ test("Offline-App übernimmt Aufrufzahlen und zeigt dieselbe Monatsstatistik", (
   const page = renderView(app, { route: `statistik/${year}/` });
   assert.match(page.body, /id="views-per-month-chart-title"/u);
   assert.match(page.body, /Aufrufe nach Veröffentlichungsmonat/u);
+  const gamePage = renderView(app, { route: "statistik/2020/" });
+  const topGames = gamePage.body.match(/<section aria-labelledby="statistik-top10">([\s\S]*?)<\/section>/u)?.[1];
+  assert.ok(topGames);
+  assert.match(topGames, /<th scope="col" class="table-number">Videos<\/th><th scope="col" class="table-number">Aufrufe<\/th>/u);
 });
 
 test("App-Routing erhält Video, Kapitel und öffentliche Teilen-Links", () => {
@@ -187,7 +191,7 @@ test("Spielefilter und Sortierung funktionieren auf demselben Datenstand", () =>
   assert.ok(html.indexOf(">M</a>") < html.indexOf(">Z</a>"));
   const tableView = renderView(data, { route: "spiele/uebersicht/" });
   assert.match(tableView.body, /<table class="app-game-table"><thead><tr>/u);
-  assert.match(tableView.body, /<th scope="col" aria-sort="descending"><button data-sort="video">Erstvideo ↕<\/button><\/th>/u);
+  assert.match(tableView.body, /<th scope="col" class="table-number" aria-sort="descending"><button data-sort="video">Erstvideo ↕<\/button><\/th>/u);
   const hostile = { ...game, name: '<script>alert("x")</script>' };
   assert.doesNotMatch(gameTableBody([hostile], data), /<script>/u);
 });

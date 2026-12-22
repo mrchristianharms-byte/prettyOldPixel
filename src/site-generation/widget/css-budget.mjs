@@ -27,7 +27,7 @@ export const sharedLayoutRules = [
   ".visually-hidden", ".skip-link", ".breadcrumbs", ".breadcrumb-separator", ".meta",
   ".lead", ".home-statistics", ".stats-grid", ".stat-note", ".theme-grid", ".theme-count",
   ".theme-ranking", ".theme-ranking-entry", ".release-table", ".release-country",
-  ".game-info", ".year-list", ".magazine-calendar-scroll", ".magazine-calendar",
+  ".game-info", ".year-list", ".magazine-calendar-scroll", ".magazine-calendar", ".table-number",
   ".magazine-calendar-mobile", ".game-catalog", ".issue-group", ".video-panels",
   ".detail-page", ".detail-layout", ".detail-main", ".detail-heading", ".detail-information",
 ];

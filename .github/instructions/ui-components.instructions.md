@@ -1,6 +1,6 @@
 ---
 description: "Regeln fuer kompakte UI-Komponenten: Kacheln, Metadaten, Datumsangaben, Laufzeiten und Mengenangaben."
-applyTo: "src/site-generation/**/*.mjs,src/site-generation/site.css,src/generate-site.mjs,tests/site-generation/**/*.test.mjs,tests/content-data/site-*.test.mjs,tests/app-generation/site-*.test.mjs,tests/ai-bot-generation/site-*.test.mjs"
+applyTo: "src/site-generation/**/*.mjs,src/site-generation/site.css,src/generate-site.mjs,src/app-generation/**/*.{mjs,js,css},tests/site-generation/**/*.test.mjs,tests/content-data/*.test.mjs,tests/app-generation/site-*.test.mjs,tests/ai-bot-generation/site-*.test.mjs"
 ---
 
 # Kompakte UI-Komponenten
@@ -29,6 +29,9 @@ applyTo: "src/site-generation/**/*.mjs,src/site-generation/site.css,src/generate
 - Mengen sprachlich korrekt anzeigen: `1 Video`, `0 Videos`, `2 Videos`;
   `1 Jahrgang`, `0 Jahrgänge`, `2 Jahrgänge`. Gemeinsame Formatierungshelfer
   verwenden; die Regel gilt auch fuer Listen, Detailseiten und Metadaten.
+- Numerische Tabellenspalten in Website und Offline-App einschliesslich
+  Spaltenueberschrift rechtsbuendig ausrichten; dazu `table-number` verwenden.
+  Dazu zaehlen auch Jahreszahlen, Rang, Laufzeiten und numerische Kalenderzellen.
 - Auf allen Seiten Datumsangaben ohne sichtbare Zeitzone darstellen:
   keine Zusaetze wie `Europe/Berlin`, `UTC`, `MEZ`, `MESZ`, `GMT`,
   `Z` oder numerische UTC-Offsets an Datumsanzeigen anhaengen.

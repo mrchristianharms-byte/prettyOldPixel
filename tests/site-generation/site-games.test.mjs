@@ -90,9 +90,9 @@ test("zeigt alle Spiele in einer zusätzlichen Tabelle nach erstem Videojahr und
   assert.equal(rows.length, 4);
   assert.deepEqual(rows.map((row) => row.match(/<th scope="row"><a[^>]*>(.*?)<\/a>/u)[1]),
     ["Zeta", "Alpha", "Beta", "Ohne Datum"]);
-  assert.deepEqual(rows.map((row) => row.match(/<td>(.*?)<\/td>/u)[1]),
+  assert.deepEqual(rows.map((row) => row.match(/<td class="table-number">(.*?)<\/td>/u)[1]),
     ["2021", "2020", "2020", "Unbekannt"]);
-  assert.ok(rows.every((row) => row.includes("<td>1990</td>") && row.includes("<td>Amiga<br>DOS</td>")));
+  assert.ok(rows.every((row) => row.includes('<td class="table-number">1990</td>') && row.includes("<td>Amiga<br>DOS</td>")));
   assert.ok(rows[0].includes(`src="https://i.ytimg.com/vi/${videoId(0)}/mqdefault.jpg"`));
   assert.match(rows[0], /href="\.\.\/spiel-0\/"/u);
   for (const file of ["spiele/index.html", "spiele/seite/2/index.html"]) {
@@ -186,9 +186,9 @@ test("liefert Sortierdaten, Filter und belegte externe Links ausschließlich in 
   input.videos.videos.forEach((video) => { video.durationSeconds = 3600; });
   const { pages } = render(input);
   const html = pages.get("spiele/uebersicht/index.html").html;
-  assert.match(html, /<th scope="col" aria-sort="descending">Erstvideo <button/u);
-  assert.match(html, /<th scope="col">Länge <button/u);
-  assert.ok(html.includes("<td>2:00h</td>"));
+  assert.match(html, /<th scope="col" class="table-number" aria-sort="descending">Erstvideo <button/u);
+  assert.match(html, /<th scope="col" class="table-number">Länge <button/u);
+  assert.ok(html.includes('<td class="table-number">2:00h</td>'));
   assert.ok(html.includes('<script defer src="../../assets/game-table.js"></script>'));
   assert.ok(html.includes('<div class="game-table-controls" data-game-table-controls hidden>'));
   assert.match(html, /<div class="game-table-toolbar">\s*<div><p class="game-table-summary" role="status" aria-live="polite"><span data-game-table-count>1 von 1 Spiel<\/span>\s*<span data-game-table-filters>Filter: Alle Systeme · Alle Genres<\/span>\s*<span data-game-table-sort>Sortierung: Erstvideo: neueste zuerst<\/span><\/p><\/div>\s*<div class="game-table-controls"/u);
@@ -745,7 +745,7 @@ test("Akalabeth behält Apple II als Hauptversion und zeigt Ultima Collection al
   const table = html.match(/<details><summary>Weitere Veröffentlichungen[\s\S]*?<\/details>/u)[0];
   assert.match(table, /Ultima Collection/u);
   assert.match(table, /mobygames\.com\/game\/1254\//u);
-  assert.match(table, /<td>DOS<\/td><td>1998<\/td>/u);
+  assert.match(table, /<td>DOS<\/td><td class="table-number">1998<\/td>/u);
   assert.match(table, /Electronic Arts/u);
   assert.match(table, /<table class="release-table">/u);
   assert.match(table, /<td><span class="release-country">United Kingdom<\/span><span class="release-country">United States<\/span><\/td>/u);
@@ -1076,7 +1076,7 @@ test("summiert Spiel-Laufzeiten über 24 Stunden und kennzeichnet fehlende Werte
     const grid = pages.get("spiele/index.html").html.match(/<ul class="catalog-grid">[\s\S]*?<\/ul>/u)[0];
     assert.ok(grid.includes(`<p class="meta">2 Videos</p><p class="meta">${expected}</p>`), expected);
     const table = pages.get("spiele/uebersicht/index.html").html;
-    assert.ok(table.includes(`<td>${compact}</td>`), compact);
+    assert.ok(table.includes(`<td class="table-number">${compact}</td>`), compact);
   }
 });
 
