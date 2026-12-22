@@ -67,7 +67,7 @@ Die Links im [ADR-Index](doc/adr/README.md) führen zu allen Entscheidungen.
 - **Abruf, Cache und Quellen:** 0001, 0006, 0008, 0010; offizielle
   YouTube-API und Veröffentlichungspipeline zusätzlich in 0013.
 - **Website, Navigation und Komponenten:** 0002–0005, 0007; Prozessseite
-  0013, Statistiken 0014, Einzelspiele und re.consider 0015.
+  0013, Statistiken 0014, Jahresstatistiken 0016, Einzelspiele und re.consider 0015.
 - **Offline-App:** 0009; gemeinsame Komponenten 0005 und Prozessdaten 0013.
 - **Markdown, Agentenzugang und öffentliche API:** 0011; gemeinsamer Build 0013.
 - **Hosting und Auslieferung:** 0012; Discovery-/Edge-Grenzen zusätzlich 0011.

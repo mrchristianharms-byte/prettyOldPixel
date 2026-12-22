@@ -88,6 +88,24 @@ test("verknüpft Quellen mit Herkunft, ohne Playlist-Titel als Spiele zu erfinde
   assert.deepEqual(input, before);
 });
 
+test("übernimmt und validiert optionale YouTube-Aufrufzahlen und Abrufzeitpunkte", () => {
+  const input = sources();
+  Object.assign(input.videos.videos[0], { viewCount: 0, viewCountFetchedAt: "2026-12-22T12:00:00Z" });
+  Object.assign(input.videos.videos[1], { viewCount: 123 });
+  const model = normalizeSources(input);
+  assert.equal(model.videoById.get("v0000000000").viewCount, 0);
+  assert.equal(model.videoById.get("v0000000000").viewCountFetchedAt, "2026-12-22T12:00:00.000Z");
+  assert.equal(model.videoById.get("v0000000001").viewCountFetchedAt, null);
+  assert.equal(model.videoById.get("v0000000002").viewCount, null);
+  for (const bad of [-1, 1.5, "12", Number.MAX_SAFE_INTEGER + 1]) {
+    input.videos.videos[0].viewCount = bad;
+    assert.throws(() => normalizeSources(input), /Ungültige Aufrufzahl/u);
+  }
+  input.videos.videos[0].viewCount = 1;
+  input.videos.videos[0].viewCountFetchedAt = "2026-02-30T12:00:00Z";
+  assert.throws(() => normalizeSources(input), /Ungültiger Abrufzeitpunkt/u);
+});
+
 test("ordnet die erste aktuelle Folge von Ultima Underworld II der bestätigten Spielplaylist zu", () => {
   const input = sources(1);
   const video = input.videos.videos[0];

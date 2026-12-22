@@ -1351,7 +1351,8 @@ Lokale Datenpflegebefehle tragen durchgehend das Präfix `dev:`.
 
 Das Script liest alle öffentlichen Videos eines YouTube-Kanals und speichert
 Video-ID, Titel, Beschreibung, Länge und Veröffentlichungsdatum in
-`cache/youtube-videos.json`.
+`cache/youtube-videos.json`. Ein separater API-Abruf ergänzt dort
+Aufrufzahlen und deren Abrufzeitpunkte.
 
 ### Abrufweg: YouTube Data API v3 oder anonym
 
@@ -1402,6 +1403,36 @@ erneuten Detailabruf aus. Titel-/Beschreibungskorrekturen älterer Videos
 werden dadurch nicht automatisch nachgeladen. Die Upload-Liste wird weiterhin
 inkrementell auf neue Videos geprüft. Playlist-Mitgliedschaften werden wie
 bisher bei jedem Abruf überprüft; sie sind keine unveränderlichen Videodetails.
+
+### Aufrufzahlen aktualisieren
+
+```sh
+npm run fetch:views
+```
+
+Dieser separate Schritt verwendet ausschließlich die YouTube Data API und
+benötigt `GOOGLE_YT_DATA_API_KEY`. Ohne Schlüssel gibt er eine Warnung aus;
+der übrige anonyme Video- und Playlistabruf funktioniert unverändert.
+Der tägliche Workflow führt ihn nach dem Videoabruf aus und speichert
+Änderungen zusammen mit dem Video-Cache.
+
+Beim ersten erfolgreichen Lauf werden alle gecachten Videos abgefragt, danach
+bei jedem Lauf die 50 neuesten nach Veröffentlichungszeitpunkt. Sobald
+14 Tage seit dem letzten vollständigen Abgleich vergangen sind, werden wieder
+alle Videos abgefragt. GitHub kann geplante Läufe verzögern; der nächste Lauf
+holt einen fälligen Abgleich nach. Die API erhält höchstens 50 Video-IDs pro
+Anfrage. Ein erfolgreicher Gesamtabgleich von 2.200 Videos benötigt 44
+Anfragen; der tägliche Abruf der neuesten 50 benötigt eine.
+
+Je Video stehen die Gesamtaufrufe zum Abrufzeitpunkt als `viewCount` und
+`viewCountFetchedAt` im Cache. `viewsLastFullSyncAt` am Cache-Objekt
+markiert den letzten vollständig durchgeführten API-Abgleich. Ein Video,
+das die API nicht oder ohne Aufrufzahl zurückliefert, behält seinen bisherigen
+Wert und Zeitstempel; der Lauf warnt darüber. Ein API- oder Validierungsfehler
+schreibt keine Teilaktualisierung; ein bereits fälliger Gesamtabgleich bleibt
+fällig. Aufrufzahlen sind keine im jeweiligen Veröffentlichungsjahr erzielten
+Aufrufe. Der Website-Build bleibt offline und verwendet die gespeicherten
+Werte für die Jahresstatistik.
 
 ## YouTube-Playlists cachen
 
@@ -2407,6 +2438,7 @@ Architecture Decision Records liegen in `doc/adr/`:
 - [ADR 0013: Statische Prozessseite zur Entstehung der Website (lokal implementiert; SVG und Animationen geprüft)](adr/0013-statische-prozessseite-zur-entstehung-der-website.md)
 - [ADR 0014: Spielestatistiken für re.play (vorgeschlagen; Bestandsauswertung und SVG-Konzept)](adr/0014-spielestatistiken-fuer-re-play.md)
 - [ADR 0015: re.consider-Spiele in Spieleliste und Statistiken (vorgeschlagen; Prüfung mit Spielliste und Importweg)](adr/0015-re-consider-spiele-im-katalog.md)
+- [ADR 0016: Jahresstatistiken (umgesetzt; Statistikseiten je Jahr)](adr/0016-jahresstatistiken.md)
 
 ## GitHub Pages veröffentlichen
 

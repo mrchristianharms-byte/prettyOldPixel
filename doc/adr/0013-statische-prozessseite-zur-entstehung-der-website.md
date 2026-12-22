@@ -331,6 +331,11 @@ desselben Workflow-Rahmens.
    den Pages-Workflow, auch ohne Cacheänderung. Bei Fehler oder Abbruch
    wird der nachfolgende Pages-Testjob übersprungen.
 
+Nachtrag: Der Workflow aktualisiert zusätzlich über `fetch:views` die
+Aufrufzahlen im Video-Cache, bei vorhandenem API-Schlüssel täglich für die
+neuesten 50 Videos und nach 14 Tagen für alle. Ohne Schlüssel wird dieser
+Schritt mit Warnung übersprungen. Der Website-Build bleibt offline.
+
 Wichtig im Diagramm: Der Bot-Push mit `GITHUB_TOKEN` ist **nicht** der
 Auslöser einer weiteren Push-Workflow-Kette. Auf Wunsch entfällt die direkte
 Kante zwischen den Actions; die Stichpunkte erklären `workflow_run`.

@@ -327,7 +327,7 @@ async function setup(t, input = fixture()) {
 
 test("erzeugt News mit Sonstiges-Detailseiten ohne Gesamtkatalog", () => {
   const { pages, config, assets } = render();
-  assert.equal(pages.size, 61);
+  assert.equal(pages.size, 63);
   assert.ok(![...pages.keys()].some((file) => file.startsWith("videos/")));
   assert.ok(pages.get("news/index.html").html.includes('href="../sonstiges/video-52-retrospiel/#video-b0000000052"'));
   for (const page of pages.values()) {
@@ -486,6 +486,24 @@ test("zeigt auf der Startseite korrekte Statistik statt neuer Videos und zählt 
   assert.ok(!/Cache|lokal|bestätigt|fachlich geprüft/u.test(home));
   assert.ok(!home.includes('script type="module"'));
   validateSite(pages, assets, config);
+});
+
+test("verlinkt die Jahresstatistik als Text unter den Themen, nur für vorhandene Jahre", () => {
+  const input = fixture(2);
+  const link = '<a href="statistik/">Jahresstatistik</a>';
+  let home = render(input).pages.get("index.html").html;
+  assert.ok(home.includes(`Die ${link} zeigt Zahlen für 1 Jahr.`));
+  assert.ok(home.indexOf(link) > home.indexOf("nicht addierbar."));
+  assert.ok(!home.includes(`<h3>${link}</h3>`));
+
+  input.videos.videos[1].publishedAt = "2021-01-01T12:00:00.000Z";
+  home = render(input).pages.get("index.html").html;
+  assert.ok(home.includes(`Die ${link} zeigt Zahlen für 2 Jahre.`));
+
+  for (const video of input.videos.videos) video.publishedAt = null;
+  const pages = render(input).pages;
+  assert.ok(!pages.get("index.html").html.includes(link));
+  assert.ok(!pages.has("statistik/index.html"));
 });
 
 test("kennzeichnet unvollständige Laufzeiten und zeigt keine Videogeschichte bei fehlenden Datumswerten", () => {
@@ -751,7 +769,7 @@ test("baut offline mit Produktionsdomain, Sitemap und Inhalts-Manifest; übernim
   globalThis.fetch = () => { throw new Error("Netzwerk im Build verboten"); };
   t.after(() => { globalThis.fetch = originalFetch; });
   const first = await generateSite(options);
-  assert.equal(first.pages, 61);
+  assert.equal(first.pages, 63);
   assert.equal(first.reused, 0);
   assert.ok(first.cssGzip <= cssGzipBudget);
   assert.ok(first.jsGzip <= 5 * 1024);

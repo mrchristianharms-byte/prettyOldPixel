@@ -52,7 +52,7 @@ test("JSON-Export erhält alle Inhalte und Referenzen ohne das Ausgangsmodell zu
   assert.equal(data.magazines.length, model.magazines.length);
   for (const video of model.videos) {
     const hydrated = data.videoById.get(video.id);
-    for (const key of ["title", "description", "descriptionWithoutChapters", "chapters", "mentionedChannels", "magazines", "games", "gameDiscussions"]) {
+    for (const key of ["title", "description", "descriptionWithoutChapters", "chapters", "mentionedChannels", "magazines", "games", "gameDiscussions", "viewCount", "viewCountFetchedAt"]) {
       assert.deepEqual(hydrated[key], video[key], `${video.id}/${key}`);
     }
   }
@@ -96,6 +96,39 @@ test("Spielestatistiken der Offline-App verlinken die Jahre zu den Jahresfiltern
   assert.match(view.body, /aria-current="page">Spielestatistiken/u);
   assert.match(view.body, /<h2 id="statistik-entwickler">Entwickler<\/h2>/u);
   assert.ok(view.body.includes(`${model.games.length} von ${model.games.length}`));
+});
+
+test("Jahresstatistik der Offline-App verlinkt Abschlussgespräche über App-Routen", () => {
+  const overview = renderView(data, { route: "statistik/" });
+  const chart = overview.body.match(/<section aria-labelledby="statistik-abschluss">([\s\S]*?)<\/section>/u)?.[1];
+  assert.ok(chart);
+  const target = chart.match(/href="(#\/statistik\/\d{4}\/\?section=statistik-abschluss)"/u)?.[1];
+  assert.ok(target);
+  const state = parseAppRoute(target);
+  const year = renderView(data, state);
+  assert.match(year.body, /<h2 id="statistik-abschluss">Abschlussgespräche und Fazits<\/h2>/u);
+  assert.match(year.body, /href="#\/statistik\/\d{4}\/\?section=statistik-aufrufe"/u);
+  assert.equal(new URL(publicAddress(data, state, year)).hash, "#statistik-abschluss");
+  assert.throws(() => parseAppRoute("#/statistik/2020/?section=ungültig"), /Statistikabschnitt/u);
+  assert.throws(() => parseAppRoute("#/spiele/?section=statistik-aufrufe"), /Statistikabschnitt/u);
+  assert.doesNotMatch(year.body, /Seite nicht gefunden/u);
+});
+
+test("Offline-App übernimmt Aufrufzahlen und zeigt dieselbe Monatsstatistik", () => {
+  const sample = structuredClone(exported);
+  const index = sample.videos.findIndex((item) => item.publishedAt);
+  const video = sample.videos[index];
+  sample.viewDates.push("2026-12-22T12:00:00.000Z");
+  sample.views[index] = [123456, sample.viewDates.length - 1];
+  const app = hydrateAppData(sample);
+  assert.equal(app.videoById.get(video.id).viewCount, 123456);
+  assert.equal(app.videoById.get(video.id).viewCountFetchedAt, "2026-12-22T12:00:00.000Z");
+  sample.views[index] = [-1, 0];
+  assert.throws(() => hydrateAppData(sample), /Ungültige Aufrufzahl/u);
+  const year = new Intl.DateTimeFormat("en", { timeZone: "Europe/Berlin", year: "numeric" }).format(new Date(video.publishedAt));
+  const page = renderView(app, { route: `statistik/${year}/` });
+  assert.match(page.body, /id="views-per-month-chart-title"/u);
+  assert.match(page.body, /Aufrufe nach Veröffentlichungsmonat/u);
 });
 
 test("App-Routing erhält Video, Kapitel und öffentliche Teilen-Links", () => {

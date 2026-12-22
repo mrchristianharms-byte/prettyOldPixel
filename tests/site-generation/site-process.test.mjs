@@ -177,6 +177,8 @@ test("technische Erklärung beschreibt Datenpflege, Aktualisierung und statische
   assert.match(updates, /Metadaten.*keine Videodateien/u);
   assert.match(updates, /täglich.*nicht in Echtzeit/u);
   assert.match(updates, /fetch:playlists ruft.*neue Videos.*force_playlists/u);
+  assert.match(updates, /fetch:views.*neuesten 50 Videos.*14 Tagen.*alle Videos/u);
+  assert.match(updates, /ohne API-Schlüssel.*Warnung/u);
   assert.match(updates, /Ausgabe.*fehlt/u);
   assert.match(updates, /workflow_run/u);
   assert.match(publishing, /npm test.*npm run generate:site/u);

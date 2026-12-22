@@ -7,12 +7,12 @@ import { readFile } from "node:fs/promises";
 import { minify } from "terser";
 import { paginatedRoute, slugify, yearAnchor } from "./site-config.mjs";
 import { escapeHtml, externalLink } from "./site-html.mjs";
-import { videoHref } from "./site-video-links.mjs";
+import { videoHref, videoLink } from "./site-video-links.mjs";
 import { icon, videoWidget } from "./widget/video.mjs";
 import { episodeList } from "./widget/episode-list.mjs";
 import { catalogGrid } from "./widget/catalog-grid.mjs";
 import { gameTable } from "./widget/game-table.mjs";
-import { dateLabel } from "./site-format.mjs";
+import { countLabel, dateLabel } from "./site-format.mjs";
 import { metadata } from "./widget/metadata.mjs";
 import { videoList, videoListEntry } from "./widget/video-entry.mjs";
 import { pagination } from "./widget/pagination.mjs";
@@ -23,6 +23,8 @@ import { gamePageNavigation, navigation } from "./widget/navigation.mjs";
 import { themeToggle } from "./widget/theme-toggle.mjs";
 import { gameStatisticsMarkup } from "./widget/game-statistics.mjs";
 import { gameStatistics } from "../content-data/game-statistics.mjs";
+import { yearStatistics } from "../content-data/year-statistics.mjs";
+import { yearOverviewMarkup, yearPageMarkup } from "./widget/year-statistics.mjs";
 
 const { code: themeScript } = await minify(await readFile(new URL("./theme.js", import.meta.url), "utf8"));
 if (!themeScript) throw new Error("Minifiziertes Darstellungs-Skript ist leer.");
@@ -34,10 +36,6 @@ export { descriptionHtml } from "./widget/video-panel.mjs";
 export function jsonLd(value) {
   return JSON.stringify(value).replace(/</gu, "\\u003c").replace(/>/gu, "\\u003e")
     .replace(/&/gu, "\\u0026").replace(/\u2028/gu, "\\u2028").replace(/\u2029/gu, "\\u2029");
-}
-
-function countLabel(count, singular, plural) {
-  return `${new Intl.NumberFormat("de-DE").format(count)} ${count === 1 ? singular : plural}`;
 }
 
 function videoCount(count) {
@@ -76,7 +74,7 @@ function catalogDuration(videoIds, model, compact = false) {
     : `Bekannte ${compact ? "Videolaufzeit" : "Laufzeit"}: ${total} (${durations.length} von ${videoCount(videoIds.length)})`;
 }
 
-function homeOverview(model, config, filters) {
+function homeOverview(model, config, filters, yearCount) {
   const number = (value) => new Intl.NumberFormat("de-DE").format(value);
   const knownDurations = model.videos.filter((video) => video.durationSeconds !== null);
   const hours = Math.floor(knownDurations.reduce((total, video) => total + video.durationSeconds, 0) / 3600);
@@ -132,7 +130,8 @@ function homeOverview(model, config, filters) {
 <section aria-labelledby="bereiche"><h2 id="bereiche">Die Themen entdecken</h2>
 <div class="theme-grid">${themes.map((theme) => `<article><h3><a href="${config.href(theme.route)}">${escapeHtml(theme.name)}</a></h3><p class="theme-count">${escapeHtml(theme.count)}</p><p>${escapeHtml(theme.description)}</p></article>`).join("")}
 ${topFilters.map(({ name, entries }) => `<article><h3>${escapeHtml(name)}</h3><ol class="theme-ranking">${entries.map((entry) => `<li><span class="theme-ranking-entry"><a href="${config.href(entry.route)}" title="${escapeHtml(entry.name)}">${escapeHtml(entry.name)}</a><span class="meta">${countLabel(entry.games.length, "Spiel", "Spiele")}</span></span></li>`).join("")}</ol></article>`).join("")}</div>
-<p class="meta">Ein Video kann zu mehreren Themen gehören; die Videozahlen der Themen sind daher nicht addierbar.</p></section>`,
+<p class="meta">Ein Video kann zu mehreren Themen gehören; die Videozahlen der Themen sind daher nicht addierbar.</p>
+${yearCount ? `<p>Die <a href="${config.href("statistik/")}">Jahresstatistik</a> zeigt Zahlen für ${countLabel(yearCount, "Jahr", "Jahre")}.</p>` : ""}</section>`,
   };
 }
 
@@ -795,6 +794,31 @@ ${section.id === "sonstiges" ? "" : pagination(section.route, page, count, confi
   }
 }
 
+function renderYearStatisticsPages(model, stats, siteConfig, add) {
+  if (!stats.years.length) return;
+  const root = { route: "", name: "Startseite" };
+  const index = { route: "statistik/", name: "Jahresstatistik" };
+  const indexConfig = siteConfig.forPage(index.route);
+  add({
+    route: index.route, title: "Jahresstatistik – Videos und Laufzeit je Jahr",
+    description: "Videos, Laufzeit und Kategorien von Pretty Old Pixel je Veröffentlichungsjahr mit Diagrammen und Verweisen auf die einzelnen Jahresstatistiken.",
+    crumbs: [root, index],
+    schema: collectionSchema(stats.years.map((entry) => ({ title: `Jahresstatistik ${entry.year}`, route: entry.route })), indexConfig, index.route),
+    body: yearOverviewMarkup(stats, { href: indexConfig.href }),
+  }, model.videos);
+  for (const entry of stats.years) {
+    const config = siteConfig.forPage(entry.route);
+    const page = { route: entry.route, name: `Jahr ${entry.year}` };
+    add({
+      route: entry.route, title: `Jahresstatistik ${entry.year} – Videos, Kategorien und Top 10`,
+      description: `Videos, Laufzeit, Kategorien und die Top 10 der re.play-Spiele von Pretty Old Pixel im Jahr ${entry.year}.`,
+      crumbs: [root, index, page],
+      schema: { "@type": "WebPage", "@id": "./#page", name: `Jahresstatistik ${entry.year}`, url: "./" },
+      body: yearPageMarkup(stats, entry.year, { href: config.href, videoItem: (video) => videoLink(video, config) }),
+    }, entry.videoIds.map((id) => model.videoById.get(id)));
+  }
+}
+
 export function renderSite(model, config, cssHref, jsHref = "assets/video-series.js", tableHref = "assets/game-table.js", processHref = "assets/process-diagram.js", statistics = gameStatistics(model.games)) {
   const pages = new Map();
   const filters = gameMetadataFilters(model.games);
@@ -814,7 +838,8 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
     });
   }
   const root = { route: "", name: "Startseite" };
-  const overview = homeOverview(model, config, filters);
+  const yearStats = yearStatistics(model);
+  const overview = homeOverview(model, config, filters, yearStats.years.length);
   add({
     route: "", title: "Retrospiele, Computerzeitschriften und Retro-Hardware",
     description: "Retrospiele, klassische Computerzeitschriften und Retro-Hardware bei Pretty Old Pixel: Let's Plays, Blätterabende, Retrospektiven und Interviews entdecken.",
@@ -865,6 +890,7 @@ ${overview.html}`,
   }
   renderGamePages(model, config, add, filters, statistics);
   renderSectionPages(model, config, add);
+  renderYearStatisticsPages(model, yearStats, config, add);
 
   for (const info of projectInfo) {
     add({

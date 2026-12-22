@@ -88,7 +88,9 @@ Das Videoergebnis enthält `channel`, `complete`, `fetchedAt`, `lastModified`,
 `videos` sowie die nur im Rückgabewert vorhandenen Felder `newVideos` und
 `newVideoIds`. Videos enthalten `id`, `title`, `description`, `duration`,
 `durationSeconds` und `publishedAt`; private, ungelistete und bevorstehende
-Videos werden nicht aufgenommen.
+Videos werden nicht aufgenommen. Vorhandene optionale `viewCount`- und
+`viewCountFetchedAt`-Felder sowie `viewsLastFullSyncAt` am Cache bleiben beim
+inkrementellen Videoabruf desselben Kanals erhalten.
 
 Das Playlistergebnis enthält `channel`, `complete`, `fetchedAt`, `lastModified`
 und `playlists`. Jede Playlist enthält `id`, `title`, `description`, `url`,
@@ -129,6 +131,12 @@ importiert und mit `source` übergeben werden. Die Funktionen aus dem gemeinsame
 Einstieg erzeugen dagegen ihre Quellen selbst. Die Einzelmodule exportieren
 auch `createYoutubeScraper` beziehungsweise `createPlaylistScraper` für
 gezielten anonymen Zugriff.
+
+Der API-Client bietet zusätzlich `videoViewCounts(ids)`: Er fragt in Gruppen
+von höchstens 50 IDs `statistics.viewCount` ab und liefert Zahlen beziehungsweise
+`null` für nicht verfügbare Werte in der Reihenfolge der angeforderten IDs.
+Die zeitgesteuerte Aktualisierung des Projekt-Caches ist ein separater
+Adapter unter `src/fetch-channel/`, kein impliziter Bibliotheks- oder Websiteabruf.
 
 ## Integration dieses Projekts
 

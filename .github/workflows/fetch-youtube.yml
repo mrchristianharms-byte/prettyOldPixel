@@ -46,6 +46,10 @@ jobs:
           GOOGLE_YT_DATA_API_KEY: ${{ secrets.GOOGLE_YT_DATA_API_KEY }}
           # Stops after the playlists containing these videos; empty (or forced) checks all playlists.
           YOUTUBE_NEW_VIDEO_IDS: ${{ !inputs.force_playlists && steps.videos.outputs.new-video-ids || '' }}
+      - name: Refresh video view counts
+        run: npm run fetch:views
+        env:
+          GOOGLE_YT_DATA_API_KEY: ${{ secrets.GOOGLE_YT_DATA_API_KEY }}
       - name: Commit and push updated caches
         run: |
           git add -- cache/youtube-videos.json cache/youtube-playlists.json

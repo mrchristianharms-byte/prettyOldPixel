@@ -10,7 +10,7 @@ const CHART_YEARS = Array.from(
 );
 const number = (value) => new Intl.NumberFormat("de-DE").format(value);
 const xml = (value) => escapeHtml(String(value));
-const chartStyles = `<style>
+export const chartStyles = `<style>
 .chart-background{fill:#fff}.chart-grid{stroke:#c6cdd3;stroke-width:1}.chart-axis{stroke:#35424a;stroke-width:1.5}
 .chart-axis-label,.chart-axis-title,.chart-empty{fill:#202a33;font-family:system-ui,sans-serif;font-size:12px}
 .chart-axis-title{font-size:13px;font-weight:600}.chart-empty{font-size:15px}.chart-bar{fill:#176b87}
@@ -100,20 +100,19 @@ ${yearTicks.map(({ year, row }) => {
 <text class="chart-axis-title" transform="translate(15 ${top + plotHeight / 2}) rotate(-90)" text-anchor="middle">Spiele</text></svg>`;
 }
 
-function categoryChartSvg(entries, { idPrefix, title, emptyDescription, field, filters, href }) {
+export function categoryChartSvg(entries, { idPrefix, title, emptyDescription, field, filters, href, right = 70 }) {
   const width = 900;
   const rowHeight = 34;
   const height = Math.max(112, 62 + entries.length * rowHeight);
   const left = 236;
-  const right = 70;
   const plotWidth = width - left - right;
   const maximumCount = Math.max(1, ...entries.map((entry) => entry.count));
   const description = entries.length
-    ? `Horizontales Balkendiagramm: ${entries.map((entry) => `${entry.name}: ${entry.count}`).join(", ")}.`
+    ? `Horizontales Balkendiagramm: ${entries.map((entry) => `${entry.name}: ${entry.valueLabel ?? entry.count}`).join(", ")}.`
     : emptyDescription;
   const label = (entry, y) => {
     const text = `<text class="chart-axis-label" x="${left - 10}" y="${y + 17}" text-anchor="end">${xml(entry.name)}</text>`;
-    const target = field && filters && href ? categoryHref(entry, field, filters, href) : null;
+    const target = entry.href ?? (field && filters && href ? categoryHref(entry, field, filters, href) : null);
     return target ? `<a href="${target}">${text}</a>` : text;
   };
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="${idPrefix}-chart-title ${idPrefix}-chart-description">
@@ -125,7 +124,7 @@ ${entries.map((entry, index) => {
     const barWidth = (entry.count / maximumCount) * plotWidth;
     return `<g>${label(entry, y)}
 <rect class="chart-bar" x="${left}" y="${y}" width="${barWidth.toFixed(2)}" height="22" rx="2"/>
-<text class="chart-axis-label" x="${Math.min(width - 8, left + barWidth + 8)}" y="${y + 17}">${entry.count}</text></g>`;
+<text class="chart-axis-label" x="${Math.min(width - 8, left + barWidth + 8)}" y="${y + 17}">${xml(entry.valueLabel ?? entry.count)}</text></g>`;
   }).join("")}</svg>`;
 }
 

@@ -285,6 +285,7 @@ export async function syncYoutubeVideos({
     lastModified: complete ? sortVideos(videosById)[0]?.publishedAt ?? lastModified : lastModified,
     fetchedAt: new Date().toISOString(),
     complete,
+    ...(sameChannel && cache.viewsLastFullSyncAt !== undefined ? { viewsLastFullSyncAt: cache.viewsLastFullSyncAt } : {}),
     videos: sortVideos(videosById),
   });
 

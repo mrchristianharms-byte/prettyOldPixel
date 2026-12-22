@@ -4,9 +4,13 @@ import { gameMetadataFilters } from "../content-data/game-filters.mjs";
 export const schemaVersion = 1;
 
 export function exportAppData(model, publicUrl) {
+  const viewDates = [...new Set(model.videos.map((video) => video.viewCountFetchedAt).filter(Boolean))];
+  const viewDateIndexes = new Map(viewDates.map((date, index) => [date, index]));
   return {
     schemaVersion, publicUrl, channel: model.channel,
-    videos: model.videos.map(({ url, embedUrl, thumbnailUrl, duration, publishedTime, descriptionWithoutChapters, chapters, mentionedChannels, ...video }) => video),
+    videos: model.videos.map(({ url, embedUrl, thumbnailUrl, duration, publishedTime, descriptionWithoutChapters, chapters, mentionedChannels, viewCount, viewCountFetchedAt, ...video }) => video),
+    viewDates,
+    views: model.videos.map((video) => video.viewCount == null ? null : [video.viewCount, viewDateIndexes.get(video.viewCountFetchedAt) ?? null]),
     playlists: model.playlists.map(({ videos, ...playlist }) => ({ ...playlist, videos: videos.map((video) => video.id) })),
     games: model.games.map(({ metadata, ...game }) => ({
       ...game,
@@ -37,14 +41,25 @@ export function hydrateAppData(data) {
     || !Array.isArray(data.games) || !Array.isArray(data.magazines)) {
     throw new Error("App-Daten haben ein unbekanntes oder unvollständiges Schema.");
   }
+  if (data.views !== undefined && (!Array.isArray(data.views) || data.views.length !== data.videos.length
+    || !Array.isArray(data.viewDates) || data.viewDates.some((date) => typeof date !== "string" || !Number.isFinite(Date.parse(date))))) {
+    throw new Error("Ungültige Aufrufzahlen in App-Daten.");
+  }
   const publicUrl = new URL(data.publicUrl);
   if (!["https:", "http:"].includes(publicUrl.protocol) || publicUrl.username || publicUrl.password) {
     throw new Error("Ungültige öffentliche Website-Adresse.");
   }
-  const videos = data.videos.map((source) => {
+  const videos = data.videos.map((source, index) => {
     if (!/^[A-Za-z0-9_-]{11}$/u.test(source.id)) throw new Error("Ungültige Video-ID in App-Daten.");
+    const views = data.views?.[index];
+    if (views != null && (!Array.isArray(views) || views.length !== 2
+      || !Number.isSafeInteger(views[0]) || views[0] < 0
+      || (views[1] !== null && (!Number.isInteger(views[1]) || views[1] < 0 || typeof data.viewDates?.[views[1]] !== "string")))) {
+      throw new Error("Ungültige Aufrufzahl in App-Daten.");
+    }
     const video = {
       ...source, publishedTime: source.publishedAt === null ? null : Date.parse(source.publishedAt),
+      ...(data.views ? { viewCount: views?.[0] ?? null, viewCountFetchedAt: views?.[1] == null ? null : data.viewDates[views[1]] } : {}),
       url: `https://www.youtube.com/watch?v=${source.id}`,
       embedUrl: `https://www.youtube-nocookie.com/embed/${source.id}`,
       thumbnailUrl: `https://i.ytimg.com/vi/${source.id}/mqdefault.jpg`,

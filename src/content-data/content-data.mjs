@@ -406,6 +406,10 @@ export function normalizeSources({ videos: videoCache, playlists: playlistCache,
     }
     const seconds = raw.durationSeconds;
     requireValue(seconds === undefined || seconds === null || (Number.isInteger(seconds) && seconds >= 0), `${raw.id}: Ungültige Videolänge.`);
+    const views = raw.viewCount;
+    requireValue(views === undefined || views === null || (Number.isSafeInteger(views) && views >= 0), `${raw.id}: Ungültige Aufrufzahl.`);
+    const viewsFetchedAt = raw.viewCountFetchedAt;
+    requireValue(viewsFetchedAt === undefined || viewsFetchedAt === null || (views != null && publishedTime(viewsFetchedAt) !== null), `${raw.id}: Ungültiger Abrufzeitpunkt der Aufrufzahl.`);
     const video = {
       id: raw.id, title, description,
       url: `https://www.youtube.com/watch?v=${raw.id}`,
@@ -415,6 +419,8 @@ export function normalizeSources({ videos: videoCache, playlists: playlistCache,
       publishedAt: timestamp === null ? null : new Date(timestamp).toISOString(),
       durationSeconds: seconds ?? null,
       duration: seconds === undefined || seconds === null ? null : secondsToIsoDuration(seconds),
+      viewCount: views ?? null,
+      viewCountFetchedAt: viewsFetchedAt == null ? null : new Date(viewsFetchedAt).toISOString(),
       playlists: [], magazines: [], games: [], sections: [], blaetterabend: false,
     };
     Object.assign(video, extractVideoDetails(video, videoCache.channel));

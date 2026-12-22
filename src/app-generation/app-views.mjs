@@ -10,8 +10,11 @@ import { processDiagram, processExplanation } from "../site-generation/widget/pr
 import { gamePageNavigation } from "../site-generation/widget/navigation.mjs";
 import { gameStatisticsMarkup } from "../site-generation/widget/game-statistics.mjs";
 import { gameStatistics } from "../content-data/game-statistics.mjs";
+import { yearStatistics } from "../content-data/year-statistics.mjs";
+import { yearOverviewMarkup, yearPageMarkup, yearSectionIds } from "../site-generation/widget/year-statistics.mjs";
 
 export const appHref = (route = "", video, seconds) => `#/${route}${video ? `?video=${encodeURIComponent(video)}${seconds === undefined ? "" : `&t=${seconds}`}` : ""}`;
+const appSectionHref = (route, section) => `${appHref(route)}?section=${encodeURIComponent(section)}`;
 const link = (route, label) => `<a href="${e(appHref(route))}">${e(label)}</a>`;
 const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const videosCount = (ids) => count(ids.length, "Video", "Videos");
@@ -39,7 +42,11 @@ export function parseAppRoute(hash) {
   const seconds = url.searchParams.has("t") ? Number(url.searchParams.get("t")) : undefined;
   if (seconds !== undefined && (!Number.isInteger(seconds) || seconds < 0)) throw new Error("Ungültige Kapitelzeit.");
   const route = url.pathname.slice(1);
-  return { route: Object.hasOwn(generalPageAliases, route) ? generalPageAliases[route] : route, videoId: url.searchParams.get("video"), seconds };
+  const section = url.searchParams.get("section");
+  if (section !== null && (!/^statistik\/\d{4}\/$/u.test(route) || !yearSectionIds.includes(section) || url.searchParams.getAll("section").length !== 1)) {
+    throw new Error("Ungültiger Statistikabschnitt.");
+  }
+  return { route: Object.hasOwn(generalPageAliases, route) ? generalPageAliases[route] : route, videoId: url.searchParams.get("video"), seconds, ...(section === null ? {} : { section }) };
 }
 
 export function videoList(videos, route) {
@@ -223,6 +230,17 @@ Weitere Hosting- und Medienhinweise: <a href="../privacy/">Datenschutz der öffe
       }),
     };
   }
+  if (route === "statistik/" || /^statistik\/\d{4}\/$/u.test(route)) {
+    const stats = yearStatistics(model);
+    const year = route === "statistik/" ? null : Number(route.slice("statistik/".length, -1));
+    if (year === null) return { title: "Jahresstatistik", body: yearOverviewMarkup(stats, { href: appHref, sectionHref: appSectionHref }) };
+    if (stats.years.some((entry) => entry.year === year)) {
+      return { title: `Jahresstatistik ${year}`, body: yearPageMarkup(stats, year, {
+        href: appHref, sectionHref: appSectionHref,
+        videoItem: (video) => `<a href="${e(appHref(publicVideoRoute(video), video.id))}">${e(video.title)}</a>`,
+      }) };
+    }
+  }
   const game = model.games.find((game) => game.route === route);
   if (game) return detail(byIds(game.videos), game.name, route, state, gameMetadata(game, model), game);
   if (route === "zeitschriften/") return { title: "Zeitschriften", body: `<div class="app-grid">${model.magazines.map((magazine) => `<article><h2>${link(magazine.route, magazine.name)}</h2>
@@ -262,6 +280,7 @@ ${Array.from({ length: 12 }, (_, index) => `<tr><th scope="row">${index + 1}</th
 export function publicAddress(model, state, view) {
   const address = new URL(state.route === "hilfe/" ? "" : state.route, model.publicUrl);
   if (view.selected) address.hash = `video-${view.selected.id}`;
+  if (state.section) address.hash = state.section;
   if (state.seconds !== undefined) address.searchParams.set("t", state.seconds);
   return httpUrl(address.href);
 }

@@ -132,6 +132,32 @@ export function createYoutubeDataApi({
       return ids.map((id) => apiVideoToVideo(byId.get(id)));
     },
 
+    async videoViewCounts(ids) {
+      const byId = new Map();
+      for (let index = 0; index < ids.length; index += PAGE_SIZE) {
+        const chunk = ids.slice(index, index + PAGE_SIZE);
+        const requested = new Set(chunk);
+        const data = await get("videos", { part: "statistics", id: chunk.join(",") });
+        if (!Array.isArray(data.items)) throw new Error("YouTube Data API: Videoantwort ohne Ergebnisliste.");
+        for (const item of data.items) {
+          if (!requested.has(item.id) || byId.has(item.id)) {
+            throw new Error("YouTube Data API: Unerwartete oder doppelte Video-ID in der Statistikantwort.");
+          }
+          const value = item.statistics?.viewCount;
+          if (value === undefined) {
+            byId.set(item.id, null);
+            continue;
+          }
+          const count = Number(value);
+          if (typeof value !== "string" || !/^\d+$/u.test(value) || !Number.isSafeInteger(count)) {
+            throw new Error(`YouTube Data API: Ungültige Aufrufzahl für Video ${item.id}.`);
+          }
+          byId.set(item.id, count);
+        }
+      }
+      return ids.map((id) => byId.get(id) ?? null);
+    },
+
     async channelPlaylists(channelId) {
       const items = await all("playlists", { part: "snippet", channelId });
       return items.map((item) => {

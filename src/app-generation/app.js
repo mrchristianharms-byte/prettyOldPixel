@@ -112,7 +112,11 @@ function render() {
     document.title = `${view.title} | Pretty Old Pixel Offline`;
     main.innerHTML = `<h1>${escapeHtml(view.title)}</h1><p><a href="${escapeHtml(publicAddress(model, state, view))}" rel="external">Auf der Website öffnen und Link teilen ↗</a></p>${view.body}`;
     main.focus({ preventScroll: true });
-    scrollTo(0, 0);
+    if (state.section) {
+      const target = main.querySelector(`#${state.section}`);
+      if (target) target.scrollIntoView();
+      else { scrollTo(0, 0); report("Der Statistikabschnitt ist auf dieser Seite nicht vorhanden."); }
+    } else scrollTo(0, 0);
     for (const image of main.querySelectorAll("[data-local-src]")) {
       if (image.dataset.localSrc) image.src = new URL(`shared/${image.dataset.localSrc}`, release).href;
     }
@@ -139,6 +143,14 @@ function render() {
     }));
   } catch (error) { dispose(); showError(error); }
 }
+
+main.addEventListener("click", (event) => {
+  const anchor = event.target.closest("a");
+  if (state?.section && anchor?.getAttribute("href") === location.hash) {
+    const target = main.querySelector(`#${state.section}`);
+    if (target) { event.preventDefault(); target.scrollIntoView(); }
+  }
+});
 
 document.querySelector(".skip-link").addEventListener("click", (event) => {
   event.preventDefault();

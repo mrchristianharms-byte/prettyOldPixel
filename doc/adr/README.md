@@ -42,6 +42,7 @@ sie nicht durch eine spätere Entscheidung präzisiert oder ersetzt werden.
 | [0013](0013-statische-prozessseite-zur-entstehung-der-website.md) | Abgeschlossen | Gemeinsame Prozessdaten für HTML, App und Markdown; lokale SVG-Simulation ohne neue Netzwerkprozesse. Historische Deployment-Vorbehalte sind keine offenen Abschlussbedingungen. |
 | [0014](0014-spielestatistiken-fuer-re-play.md) | Abgeschlossen | Buildzeit-Statistiken einschließlich Entwicklerdiagramm. ADR 0015 erweitert den zugrunde liegenden Spielekatalog; historische Zahlen bleiben Snapshots. |
 | [0015](0015-re-consider-spiele-im-katalog.md) | Abgeschlossen | Bestätigte Ein-Video-Spiele über `confirmedSingle`; zeitlich begrenzte Ausnahme für neue bestätigte Playlist-Reihen bleibt erhalten. re.consider-Detailseiten bestehen unabhängig neben Spieleseiten. |
+| [0016](0016-jahresstatistiken.md) | Umgesetzt | Statistik-Startseite und eine Seite je Jahr mit Videos, Laufzeit, Kategorien, Monaten und Top 10 der re.play-Spiele; Diagramme im Stil von ADR 0014. |
 
 ## Bestätigte Abnahme
 

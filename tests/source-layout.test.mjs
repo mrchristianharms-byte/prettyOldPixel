@@ -15,6 +15,7 @@ const cliModules = [
   ["fetch-youtube-playlists.mjs", "fetch-channel"],
   ["fetch-youtube-transcripts.mjs", "extra-data"],
   ["fetch-youtube-videos.mjs", "fetch-channel"],
+  ["fetch-youtube-views.mjs", "fetch-channel"],
   ["fetch-youtube.mjs", "fetch-channel"],
   ["game-metadata-ready.mjs", "fetch-game"],
   ["new-game-candidates.mjs", "fetch-game"],
@@ -45,6 +46,15 @@ test("Pages-Jobs installieren Build-Abhängigkeiten vor Tests und Seitengenerier
     const run = steps.indexOf(`run: ${command}`);
     assert.ok(install >= 0 && run > install, job);
   }
+});
+
+test("YouTube-Workflow aktualisiert Aufrufzahlen nach den Videos und vor dem Cache-Push", async () => {
+  const workflow = await readFile(new URL("../.github/workflows/fetch-youtube.yml", import.meta.url), "utf8");
+  const videos = workflow.indexOf("run: npm run fetch:videos");
+  const views = workflow.indexOf("run: npm run fetch:views");
+  const commit = workflow.indexOf("git add -- cache/youtube-videos.json");
+  assert.ok(videos >= 0 && views > videos && commit > views);
+  assert.match(workflow.slice(views, commit), /GOOGLE_YT_DATA_API_KEY: \$\{\{ secrets\.GOOGLE_YT_DATA_API_KEY \}\}/u);
 });
 
 test("src enthält nur Fachordner und die beiden Hauptaufgaben-Starter", async () => {
@@ -133,6 +143,7 @@ const invalidCalls = [
   ...["fetch-amr.mjs", "fetch-archives.mjs", "fetch-pcgamesdatabase.mjs",
     "fetch-youtube-transcripts.mjs", "game-metadata-ready.mjs", "generate-blaetterabend.mjs",
     "generate-game-metadata-review.mjs", "generate-site.mjs", "generate-css.mjs",
+    "fetch-youtube-views.mjs",
     "verify-game-dump.mjs", "evaluate-game-discussions.mjs", "build-game-title-index.mjs"].map((file) => [file, "--invalid", /Aufruf/u]),
   ...["fetch-youtube-playlists.mjs", "fetch-youtube-videos.mjs", "fetch-youtube.mjs"]
     .map((file) => [file, "https://example.invalid/channel", /Keine YouTube-URL/u]),
