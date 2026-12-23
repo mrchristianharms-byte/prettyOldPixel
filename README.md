@@ -269,7 +269,8 @@ npm run generate:site
 Das Target benötigt die mit `npm ci` installierte Entwicklungsabhängigkeit
 PurgeCSS. Die erzeugte Datei unter `src/site-generation/vendor/` wird
 mit versioniert. Der normale Seitenbuild und GitHub Actions brauchen
-PurgeCSS nicht und bleiben ohne npm-Installation ausführbar.
+PurgeCSS nicht; sie komprimieren das eigene CSS mit dem bereits benötigten
+esbuild aus den Produktionsabhängigkeiten.
 Das kleine Stylesheet wird weiterhin regulär geladen: kein Aufblitzen
 ungestylter Inhalte und keine JavaScript-Abhängigkeit beim Laden der Styles.
 

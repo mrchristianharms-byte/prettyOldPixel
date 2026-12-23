@@ -841,13 +841,14 @@ test("baut offline mit Produktionsdomain, Sitemap und Inhalts-Manifest; übernim
   assert.ok(stylesheet.startsWith(reducedPico));
   assert.ok(!stylesheet.includes("[data-tooltip]"));
   assert.ok(!stylesheet.includes("sourceMappingURL"));
+  assert.match(stylesheet, /\.catalog-map\{margin-block:1\.5rem\}/u);
   const leadStyles = stylesheet.match(/\.lead\s*\{([^}]*)\}/u)?.[1];
   assert.ok(leadStyles);
   assert.doesNotMatch(leadStyles, /(?:max-)?width\s*:|white-space\s*:|text-wrap\s*:/u);
   assert.match(stylesheet, /\.detail-heading\s*\{[^}]*white-space:\s*nowrap;[^}]*text-overflow:\s*ellipsis/u);
   assert.match(stylesheet, /\.video-player\s*\{[^}]*max-height:\s*min\(60svh,\s*calc\(100svh - 12rem\)\)/u);
   assert.match(stylesheet, /\.detail-page \.container\s*\{[^}]*width:\s*100%;[^}]*max-width:\s*none/u);
-  assert.match(stylesheet, /@media \(min-width: 768px\)\s*\{\s*\.detail-page \.video-player\s*\{[^}]*height:\s*auto;[^}]*max-height:\s*none/u);
+  assert.match(stylesheet, /@media\s*\(min-width:\s*768px\)\s*\{\s*\.detail-page \.video-player\s*\{[^}]*height:\s*auto;[^}]*max-height:\s*none/u);
   const sitemap = await readFile(path.join(options.outputDirectory, "sitemap.xml"), "utf8");
   assert.ok(sitemap.includes("https://prettyoldpixel.com/news/"));
   assert.ok(!sitemap.includes("github.io"));

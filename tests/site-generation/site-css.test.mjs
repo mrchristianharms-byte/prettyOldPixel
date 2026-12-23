@@ -3,15 +3,16 @@ import { readFile } from "node:fs/promises";
 import { gzipSync } from "node:zlib";
 import test from "node:test";
 import { cssGzipBudget } from "../../src/site-generation/widget/css-budget.mjs";
+import { buildSiteCss } from "../../src/site-generation/generate-site.mjs";
 
 const vendor = new URL("../../src/site-generation/vendor/", import.meta.url);
 const original = await readFile(new URL("pico-2.1.1.min.css", vendor), "utf8");
 const reduced = await readFile(new URL("pico-2.1.1.site.min.css", vendor), "utf8");
 const custom = await readFile(new URL("../../src/site-generation/site.css", import.meta.url), "utf8");
 
-test("reduziert die übertragenen CSS-Bytes um mindestens 30 Prozent ohne Build-Abhängigkeiten", () => {
-  const before = gzipSync(`${original}\n${custom}`).length;
-  const after = gzipSync(`${reduced}\n${custom}`).length;
+test("reduziert die übertragenen CSS-Bytes um mindestens 30 Prozent", async () => {
+  const before = gzipSync(await buildSiteCss(original, custom)).length;
+  const after = gzipSync(await buildSiteCss(reduced, custom)).length;
   assert.ok(after <= before * .7, `${before} → ${after} Bytes gzip`);
   assert.ok(after <= cssGzipBudget, `${after} Bytes gzip`);
   assert.match(reduced, /Pico CSS/u);

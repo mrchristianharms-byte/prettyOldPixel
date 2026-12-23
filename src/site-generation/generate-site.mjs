@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { build } from "esbuild";
+import { build, transform } from "esbuild";
 import { createSiteConfig } from "./site-config.mjs";
 import { loadContentData } from "../content-data/content-data.mjs";
 import { escapeHtml, renderSite } from "./site-render.mjs";
@@ -18,6 +18,11 @@ import { parseMapHash } from "./catalog-map-history.mjs";
 
 const projectRoot = path.resolve(fileURLToPath(new URL("../../", import.meta.url)));
 const hash = (content) => createHash("sha256").update(content).digest("hex");
+
+export async function buildSiteCss(pico, customCss) {
+  const { code } = await transform(customCss, { loader: "css", minifyWhitespace: true, legalComments: "inline" });
+  return `${pico.replace(/\/\*# sourceMappingURL=[\s\S]*?\*\//gu, "")}\n${code}`;
+}
 
 async function optionalStat(file) {
   try {
@@ -206,7 +211,7 @@ export async function generateSite({
   ]);
   if (mapBundle.outputFiles.length !== 1) throw new Error("Kartenmodul konnte nicht eindeutig gebündelt werden.");
   const mapGraph = mapBundle.outputFiles[0].text;
-  const css = `${pico.replace(/\/\*# sourceMappingURL=[\s\S]*?\*\//gu, "")}\n${customCss}`;
+  const css = await buildSiteCss(pico, customCss);
   const cssUrls = [...css.matchAll(/url\(\s*["']?([^)]*)\)/giu)].map((match) => match[1].replace(/["']$/u, "").trim());
   if (/@import\b/iu.test(css) || cssUrls.some((url) => !url.startsWith("data:image/svg+xml"))) {
     throw new Error("CSS darf keine externen Ressourcen oder nicht eingebetteten Bilder nachladen.");

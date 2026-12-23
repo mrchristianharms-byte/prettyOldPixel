@@ -1125,8 +1125,9 @@ Spieljahr und summierte Videolängen.
   `pico-2.1.1.site.min.css`. Nicht benötigte Framework-Komponenten und
   ungenutzte Variablen werden entfernt. Dynamische Hell-/Dunkel-Selektoren,
   Überschriftenregeln und die in `site.css` verwendeten Variablen bleiben erhalten.
-  Der Build bündelt nur die reduzierte Fassung mit `src/site-generation/site.css`
-  zu einer lokalen Datei mit Inhalts-Hash. Es werden keine Fonts, CDNs oder
+  Der Build komprimiert das eigene `src/site-generation/site.css` mit esbuild
+  und bündelt es mit der reduzierten Fassung zu einer lokalen Datei mit
+  Inhalts-Hash. Es werden keine Fonts, CDNs oder
   anderen externen Assets geladen. Das Stylesheet bleibt synchron eingebunden,
   damit Layout, Darstellung und Bedienbarkeit auch ohne JavaScript erhalten bleiben.
   Nach Template- oder Browserzustandsänderungen `dev:generate:css` und `dev:test`
@@ -1137,7 +1138,7 @@ Spieljahr und summierte Videolängen.
   Widget-Selektoren und gemeinsame Layoutregeln zugeordnet. Das Budgetmodul
   selbst zählt nicht als Widget. Tests prüfen die vollständige Widget-Liste und
   CSS-Klassenzuordnung sowie mindestens 30 Prozent weniger gzip-Bytes als mit
-  dem vollständigen Framework.
+  dem vollständigen Framework, jeweils mit demselben komprimierten eigenen CSS.
   PurgeCSS ist ausschließlich eine lokale Entwicklungsabhängigkeit; der
   Seitenbuild führt es nicht aus. Der Parser-Override in `package.json` verwendet
   die korrigierte `postcss-selector-parser`-Version ab 7.1.6 statt der
