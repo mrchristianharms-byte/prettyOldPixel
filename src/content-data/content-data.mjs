@@ -9,6 +9,7 @@ import { gameDefinitions } from "../data/data-games.mjs";
 import { loadReadyGameMetadata } from "../fetch-game/game-metadata-ready.mjs";
 import { structureGameSeries } from "./site-game-series.mjs";
 import { sectionDefinitions } from "../data/data-sections.mjs";
+import { sonstigesTagByVideo } from "../data/data-sonstiges-tags.mjs";
 import { extractVideoDetails } from "./site-video-details.mjs";
 import { extractBlaetterabendVideos } from "../extra-data/generate-blaetterabend.mjs";
 import { magazineGuests } from "./site-magazine-guests.mjs";
@@ -421,7 +422,9 @@ export function normalizeSources({ videos: videoCache, playlists: playlistCache,
       duration: seconds === undefined || seconds === null ? null : secondsToIsoDuration(seconds),
       viewCount: views ?? null,
       viewCountFetchedAt: viewsFetchedAt == null ? null : new Date(viewsFetchedAt).toISOString(),
-      playlists: [], magazines: [], games: [], sections: [], blaetterabend: false,
+      playlists: [], magazines: [], games: [], sections: [],
+      ...(sonstigesTagByVideo.has(raw.id) ? { tags: [sonstigesTagByVideo.get(raw.id).id] } : {}),
+      blaetterabend: false,
     };
     Object.assign(video, extractVideoDetails(video, videoCache.channel));
     videos.push(video);

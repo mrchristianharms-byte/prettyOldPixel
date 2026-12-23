@@ -8,12 +8,14 @@ export function navigation(entries, route, config, trailingHtml = "") {
   }).join("")}</ul></details></nav>`;
 }
 
-export function gamePageNavigation(route, href) {
+export function gamePageNavigation(route, href, { mapHref = null } = {}) {
   const entries = [
     { route: "spiele/", name: "re.play" },
     { route: "spiele/uebersicht/", name: "Alle Spiele als Tabelle" },
     { route: "spiele/statistik/", name: "Spielestatistiken" },
   ];
-  return `<nav class="game-page-navigation" aria-label="Spieleübersichten"><ul>${entries.map((entry) =>
-    `<li><a href="${href(entry.route)}"${route === entry.route ? ' aria-current="page"' : ""}>${escapeHtml(entry.name)}</a></li>`).join("")}</ul></nav>`;
+  const links = entries.map((entry) =>
+    `<li><a href="${href(entry.route)}"${route === entry.route ? ' aria-current="page"' : ""}>${escapeHtml(entry.name)}</a></li>`);
+  if (mapHref) links.push(`<li><a href="${escapeHtml(mapHref)}">Interaktive Karte</a></li>`);
+  return `<nav class="game-page-navigation" aria-label="Spieleübersichten"><ul>${links.join("")}</ul></nav>`;
 }

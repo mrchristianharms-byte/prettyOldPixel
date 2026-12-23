@@ -1,10 +1,10 @@
-import { escapeHtml as e, externalLink } from "../site-generation/site-html.mjs";
+import { escapeHtml as e, externalLink, linkText } from "../site-generation/site-html.mjs";
 import { descriptionHtml } from "../site-generation/widget/video-panel.mjs";
 import { gameDiscussions } from "../site-generation/widget/game-discussions.mjs";
 import { archiveLinks } from "../site-generation/widget/archive-links.mjs";
 import { dateLabel, durationLabel } from "../site-generation/site-format.mjs";
 import { httpUrl } from "../shared/http-url.mjs";
-import { projectInfo, projectLinks, externalContentNotice, generalPageAliases } from "../content-data/project-info.mjs";
+import { projectInfo, projectLinks, externalContentNotice, generalPageAliases, youtubeChannel } from "../content-data/project-info.mjs";
 import { siteProcess } from "../content-data/site-process.mjs";
 import { processDiagram, processExplanation } from "../site-generation/widget/process-diagram.mjs";
 import { gamePageNavigation } from "../site-generation/widget/navigation.mjs";
@@ -193,8 +193,15 @@ ${start + 60 < videos.length ? link(`${base}seite/${page + 1}/`, "Nächste Seite
   };
   const byIds = (ids) => ids.map((id) => model.videoById.get(id));
   if (route === siteProcess.route) return { title: siteProcess.title, body: `${processDiagram()}${processExplanation()}` };
+  if (route === "entdecken/" && model.games.length) return {
+    title: "Flug durch den Katalog",
+    body: `<p>Die interaktive Karte steht auf der <a href="../entdecken/">öffentlichen Website</a> zur Verfügung. Hier findest du die Themen und Spiele auch offline.</p>
+<h2>Themen</h2>${itemList(model.navigation.filter((entry) => entry.route !== "news/").map((entry) => link(entry.route, entry.name)))}
+<h2>Alle Spiele</h2>${itemList(model.games.map((game) => link(game.route, game.name)))}
+<h2>Zeitschriften</h2>${itemList(model.magazines.map((magazine) => link(magazine.route, magazine.name)))}`,
+  };
   const info = projectInfo.find((entry) => entry.route === route);
-  if (info) return { title: info.title, body: `${info.paragraphs.map((text) => `<p>${e(text)}</p>`).join("\n")}
+  if (info) return { title: info.title, body: `${info.paragraphs.map((text) => `<p>${linkText(text, youtubeChannel)}</p>`).join("\n")}
 <h2>Weiterführende Links</h2>
 ${itemList([
     ...projectLinks.filter((entry) => !entry.aboutOnly || info.route === "about/")

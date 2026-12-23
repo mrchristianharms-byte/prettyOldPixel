@@ -8,6 +8,7 @@ Dateipfade im Text beziehen sich auf dessen Wurzel.
 
 ## Inhalt
 
+- [Flug durch den Katalog](adr/0017-flug-durch-den-katalog.md)
 - [Quellstruktur und Verzeichnisumbau](source-structure.md)
 - [Ausführung: lokal und GitHub Actions](source-structure.md#ausführung-lokal-und-github-actions)
 - [Generierung und lokale Vorschau](#lokal-bauen)
@@ -469,6 +470,11 @@ keine externen Ressourcen oder Laufzeit-JavaScript.
   mit höchstens 60 Videos pro Seite. News und bloße Playlist-Mitgliedschaften
   zählen nicht als thematische Zuordnung. Sobald ein Video anderweitig
   einsortiert wird, entfällt es automatisch aus Sonstiges.
+  Redaktionell geprüfte Tags in `src/data/data-sonstiges-tags.mjs` ordnen die
+  Beiträge für die Katalogkarte in höchstens zehn Gruppen ein. Neue, noch nicht
+  geprüfte Videos erscheinen dort unter „Noch nicht eingeordnet“. Diese Tags
+  erzeugen keine neuen Themen- oder Videoseiten und ändern die Zuordnung zu
+  Sonstiges nicht.
 - `/reconsider/` enthält automatisch alle öffentlichen Videos mit der
   eigenständigen Bezeichnung `re.consider` im Titel, unabhängig von
   Groß-/Kleinschreibung. Die Reihe stellt einzelne Spiele mit einem Video

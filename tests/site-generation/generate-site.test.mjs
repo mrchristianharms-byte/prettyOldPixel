@@ -10,6 +10,8 @@ import { createSiteConfig } from "../../src/site-generation/site-config.mjs";
 import { cssGzipBudget } from "../../src/site-generation/widget/css-budget.mjs";
 import { normalizeSources, loadContentData } from "../../src/content-data/content-data.mjs";
 import { descriptionHtml, jsonLd, renderSite } from "../../src/site-generation/site-render.mjs";
+import { linkText } from "../../src/site-generation/site-html.mjs";
+import { renderMarkdown } from "../../src/ai-bot-generation/site-markdown.mjs";
 
 const channel = { id: "UC-build", title: "Pretty Old Pixel" };
 function fixture(count = 53) {
@@ -43,6 +45,31 @@ function issueFixture() {
 
 const issueFile = /^zeitschriften\/(?!gaeste\/|videos\/)[^/]+\/(?!seite\/)[^/]+\/index\.html$/u;
 const issuePage = (pages) => [...pages].find(([file]) => issueFile.test(file))[1].html;
+
+test("verlinkt Kanalverweise im Fließtext und erhält Klartext-Metadaten und Markdown", () => {
+  const { pages, config } = render(fixture(1));
+  const link = '<a href="https://www.youtube.com/@PrettyOldPixel" rel="external">YouTube-Kanal Pretty Old Pixel <span aria-hidden="true">↗</span><span class="visually-hidden"> (externe Website)</span></a>';
+  for (const [file, prefix] of [
+    ["index.html", "Der Videokatalog zum "],
+    ["about/index.html", "Diese Website ist der durchsuchbare Videokatalog zum "],
+    ["contact/index.html", "Inhaltliche Originalquellen sind die öffentlich zugänglichen Videos vom "],
+    ["privacy/index.html", "Diese Website bietet einen Überblick über öffentlich verfügbare Videos vom "],
+  ]) {
+    const page = pages.get(file);
+    assert.ok(page.html.includes(`${prefix}${link}`), file);
+    assert.match(renderMarkdown(page, config), /\[YouTube-Kanal Pretty Old Pixel[^\]]*\]\(<https:\/\/www\.youtube\.com\/@PrettyOldPixel>\)/u);
+    assert.doesNotMatch(page.html.match(/<meta name="description"[^>]*>/u)[0], /<a\b/u);
+  }
+});
+
+test("verlinkt Textstellen ohne HTML aus dem Text zu übernehmen", () => {
+  const link = { url: "https://example.com/", label: "Kanal & Quelle" };
+  assert.equal(linkText('<script> & "Text"', link), "&lt;script&gt; &amp; &quot;Text&quot;");
+  assert.equal(linkText("Kanal & Quelle <b> Kanal & Quelle", link),
+    '<a href="https://example.com/" rel="external">Kanal &amp; Quelle <span aria-hidden="true">↗</span><span class="visually-hidden"> (externe Website)</span></a> &lt;b&gt; <a href="https://example.com/" rel="external">Kanal &amp; Quelle <span aria-hidden="true">↗</span><span class="visually-hidden"> (externe Website)</span></a>');
+  assert.throws(() => linkText("Kanal", { url: "javascript:alert(1)", label: "Kanal" }), /Ungültiger externer Link/u);
+  assert.throws(() => linkText("Text", { ...link, label: "" }), /Linktext darf nicht leer sein/u);
+});
 
 test("enthält auf allen Seiten und in eingebetteten Player-Vorschauen nicht leere Bild-Alt-Texte", async () => {
   const model = await loadContentData(new URL("../../cache/", import.meta.url).pathname);
@@ -119,6 +146,7 @@ test("alte allgemeine Seiten leiten auf englische Pfade außerhalb der Sitemap w
     await generateSite({ ...options, baseUrl });
     const sitemap = await readFile(path.join(options.outputDirectory, "sitemap.xml"), "utf8");
     const llms = await readFile(path.join(options.outputDirectory, "llms.txt"), "utf8");
+    assert.ok(llms.includes("[YouTube-Kanal Pretty Old Pixel](https://www.youtube.com/@PrettyOldPixel)"));
     for (const [legacy, target] of [["ueber/", "about/"], ["kontakt/", "contact/"], ["datenschutz/", "privacy/"]]) {
       const redirect = await readFile(path.join(options.outputDirectory, legacy, "index.html"), "utf8");
       assert.ok(redirect.includes(`<meta http-equiv="refresh" content="0;url=../${target}">`));
@@ -504,6 +532,24 @@ test("verlinkt die Jahresstatistik als Text unter den Themen, nur für vorhanden
   const pages = render(input).pages;
   assert.ok(!pages.get("index.html").html.includes(link));
   assert.ok(!pages.has("statistik/index.html"));
+});
+
+test("zeigt den Katalogkartenlink im Absatz zur Jahresstatistik und auch ohne Jahreszahlen", () => {
+  const input = fixture(1);
+  const options = { games: [{
+    id: "retrospiel", name: "Retrospiel", aliases: [], platforms: [], playlistIds: [],
+    videoIds: [input.videos.videos[0].id], confirmedSingle: true,
+  }], sections: [] };
+  const config = createSiteConfig();
+  const home = () => renderSite(normalizeSources(input, options), config, "assets/site.css").get("index.html").html;
+  const mapLink = 'Erkunde die Themen beim <a href="entdecken/">Flug durch den Katalog</a>.';
+  let html = home();
+  assert.ok(html.includes(`<p>Die <a href="statistik/">Jahresstatistik</a> zeigt Zahlen für 1 Jahr. ${mapLink}</p>`));
+  assert.equal(html.split(mapLink).length - 1, 1);
+  input.videos.videos[0].publishedAt = null;
+  html = home();
+  assert.ok(html.includes(`<p>${mapLink}</p>`));
+  assert.ok(!html.includes('href="statistik/"'));
 });
 
 test("kennzeichnet unvollständige Laufzeiten und zeigt keine Videogeschichte bei fehlenden Datumswerten", () => {

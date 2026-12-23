@@ -4,11 +4,13 @@ export const baselineWidgetCount = 15;
 export const widgetCssRules = [
   { file: "archive-links.mjs", selectors: [".archive-links", ".archive-icon", ".archive-icon-labelled"] },
   { file: "catalog-grid.mjs", selectors: [".catalog-grid"] },
+  { file: "catalog-map.mjs", selectors: [".catalog-map", ".catalog-map-frame", ".catalog-map-actions", ".catalog-map-canvas", ".catalog-map-stage", ".catalog-map-surface", ".catalog-map-labels", ".catalog-map-selected", ".catalog-map-tooltip", ".catalog-map-calendar", ".catalog-map-list"] },
   { file: "episode-list.mjs", selectors: [".episode-menu", ".episode-playlists", "[data-video-link][aria-current]"] },
   { file: "game-discussions.mjs", selectors: [".meta"] },
   { file: "game-statistics.mjs", selectors: [".statistics-chart", ".statistics-chart-scroll", ".statistics-table-scroll", ".statistics-table"] },
   { file: "game-table.mjs", selectors: [".game-table", ".game-table-links", ".game-table-company", ".game-table-toolbar", ".game-table-summary", ".game-table-sort", ".game-table-controls"] },
   { file: "magazine-logo.mjs", selectors: [".magazine-logo"] },
+  { file: "magazine-calendar.mjs", selectors: [".magazine-calendar-scroll", ".magazine-calendar", ".magazine-calendar-mobile"] },
   { file: "metadata.mjs", selectors: [".detail-meta"] },
   { file: "navigation.mjs", selectors: [".navigation-menu", ".navigation-control", ".game-page-navigation"] },
   { file: "pagination.mjs", selectors: [".pagination", ".page-list"] },

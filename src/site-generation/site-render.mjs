@@ -1,12 +1,12 @@
 import { gameMetadataFilters } from "../content-data/game-filters.mjs";
-import { projectInfo, projectLinks, externalContentNotice } from "../content-data/project-info.mjs";
+import { projectInfo, projectLinks, externalContentNotice, youtubeChannel } from "../content-data/project-info.mjs";
 import { siteProcess } from "../content-data/site-process.mjs";
 import { processDiagram, processExplanation } from "./widget/process-diagram.mjs";
 import { markdownFile } from "../ai-bot-generation/markdown-path.mjs";
 import { readFile } from "node:fs/promises";
 import { minify } from "terser";
 import { paginatedRoute, slugify, yearAnchor } from "./site-config.mjs";
-import { escapeHtml, externalLink } from "./site-html.mjs";
+import { escapeHtml, externalLink, linkText } from "./site-html.mjs";
 import { videoHref, videoLink } from "./site-video-links.mjs";
 import { icon, videoWidget } from "./widget/video.mjs";
 import { episodeList } from "./widget/episode-list.mjs";
@@ -18,6 +18,7 @@ import { videoList, videoListEntry } from "./widget/video-entry.mjs";
 import { pagination } from "./widget/pagination.mjs";
 import { archiveLinks } from "./widget/archive-links.mjs";
 import { magazineLogo } from "./widget/magazine-logo.mjs";
+import { hasMagazineCalendar, magazineCalendar } from "./widget/magazine-calendar.mjs";
 import { videoPanel } from "./widget/video-panel.mjs";
 import { gamePageNavigation, navigation } from "./widget/navigation.mjs";
 import { themeToggle } from "./widget/theme-toggle.mjs";
@@ -25,6 +26,9 @@ import { gameStatisticsMarkup } from "./widget/game-statistics.mjs";
 import { gameStatistics } from "../content-data/game-statistics.mjs";
 import { yearStatistics } from "../content-data/year-statistics.mjs";
 import { yearOverviewMarkup, yearPageMarkup } from "./widget/year-statistics.mjs";
+import { catalogMapData } from "../content-data/catalog-map.mjs";
+import { catalogMapMarkup } from "./widget/catalog-map.mjs";
+import { mapHash } from "./catalog-map-history.mjs";
 
 const { code: themeScript } = await minify(await readFile(new URL("./theme.js", import.meta.url), "utf8"));
 if (!themeScript) throw new Error("Minifiziertes Darstellungs-Skript ist leer.");
@@ -131,7 +135,7 @@ function homeOverview(model, config, filters, yearCount) {
 <div class="theme-grid">${themes.map((theme) => `<article><h3><a href="${config.href(theme.route)}">${escapeHtml(theme.name)}</a></h3><p class="theme-count">${escapeHtml(theme.count)}</p><p>${escapeHtml(theme.description)}</p></article>`).join("")}
 ${topFilters.map(({ name, entries }) => `<article><h3>${escapeHtml(name)}</h3><ol class="theme-ranking">${entries.map((entry) => `<li><span class="theme-ranking-entry"><a href="${config.href(entry.route)}" title="${escapeHtml(entry.name)}">${escapeHtml(entry.name)}</a><span class="meta">${countLabel(entry.games.length, "Spiel", "Spiele")}</span></span></li>`).join("")}</ol></article>`).join("")}</div>
 <p class="meta">Ein Video kann zu mehreren Themen gehören; die Videozahlen der Themen sind daher nicht addierbar.</p>
-${yearCount ? `<p>Die <a href="${config.href("statistik/")}">Jahresstatistik</a> zeigt Zahlen für ${countLabel(yearCount, "Jahr", "Jahre")}.</p>` : ""}</section>`,
+${yearCount || model.games.length ? `<p>${yearCount ? `Die <a href="${config.href("statistik/")}">Jahresstatistik</a> zeigt Zahlen für ${countLabel(yearCount, "Jahr", "Jahre")}.` : ""}${model.games.length ? `${yearCount ? " " : ""}Erkunde die Themen beim <a href="${config.href("entdecken/")}">Flug durch den Katalog</a>.` : ""}</p>` : ""}</section>`,
   };
 }
 
@@ -159,7 +163,7 @@ function breadcrumbsMarkup(crumbs, config) {
     : `<a href="${config.href(crumb.route)}">${escapeHtml(crumb.name)}</a>`}</li>`).join("")}</ol></nav>`;
 }
 
-function layout({ route, title, description, body, schema, crumbs, image, imageAlt, noindex = false, previous, next, interactive = false, sortableGames = false, processInteractive = false }, config, cssHref, jsHref, navigationEntries, tableHref, processHref) {
+function layout({ route, title, description, body, schema, crumbs, image, imageAlt, noindex = false, previous, next, interactive = false, sortableGames = false, processInteractive = false, mapInteractive = false }, config, cssHref, jsHref, navigationEntries, tableHref, processHref, mapLoaderHref) {
   const canonical = config.absolute(route);
   const fullTitle = `${title} | ${config.name}`;
   const breadcrumbSchema = {
@@ -198,6 +202,7 @@ ${next ? `<link rel="next" href="${config.href(next)}">` : ""}
 ${interactive ? `<script type="module" src="${config.href(jsHref)}"></script>` : ""}
 ${sortableGames ? `<script defer src="${config.href(tableHref)}"></script>` : ""}
 ${processInteractive ? `<script defer src="${config.href(processHref)}"></script>` : ""}
+${mapInteractive ? `<script type="module" src="${config.href(mapLoaderHref)}"></script>` : ""}
 </head>
 <body${interactive ? ' class="detail-page"' : ""}>
 <a class="skip-link" href="#inhalt">Zum Inhalt</a>
@@ -247,7 +252,7 @@ function videoSchema(video, config, route) {
 
 function privacyBody(config) {
   return `<h1>Datenschutz und Hinweise</h1>
-<p>Pretty Old Pixel ist ein privates, nicht kommerzielles Projekt. Diese Website bietet einen Überblick über öffentlich verfügbare Videos des Kanals.</p>
+<p>Pretty Old Pixel ist ein privates, nicht kommerzielles Projekt. Diese Website bietet einen Überblick über öffentlich verfügbare Videos vom ${externalLink(youtubeChannel.url, youtubeChannel.label)}.</p>
 <h2>Hosting über GitHub Pages</h2>
 <p><a href="${config.href(siteProcess.route)}">Zusammenspiel der Dienste</a>: GitHub Actions, GitHub Pages, Cloudflare und YouTube.</p>
 <p>Diese Website wird bei GitHub Pages gehostet. Beim Besuch können technische Zugriffsdaten wie IP-Adresse, Zeitpunkt und Browserinformationen beim Hosting-Anbieter verarbeitet werden.
@@ -261,7 +266,7 @@ ${externalLink("https://docs.github.com/en/site-policy/privacy-policies/github-g
 <p>Titel, Beschreibungen und Veröffentlichungsdaten stammen aus öffentlichen Angaben auf YouTube. Die Heftangaben werden durch Informationen aus Zeitschriftenarchiven ergänzt. Das Laden dieser Texte allein stellt keine Verbindung zu YouTube oder den Archiven her.</p>
 <p>Quellen:</p>
 <ul>
-<li>${externalLink("https://www.youtube.com/@PrettyOldPixel", "YouTube-Kanal Pretty Old Pixel")}</li>
+<li>${externalLink(youtubeChannel.url, youtubeChannel.label)}</li>
 <li>${externalLink("https://www.kultmags.com/", "Kultmags")}</li>
 <li>${externalLink("https://reetroz.com/", "reetroz")}</li>
 <li>${externalLink("https://www.pcgamesdatabase.de/", "PC Games Database")}</li>
@@ -361,31 +366,6 @@ function renderMagazinePages(model, siteConfig, add) {
   if (!model.magazines.length && !model.unresolvedMagazines.length) return;
   const root = { route: "", name: "Startseite" };
   const index = { route: "zeitschriften/", name: "Zeitschriften" };
-  function magazineCalendar(magazine, config) {
-    const yearHref = (year) => `#${year.anchor}`;
-    const cells = new Map();
-    for (const issue of magazine.issues.values()) {
-      if (issue.year === null || issue.special || !issue.videos.length) continue;
-      const month = issue.months[0] ?? (issue.number >= 1 && issue.number <= 12 ? issue.number : null);
-      if (month === null) continue;
-      const key = `${issue.year}:${month}`;
-      if (!cells.has(key)) cells.set(key, []);
-      const issueNumber = issue.number === null ? issue.months.join("+") : `#${issue.number}`;
-      const videoId = issue.videos[0];
-      cells.get(key).push(`<a href="${escapeHtml(`${config.href(issue.route)}#video-${videoId}`)}" aria-label="${escapeHtml(`${magazine.name} ${issue.label}: Video ansehen`)}">${escapeHtml(issueNumber)}</a>`);
-    }
-    return `<div class="magazine-calendar-scroll"><table class="magazine-calendar">
-<caption>Ausgaben nach Jahr und Nummer; Jahreszahlen springen zum jeweiligen Jahrgang.</caption>
-<thead><tr><th scope="col">Ausgabe</th>${magazine.years.map((year) => `<th scope="col" class="table-number"><a href="${escapeHtml(yearHref(year))}">${year.year}</a></th>`).join("")}</tr></thead>
-<tbody>${Array.from({ length: 12 }, (_, index) => {
-      const month = index + 1;
-      return `<tr><th scope="row" class="table-number">${month}</th>${magazine.years.map((year) => {
-        const links = cells.get(`${year.year}:${month}`) ?? [];
-        return `<td class="table-number">${links.join(" · ")}</td>`;
-      }).join("")}</tr>`;
-    }).join("")}</tbody>
-</table></div><nav class="magazine-calendar-mobile" aria-label="Jahrgänge von ${escapeHtml(magazine.name)}"><ul class="year-list">${magazine.years.map((year) => `<li><a href="${escapeHtml(yearHref(year))}">${year.year}</a></li>`).join("")}</ul></nav>`;
-  }
   function addPaginated({ route: baseRoute, entries, title, headingHtml, description, crumbs, intro, render, schema = () => [], items, pageSize = siteConfig.pageSize }) {
     const pageCount = entries.length ? Math.max(1, Math.ceil(entries.length / pageSize)) : 0;
     for (let page = 1; page <= pageCount; page += 1) {
@@ -464,7 +444,7 @@ ${unresolved.length ? `<section><h2>Weitere Blätterabende</h2><p>Weitere Streif
   }
   for (const magazine of model.magazines) {
     const magazineCrumb = { route: magazine.route, name: magazine.name };
-    const years = (config) => new Set(magazine.videos).size > 30
+    const years = (config) => hasMagazineCalendar(magazine)
       ? magazineCalendar(magazine, config)
       : magazine.years.length > 1
         ? `<nav aria-label="Jahrgänge von ${escapeHtml(magazine.name)}"><ul class="year-list">${magazine.years.map((year) => `<li><a href="#${year.anchor}">${year.year}</a> (${videoCount(year.entries.length)})</li>`).join("")}</ul></nav>`
@@ -645,6 +625,7 @@ function renderGamePages(model, siteConfig, add, filters, statistics) {
   const statisticsPage = { route: "spiele/statistik/", name: "Spielestatistiken" };
   const overviewConfig = siteConfig.forPage(overview.route);
   const statisticsConfig = siteConfig.forPage(statisticsPage.route);
+  const mapHref = (config) => `${config.href("entdecken/")}${mapHash({ hub: "spiele", steps: [] })}`;
   const rows = model.games.map((game) => {
     const videos = game.videos.map((id) => model.videoById.get(id));
     const firstVideo = [...videos].sort((a, b) =>
@@ -678,7 +659,7 @@ function renderGamePages(model, siteConfig, add, filters, statistics) {
     description: "Alle Retrospiele von Pretty Old Pixel als Tabelle: erstes Videojahr, Titel, Erscheinungsjahr, Plattform, Videovorschau und gesamte Videolaufzeit.",
     crumbs: [root, index, overview],
     schema: collectionSchema(rows.map((game) => ({ title: game.name, route: game.route })), overviewConfig, overview.route),
-    body: `${gamePageNavigation(overview.route, overviewConfig.href)}
+    body: `${gamePageNavigation(overview.route, overviewConfig.href, { mapHref: mapHref(overviewConfig) })}
 <h1>${overview.name}</h1>
 ${gameTable(rows, overviewConfig)}`,
   }, [...new Set(rows.flatMap((game) => game.videos))].map((id) => model.videoById.get(id)));
@@ -688,7 +669,7 @@ ${gameTable(rows, overviewConfig)}`,
     crumbs: [root, index, statisticsPage],
     schema: { "@type": "WebPage", "@id": "./#page", name: statisticsPage.name, url: "./" },
     body: gameStatisticsMarkup(statistics, {
-      href: statisticsConfig.href, filters, yearChartHref: (route) => statisticsConfig.href(route),
+      href: statisticsConfig.href, filters, yearChartHref: (route) => statisticsConfig.href(route), mapHref: mapHref(statisticsConfig),
     }),
   });
   const listings = [
@@ -728,7 +709,7 @@ ${gameTable(rows, overviewConfig)}`,
         schema: collectionSchema(games.map((game) => ({ title: game.name, route: game.route })), config, route),
         previous: page > 1 ? paginatedRoute(listing.route, page - 1) : null,
         next: page < pageCount ? paginatedRoute(listing.route, page + 1) : null,
-        body: `${gamePageNavigation(route, config.href)}
+        body: `${gamePageNavigation(route, config.href, { mapHref: mapHref(config) })}
 <h1>${escapeHtml(heading)}${page > 1 ? ` – Seite ${page}` : ""}</h1><p>${filtered ? `${escapeHtml(heading)}: ` : ""}${countLabel(listing.games.length, "Retrospiel", "Retrospiele")}, alphabetisch geordnet. Entdecke Spielverläufe, Unboxings und Gespräche rund um die Spiele.</p>
 ${pagination(listing.route, page, pageCount, config)}
 <div class="game-catalog">${catalogGrid(games.map((game) => ({
@@ -819,7 +800,7 @@ function renderYearStatisticsPages(model, stats, siteConfig, add) {
   }
 }
 
-export function renderSite(model, config, cssHref, jsHref = "assets/video-series.js", tableHref = "assets/game-table.js", processHref = "assets/process-diagram.js", statistics = gameStatistics(model.games)) {
+export function renderSite(model, config, cssHref, jsHref = "assets/video-series.js", tableHref = "assets/game-table.js", processHref = "assets/process-diagram.js", statistics = gameStatistics(model.games), mapAssets = { loader: "assets/catalog-map-loader.js", graph: "assets/catalog-map.js" }) {
   const pages = new Map();
   const filters = gameMetadataFilters(model.games);
   function add(options, videos = []) {
@@ -832,8 +813,9 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
       imageAlt: options.imageAlt ?? `Vorschaubild: ${previewVideo.title}`,
     } : options;
     pages.set(file, {
-      html: layout(pageOptions, config.forPage(options.route), cssHref, jsHref, model.navigation, tableHref, processHref),
+      html: layout(pageOptions, config.forPage(options.route), cssHref, jsHref, model.navigation, tableHref, processHref, mapAssets.loader),
       route: options.route, indexable: !options.noindex,
+      ...(options.mapInteractive ? { mapGraphAsset: mapAssets.graph } : {}),
       contentPublishedAt: latestPublication(videos),
     });
   }
@@ -850,13 +832,13 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
       { "@type": "Organization", "@id": "./#org", name: config.name, url: "./",
         logo: config.href("apple-touch-icon.png"),
         description: "Privates, nicht kommerzielles Projekt über Retrospiele, Computerzeitschriften und Retro-Hardware.",
-        sameAs: ["https://www.youtube.com/@PrettyOldPixel", "https://www.twitch.tv/prettyoldpixel"] },
+        sameAs: [youtubeChannel.url, "https://www.twitch.tv/prettyoldpixel"] },
       { "@type": "WebPage", "@id": "./#page", name: "Pretty Old Pixel in Zahlen", url: "./",
         isPartOf: { "@id": "./#website" }, mainEntity: overview.schema },
     ],
     body: `<h1 class="visually-hidden">Pretty Old Pixel</h1>
 <p class="lead">Retrospiele entdecken, alte Computerzeitschriften durchblättern und Videos wiederfinden.</p>
-<p>Der Videokatalog zum YouTube-Kanal Pretty Old Pixel bündelt Spielreihen, Blätterabende, Hardware und Gespräche mit Links zu den Originalquellen.</p>
+<p>Der Videokatalog zum ${externalLink(youtubeChannel.url, youtubeChannel.label)} bündelt Spielreihen, Blätterabende, Hardware und Gespräche mit Links zu den Originalquellen.</p>
 ${overview.html}`,
   }, model.videos);
   const newsConfig = config.forPage("news/");
@@ -892,6 +874,28 @@ ${overview.html}`,
   renderSectionPages(model, config, add);
   renderYearStatisticsPages(model, yearStats, config, add);
 
+  if (model.games.length) {
+    const route = "entdecken/";
+    const mapConfig = config.forPage(route);
+    const data = catalogMapData(model, mapConfig.href, (video) => videoHref(video, mapConfig));
+    const calendars = model.magazines.filter(hasMagazineCalendar).map((magazine) => ({
+      id: magazine.id,
+      html: `<h2><a href="${escapeHtml(mapConfig.href(magazine.route))}">${escapeHtml(magazine.name)}</a></h2>${magazineCalendar(magazine, mapConfig, (year) => `${mapConfig.href(magazine.route)}#${year.anchor}`, { mobileNavigation: false })}<p><a href="${escapeHtml(mapConfig.href(magazine.route))}">Alle Ausgaben und Beiträge</a></p>`,
+    }));
+    const calendarIds = new Set(calendars.map((calendar) => calendar.id));
+    for (const magazine of data.magazines) {
+      magazine.calendar = calendarIds.has(magazine.id);
+      if (magazine.calendar) magazine.items = [];
+    }
+    add({
+      route, title: "Flug durch den Katalog", mapInteractive: true,
+      description: "Spiele und Themen von Pretty Old Pixel erkunden und gemeinsame Genres, Plattformen und Hersteller entdecken.",
+      crumbs: [root, { route, name: "Flug durch den Katalog" }],
+      schema: { "@type": "CollectionPage", "@id": "./#page", name: "Flug durch den Katalog", url: "./" },
+      body: catalogMapMarkup(data, jsonLd(data), mapConfig.href(mapAssets.graph), calendars),
+    });
+  }
+
   for (const info of projectInfo) {
     add({
       route: info.route, title: info.title, description: info.description,
@@ -899,7 +903,7 @@ ${overview.html}`,
       schema: { "@type": info.route === "about/" ? "AboutPage" : "ContactPage",
         "@id": "./#page", name: info.title, url: "./",
         isPartOf: { "@id": `${config.href("", info.route)}#website` } },
-      body: `<h1>${escapeHtml(info.title)}</h1>${info.paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join("\n")}
+      body: `<h1>${escapeHtml(info.title)}</h1>${info.paragraphs.map((text) => `<p>${linkText(text, youtubeChannel)}</p>`).join("\n")}
 <h2>Weiterführende Links</h2>
 <ul>${projectLinks.filter((entry) => !entry.aboutOnly || info.route === "about/")
   .filter((entry) => !entry.contactOnly || info.route === "contact/")

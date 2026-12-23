@@ -52,7 +52,7 @@ test("JSON-Export erhält alle Inhalte und Referenzen ohne das Ausgangsmodell zu
   assert.equal(data.magazines.length, model.magazines.length);
   for (const video of model.videos) {
     const hydrated = data.videoById.get(video.id);
-    for (const key of ["title", "description", "descriptionWithoutChapters", "chapters", "mentionedChannels", "magazines", "games", "gameDiscussions", "viewCount", "viewCountFetchedAt"]) {
+    for (const key of ["title", "description", "descriptionWithoutChapters", "chapters", "mentionedChannels", "magazines", "games", "gameDiscussions", "viewCount", "viewCountFetchedAt", "tags"]) {
       assert.deepEqual(hydrated[key], video[key], `${video.id}/${key}`);
     }
   }
@@ -94,6 +94,7 @@ test("Spielestatistiken der Offline-App verlinken die Jahre zu den Jahresfiltern
   assert.match(view.body, /href="#\/spiele\/jahr\/[0-9]+\/"/u);
   assert.match(view.body, /Gemeinsamkeiten zwischen Genre und Publisher/u);
   assert.match(view.body, /aria-current="page">Spielestatistiken/u);
+  assert.doesNotMatch(view.body, /Interaktive Karte/u);
   assert.match(view.body, /<h2 id="statistik-entwickler">Entwickler<\/h2>/u);
   assert.ok(view.body.includes(`${model.games.length} von ${model.games.length}`));
 });
@@ -209,6 +210,17 @@ test("zeigt den Discord-Server nur in der Linkliste der App-Kontaktseite", () =>
   assert.ok(links(contact).includes(discord));
   assert.equal((links(contact).match(/<li>/gu) ?? []).length, 4);
   assert.doesNotMatch(links(contact), /twitch\.tv/u);
+});
+
+test("verlinkt den YouTube-Kanal in den Projekttexten der App", () => {
+  const link = '<a href="https://www.youtube.com/@PrettyOldPixel" rel="external">YouTube-Kanal Pretty Old Pixel <span aria-hidden="true">↗</span><span class="visually-hidden"> (externe Website)</span></a>';
+  for (const [route, prefix] of [
+    ["about/", "Diese Website ist der durchsuchbare Videokatalog zum "],
+    ["contact/", "Inhaltliche Originalquellen sind die öffentlich zugänglichen Videos vom "],
+    ["so-entsteht-die-seite/", "fragt den "],
+  ]) {
+    assert.ok(renderView(data, { route }).body.includes(`${prefix}${link}`), route);
+  }
 });
 
 test("App-Texte verwenden klare Spielangaben und die korrekte Einzahl", () => {

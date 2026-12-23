@@ -4,7 +4,10 @@
   "private": true,
   "type": "module",
   "dependencies": {
+    "3d-force-graph": "^1.81.7",
+    "esbuild": "^0.28.2",
     "terser": "^5.51.0",
+    "three": "^0.188.0",
     "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2"
   },

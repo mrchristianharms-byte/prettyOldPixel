@@ -1,5 +1,6 @@
 import { siteProcess, processColors, processNodes, processEdges, processConnections } from "../../content-data/site-process.mjs";
-import { escapeHtml, externalLink } from "../site-html.mjs";
+import { youtubeChannel } from "../../content-data/project-info.mjs";
+import { escapeHtml, externalLink, linkText } from "../site-html.mjs";
 
 // Brand paths: Simple Icons (CC0-1.0); https://github.com/simple-icons/simple-icons.
 const brandPaths = {
@@ -127,5 +128,5 @@ ${processNodes.filter(([id]) => ["html", "app", "ai", "pages", "cache"].includes
 }
 
 export function processExplanation() {
-  return siteProcess.flows.map((flow) => `<section><h2>${escapeHtml(flow.title)}</h2><ul>${flow.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul></section>`).join("");
+  return siteProcess.flows.map((flow) => `<section><h2>${escapeHtml(flow.title)}</h2><ul>${flow.items.map((item) => `<li>${linkText(item, youtubeChannel)}</li>`).join("")}</ul></section>`).join("");
 }

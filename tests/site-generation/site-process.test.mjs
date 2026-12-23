@@ -9,6 +9,8 @@ import { createSiteConfig } from "../../src/site-generation/site-config.mjs";
 import { renderSite } from "../../src/site-generation/site-render.mjs";
 import { renderView } from "../../src/app-generation/app-views.mjs";
 import { renderMarkdown } from "../../src/ai-bot-generation/site-markdown.mjs";
+import { youtubeChannel } from "../../src/content-data/project-info.mjs";
+import { externalLink } from "../../src/site-generation/site-html.mjs";
 
 test("Bewegungsreduktion während eines manuellen Ablaufs gibt den YouTube-Zyklus wieder frei", async () => {
   const listeners = new Map();
@@ -210,9 +212,11 @@ test("Prozessseite und Diensteverweise funktionieren in Website, Markdown und Of
     assert.equal(view.title, siteProcess.title);
     assert.equal((page.html.match(/<h1\b/gu) ?? []).length, 1);
     assert.ok(page.html.includes(`rel="canonical" href="${base}${siteProcess.route}"`));
+    const appText = view.body.replace(externalLink(youtubeChannel.url, youtubeChannel.label), youtubeChannel.label);
+    const markdownText = markdown.replace(/\[YouTube-Kanal Pretty Old Pixel[^\]]*\]\(<https:\/\/www\.youtube\.com\/@PrettyOldPixel>\)/gu, youtubeChannel.label);
     for (const flow of siteProcess.flows) for (const item of flow.items) {
-      assert.ok(view.body.includes(item));
-      assert.ok(markdown.includes(item.replace(/([_*[\]])/gu, "\\$1")) || markdown.includes(item), item);
+      assert.ok(appText.includes(item));
+      assert.ok(markdownText.includes(item.replace(/([_*[\]])/gu, "\\$1")) || markdownText.includes(item), item);
     }
     for (const route of ["about/", "contact/", "privacy/"]) {
       const html = pages.get(`${route}index.html`).html;

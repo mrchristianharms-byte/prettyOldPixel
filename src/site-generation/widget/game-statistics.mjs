@@ -1,4 +1,5 @@
 import { escapeHtml } from "../site-html.mjs";
+import { gamePageNavigation } from "./navigation.mjs";
 
 const FIRST_CHART_YEAR = 1980;
 const LAST_CHART_YEAR = 1999;
@@ -149,7 +150,7 @@ export function developerStatisticsSvg(stats, { filters, href } = {}) {
   });
 }
 
-export function gameStatisticsMarkup(stats, { href, filters, yearChartHref, showHeading = true }) {
+export function gameStatisticsMarkup(stats, { href, filters, yearChartHref, showHeading = true, mapHref = null }) {
   const chartEntries = yearChartEntries(stats);
   const chartGameCount = chartEntries.reduce((sum, entry) => sum + entry.count, 0);
   const yearCountLabel = `${number(chartEntries.length)} ${chartEntries.length === 1 ? "Jahr" : "Jahre"}`;
@@ -158,11 +159,7 @@ export function gameStatisticsMarkup(stats, { href, filters, yearChartHref, show
     : `Für ${YEAR_RANGE_LABEL} gibt es keine Jahre mit mindestens zwei Spielen.`;
   const yearChartContext = `Die Zeitachse zeigt ${YEAR_RANGE_LABEL}; Jahreslücken bleiben proportional erhalten. Jahreszahlen und Balken der dargestellten Jahre verlinken auf die gefilterte Spieleübersicht.`;
   const yearChart = gameStatisticsYearSvg(stats, { href: yearChartHref ?? href });
-  return `<nav class="game-page-navigation" aria-label="Spieleübersichten"><ul>
-<li><a href="${href("spiele/")}">re.play</a></li>
-<li><a href="${href("spiele/uebersicht/")}">Alle Spiele als Tabelle</a></li>
-<li><a href="${href("spiele/statistik/")}" aria-current="page">Spielestatistiken</a></li>
-</ul></nav>
+  return `${gamePageNavigation("spiele/statistik/", href, { mapHref })}
   ${showHeading ? "<h1>re.play – Spielestatistiken</h1>" : ""}
 
 <section aria-labelledby="statistik-jahre"><h2 id="statistik-jahre">Erscheinungsjahre</h2>

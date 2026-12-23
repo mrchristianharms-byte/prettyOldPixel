@@ -1,5 +1,6 @@
 import { generateApi } from "./site-api.mjs";
 import { markdownFile, renderMarkdown } from "./site-markdown.mjs";
+import { youtubeChannel } from "../content-data/project-info.mjs";
 
 export function generateAiBot(model, config, pages) {
   const files = generateApi(model, config);
@@ -11,7 +12,7 @@ export function generateAiBot(model, config, pages) {
   }
   files.set("llms.txt", `# ${config.name}
 
-> Deutschsprachiger Videokatalog zum YouTube-Kanal Pretty Old Pixel mit Quellenlinks.
+> Deutschsprachiger Videokatalog zum [${youtubeChannel.label}](${youtubeChannel.url}) mit Quellenlinks.
 
 ## Wann diese Website verwenden
 
@@ -34,7 +35,7 @@ ${model.videos.some((video) => video.publishedAt) ? `- [Jahresstatistik](${confi
 ## Quellen und Zitieren
 
 Zitiere die kanonische Inhaltsseite und das dort verlinkte Originalvideo.
-Kanalquelle: https://www.youtube.com/@PrettyOldPixel
+Kanalquelle: ${youtubeChannel.url}
 Kontaktverweis: https://prettyoldpixel.de/
 
 ## Grenzen

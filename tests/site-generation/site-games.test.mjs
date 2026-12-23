@@ -46,7 +46,7 @@ function render(input = fixture(), definitions = [definition()]) {
 
 function renderModel(model, config = createSiteConfig()) {
   const pages = renderSite(model, config, config.href("assets/test.css"));
-  const budgets = validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))], ...(model.magazineLogoAssets ?? [])]), config);
+  const budgets = validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/catalog-map-loader.js", ""], ["assets/catalog-map.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))], ...(model.magazineLogoAssets ?? [])]), config);
   return { model, config, pages, budgets };
 }
 
@@ -99,7 +99,10 @@ test("zeigt alle Spiele in einer zusätzlichen Tabelle nach erstem Videojahr und
     const page = pages.get(file).html;
     assert.equal((page.match(/>Alle Spiele als Tabelle<\/a>/gu) ?? []).length, 1);
     assert.doesNotMatch(page, />Spiele suchen und filtern<\/a>/u);
+    const target = file === "spiele/index.html" ? "../entdecken/" : "../../../entdecken/";
+    assert.ok(page.includes(`<a href="${target}#karte=spiele">Interaktive Karte</a>`), file);
   }
+  assert.ok(html.includes('<a href="../../entdecken/#karte=spiele">Interaktive Karte</a>'));
   assert.ok(!pages.has("spiele/uebersicht/seite/2/index.html"));
   assert.ok(!html.includes('class="detail-player"'));
   assert.deepEqual(graph(html).find((item) => item["@type"] === "CollectionPage")
@@ -168,15 +171,17 @@ test("rendert Statistikroute, Quernavigation, Markdown und das lokale Jahres-SVG
   assert.doesNotMatch(statistics.html, /href="\.\.\/jahr\/1980\/"/u);
   assert.doesNotMatch(statistics.html, /year-statistics/u);
   assert.match(statistics.html, /<a href="\.\.\/">re\.play<\/a>/u);
+  assert.ok(statistics.html.includes('<a href="../../entdecken/#karte=spiele">Interaktive Karte</a>'));
   assert.match(pages.get("spiele/index.html").html, />Spielestatistiken<\/a>/u);
   assert.match(pages.get("spiele/uebersicht/index.html").html, />Spielestatistiken<\/a>/u);
   const markdown = renderMarkdown(statistics, config);
+  assert.ok(markdown.includes("https://example.org/project/entdecken/#karte=spiele"));
   assert.match(markdown, /Gemeinsamkeiten zwischen Genre und Publisher/u);
   assert.match(markdown, /Spiel 00/u);
   assert.match(markdown, /Jahreszahlen und Balken der dargestellten Jahre verlinken auf die gefilterte Spieleübersicht/u);
   validateSite(pages, new Map([
     ["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""],
-    ["assets/process-diagram.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""],
+    ["assets/process-diagram.js", ""], ["assets/catalog-map-loader.js", ""], ["assets/catalog-map.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""],
     ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))],
   ]), config);
 });
@@ -786,7 +791,7 @@ test("escaped konsolidierte Metadaten und behält leere Felder sowie Releaseunte
   } };
   const config = createSiteConfig();
   const pages = renderSite(model, config, config.href("assets/test.css"));
-  validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))]]), config);
+  validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/catalog-map-loader.js", ""], ["assets/catalog-map.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))]]), config);
   const html = pages.get("spiele/cadaver/index.html").html;
   assert.match(html, /&lt;script&gt;genre&lt;\/script&gt;/u);
   assert.match(html, /&lt;Studio&gt;/u);
@@ -819,7 +824,7 @@ test("fasst nur länderabweichende Releases zusammen und erhält alle anderen Un
   } };
   const config = createSiteConfig();
   const pages = renderSite(model, config, config.href("assets/test.css"));
-  validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))]]), config);
+  validateSite(pages, new Map([["assets/test.css", ""], ["assets/video-series.js", ""], ["assets/game-table.js", ""], ["assets/process-diagram.js", ""], ["assets/catalog-map-loader.js", ""], ["assets/catalog-map.js", ""], ["assets/theme.js", ""], ["favicon.webp", ""], ["apple-touch-icon.png", ""], ["spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(gameStatistics(model.games))]]), config);
   const html = pages.get("spiele/cadaver/index.html").html;
   const table = html.match(/<tbody>([\s\S]*?)<\/tbody>/u)[1];
   assert.equal((table.match(/<tr>/gu) ?? []).length, 5);

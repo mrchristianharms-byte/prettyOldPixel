@@ -49,6 +49,11 @@ umfassen alle zugeordneten Videos; fehlende Werte und bekannte Teilsummen werden
 gekennzeichnet. Die Tabelle ist auf schmalen Bildschirmen seitlich scrollbar.
 Das zusätzliche Tabellenskript wird nur auf dieser Seite geladen; das
 JavaScript-Budget von 5 KiB gzip wird pro Seite einschließlich Theme-Skript geprüft.
+Eine bestätigte Ausnahme gilt ausschließlich für die optionale 3D-Katalogkarte:
+`entdecken/` lädt ihr lokales Grafikmodul beim Seitenaufruf und bietet
+Themenlinks ohne JavaScript sowie eine 2D-Ansicht für kleine Displays.
+Die Navigation der Spieleübersichten führt direkt zur Spieleebene der Karte.
+Das Limit für diese Seite beträgt einschließlich Grafikmodul 512 KiB gzip.
 Als Ausnahme zu den statisch generierten Listen erfolgen Sortierung und Filterung
 dieser Tabelle ausschließlich per JavaScript auf derselben Seite, ohne
 Variantenseiten. Der kurze Übersichtstext zeigt dynamisch drei Zeilen:
@@ -85,8 +90,8 @@ anderen Port verwenden.
 Die lokalen Entwicklungsabhängigkeiten einschließlich `sharp` für die
 Logo-Konvertierung werden mit `npm ci` anhand der Lockdatei installiert.
 Dabei werden auch die zur Plattform passenden nativen Bildbibliotheken geladen.
-Actions benötigen keine npm-Installation: YouTube-Abrufe, Seitenbuild und
-Produktionstests haben keine externen npm-Abhängigkeiten. Die Bildkonvertierung lädt `sharp` erst
+Der Pages-Workflow installiert die Produktionsabhängigkeiten für Build und Tests;
+die YouTube-Abrufe benötigen keine npm-Installation. Die Bildkonvertierung lädt `sharp` erst
 beim lokalen Konvertieren, nicht beim Einlesen fertiger Logo-Caches.
 HTTP-Abrufe verwenden Nodes eingebautes `fetch`;
 Tests verwenden `node:test` und `node:assert`.
@@ -98,8 +103,8 @@ Externe Programme, Modellserver und deren Modelle werden nicht von npm verwaltet
 
 | npm-Target | Programme / Dienste zusätzlich zu Node.js und npm | Netzwerk und lokale Daten |
 |---|---|---|
-| `test` | Keine | Actions-taugliche Tests für YouTube-Abrufe, Seitengenerierung, Darstellung und Browser-Skripte; offline mit simulierten HTTP-Antworten. |
-| `generate:site` | Keine | Offline; benötigt die vorhandenen Video-, Playlist- und Blätterabend-Caches. Vorhandene Archivcaches, Logos und abgeschlossene Transkriptanalysen werden lokal eingelesen. Pico CSS 2.1.1 einschließlich Lizenz liegt bereits unter `src/site-generation/vendor/`; kein CDN-Abruf beim Build. |
+| `test` | Installierte Produktionsabhängigkeiten | Actions-taugliche Tests für YouTube-Abrufe, Seitengenerierung, Darstellung und Browser-Skripte; offline mit simulierten HTTP-Antworten. |
+| `generate:site` | Installierte Produktionsabhängigkeiten | Offline; benötigt die vorhandenen Video-, Playlist- und Blätterabend-Caches. Vorhandene Archivcaches, Logos und abgeschlossene Transkriptanalysen werden lokal eingelesen. Pico CSS 2.1.1 einschließlich Lizenz liegt bereits unter `src/site-generation/vendor/`; kein CDN-Abruf beim Build. |
 
 ### GitHub Actions: YouTube-Daten aktualisieren
 

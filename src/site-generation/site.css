@@ -5,6 +5,26 @@
 }
 
 body { overflow-wrap: anywhere; }
+.catalog-map { margin-block: 1.5rem; }
+.catalog-map-frame { position: relative; }
+.catalog-map-actions { position: absolute; top: .4rem; left: .4rem; z-index: 2; display: flex; gap: .3rem; }
+.catalog-map-actions button { width: auto; margin: 0; padding: .2rem .6rem; }
+.catalog-map-canvas { position: relative; width: 100%; height: min(60vh, 32rem); min-height: 18rem; overflow: auto; background: #111827; border: 1px solid #607188; border-radius: .4rem; }
+.catalog-map-stage { position: relative; min-width: 100%; min-height: 100%; }
+.catalog-map-surface { width: 100%; height: 100%; }
+.catalog-map-canvas svg { width: 100%; height: 100%; }
+.catalog-map-canvas a:focus-visible circle { stroke: #fff; stroke-width: 3; }
+.catalog-map-labels { position: absolute; inset: 0; pointer-events: none; }
+.catalog-map-labels :is(button, a) { position: absolute; width: max-content; max-width: min(12rem, 42%); margin: 0; padding: .2rem .4rem; transform: translate(-50%, 12px); pointer-events: auto; font-size: .75rem; line-height: 1.2; color: #fff; background: #111827; border: 1px solid; border-radius: .2rem; text-align: center; text-decoration: none; }
+.catalog-map-labels .catalog-map-selected { z-index: 1; font-size: 1rem; font-weight: 700; }
+.catalog-map-labels .catalog-map-selected:disabled { opacity: 1; }
+.catalog-map-tooltip { position: absolute; inset: auto .5rem .5rem; margin: 0; padding: .3rem .5rem; color: #fff; background: #111827; border: 1px solid #607188; border-radius: .3rem; }
+.catalog-map-tooltip:empty { display: none; }
+.catalog-map-tooltip a { color: #a5dbff; }
+.catalog-map-calendar { position: absolute; z-index: 1; inset: 3rem .5rem .5rem; overflow: auto; padding: .5rem; background: var(--pico-background-color); border: 1px solid var(--pico-muted-border-color); border-radius: .4rem; }
+.catalog-map-calendar h2 { margin: 0; font-size: 1rem; }
+.catalog-map-calendar .magazine-calendar-scroll { display: block; }
+.catalog-map-list { columns: 3 14rem; }
 .release-table { overflow-wrap: normal; }
 .release-table th { white-space: nowrap; }
 .release-country { display: block; white-space: nowrap; }

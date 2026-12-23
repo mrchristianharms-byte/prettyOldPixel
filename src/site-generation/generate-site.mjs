@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { gzipSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { build } from "esbuild";
 import { createSiteConfig } from "./site-config.mjs";
 import { loadContentData } from "../content-data/content-data.mjs";
 import { escapeHtml, renderSite } from "./site-render.mjs";
@@ -13,6 +14,7 @@ import { generalPageAliases } from "../content-data/project-info.mjs";
 import { gameStatistics } from "../content-data/game-statistics.mjs";
 import { gameStatisticsYearSvg } from "./widget/game-statistics.mjs";
 import { cssGzipBudget } from "./widget/css-budget.mjs";
+import { parseMapHash } from "./catalog-map-history.mjs";
 
 const projectRoot = path.resolve(fileURLToPath(new URL("../../", import.meta.url)));
 const hash = (content) => createHash("sha256").update(content).digest("hex");
@@ -28,6 +30,7 @@ async function optionalStat(file) {
 
 export function validateSite(pages, assets, config) {
   const files = new Set([...pages.keys(), ...assets.keys()]);
+  let mapData;
   let maxHtmlGzip = 0;
   const cssGzip = [...assets.entries()].filter(([file]) => !file.startsWith("app/") && file.endsWith(".css"))
     .reduce((sum, [, content]) => sum + gzipSync(content).length, 0);
@@ -44,20 +47,29 @@ export function validateSite(pages, assets, config) {
       throw new Error(`${file}: Genau ein absoluter, selbstreferenzierender Canonical erforderlich.`);
     }
     const scripts = [...page.html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gu)];
-    if (scripts[0]?.[1] !== ' type="application/ld+json"' || scripts.length < 2 || scripts.length > 3
+    const isMap = file === "entdecken/index.html";
+    if (scripts[0]?.[1] !== ' type="application/ld+json"' || scripts.length < 2 || scripts.length > (isMap ? 4 : 3)
       || scripts[1]?.[1] !== "" || !scripts[1]?.[2].trim()
-      || (scripts.length === 3 && !/^ (?:type="module"|defer) src="[^"]+"$/u.test(scripts[2][1]))) {
-      throw new Error(`${file}: Nur JSON-LD, ein Inline-Darstellungs-Skript und ein lokales Interaktions-Skript sind erlaubt.`);
+      || (scripts.length >= 3 && !/^ (?:type="module"|defer) src="[^"]+"$/u.test(scripts[2][1]))
+      || (isMap && (scripts.length !== 4 || scripts[3][1] !== ' type="application/json" id="map-data"'))) {
+      throw new Error(`${file}: Ungültige Skripteinbindung.`);
     }
-    const pageJsGzip = scripts.slice(1).reduce((sum, script) => {
+    if (isMap) JSON.parse(scripts[3][2]);
+    let pageJsGzip = scripts.slice(1, isMap ? 3 : undefined).reduce((sum, script) => {
       if (script[1] === "") return sum + gzipSync(script[2]).length;
       const url = new URL(/\bsrc="([^"]+)"/u.exec(script[1])[1], config.absolute(page.route));
       const asset = url.pathname.slice(config.basePath.length);
       const content = assets.get(asset);
       return sum + (content === undefined ? 0 : gzipSync(content).length);
     }, 0);
+    if (isMap) {
+      const graph = assets.get(page.mapGraphAsset);
+      if (graph === undefined) throw new Error(`${file}: Kartenmodul fehlt.`);
+      pageJsGzip += gzipSync(graph).length;
+    }
     jsGzip = Math.max(jsGzip, pageJsGzip);
-    if (pageJsGzip > 5 * 1024) throw new Error(`${file}: JavaScript überschreitet 5 KiB gzip: ${pageJsGzip} Bytes.`);
+    const jsLimit = (isMap ? 512 : 5) * 1024;
+    if (pageJsGzip > jsLimit) throw new Error(`${file}: JavaScript überschreitet ${jsLimit / 1024} KiB gzip: ${pageJsGzip} Bytes.`);
     const schema = JSON.parse(scripts[0][2]);
     for (const match of page.html.matchAll(/<(a|img|source|iframe|link|script)\b[^>]*>/gu)) {
       const tag = match[0];
@@ -87,7 +99,16 @@ export function validateSite(pages, assets, config) {
       if (!files.has(targetFile)) throw new Error(`${file}: Nicht erzeugtes Linkziel ${value}`);
       if (checkFragment && target.hash && pages.has(targetFile)) {
         const fragment = decodeURIComponent(target.hash.slice(1));
-        if (!pages.get(targetFile).html.includes(`id="${escapeHtml(fragment)}"`)) throw new Error(`${file}: Unbekanntes Fragment ${value}`);
+        const targetHtml = pages.get(targetFile).html;
+        if (!targetHtml.includes(`id="${escapeHtml(fragment)}"`)) {
+          // Karten-Hashrouten sind keine HTML-IDs und werden anhand der eingebetteten Daten geprüft.
+          if (targetFile === "entdecken/index.html" && mapData === undefined) {
+            const json = targetHtml.match(/<script type="application\/json" id="map-data">([\s\S]*?)<\/script>/u)?.[1];
+            mapData = json ? JSON.parse(json) : null;
+          }
+          const mapRoute = targetFile === "entdecken/index.html" && mapData ? parseMapHash(target.hash, mapData) : null;
+          if (!mapRoute || mapRoute.error) throw new Error(`${file}: Unbekanntes Fragment ${value}`);
+        }
       }
     }
     validateUrl(config.absolute(page.route), false, true);
@@ -170,7 +191,7 @@ export async function generateSite({
   const statistics = gameStatistics(model.games);
   for (const warning of model.warnings) logger.warn(`Build-Hinweis: ${warning}`);
 
-  const [pico, customCss, license, seriesJs, favicon, touchIcon, tableJs, processJs] = await Promise.all([
+  const [pico, customCss, license, seriesJs, favicon, touchIcon, tableJs, processJs, mapLoader, mapBundle] = await Promise.all([
     readFile(new URL("./vendor/pico-2.1.1.site.min.css", import.meta.url), "utf8"),
     readFile(new URL("./site.css", import.meta.url), "utf8"),
     readFile(new URL("./vendor/pico-LICENSE.md", import.meta.url), "utf8"),
@@ -179,7 +200,12 @@ export async function generateSite({
     readFile(new URL("./assets/apple-touch-icon.png", import.meta.url)),
     readFile(new URL("./game-table.js", import.meta.url), "utf8"),
     readFile(new URL("./process-diagram.js", import.meta.url), "utf8"),
+    readFile(new URL("./catalog-map-loader.js", import.meta.url), "utf8"),
+    build({ entryPoints: [fileURLToPath(new URL("./catalog-map-browser.js", import.meta.url))],
+      bundle: true, write: false, minify: true, format: "esm", target: "es2020", legalComments: "inline" }),
   ]);
+  if (mapBundle.outputFiles.length !== 1) throw new Error("Kartenmodul konnte nicht eindeutig gebündelt werden.");
+  const mapGraph = mapBundle.outputFiles[0].text;
   const css = `${pico.replace(/\/\*# sourceMappingURL=[\s\S]*?\*\//gu, "")}\n${customCss}`;
   const cssUrls = [...css.matchAll(/url\(\s*["']?([^)]*)\)/giu)].map((match) => match[1].replace(/["']$/u, "").trim());
   if (/@import\b/iu.test(css) || cssUrls.some((url) => !url.startsWith("data:image/svg+xml"))) {
@@ -189,12 +215,16 @@ export async function generateSite({
   const jsFile = `assets/video-series.${hash(seriesJs).slice(0, 12)}.js`;
   const tableFile = `assets/game-table.${hash(tableJs).slice(0, 12)}.js`;
   const processFile = `assets/process-diagram.${hash(processJs).slice(0, 12)}.js`;
+  const mapLoaderFile = `assets/catalog-map-loader.${hash(mapLoader).slice(0, 12)}.js`;
+  const mapGraphFile = `assets/catalog-map.${hash(mapGraph).slice(0, 12)}.js`;
   const assets = new Map([[cssFile, css], [jsFile, seriesJs], [tableFile, tableJs], ["favicon.webp", favicon], ["apple-touch-icon.png", touchIcon], ["assets/pico-LICENSE.txt", license], [".nojekyll", ""], ...model.magazineLogoAssets]);
   assets.set(processFile, processJs);
+  assets.set(mapLoaderFile, mapLoader);
+  assets.set(mapGraphFile, mapGraph);
   assets.set("spiele/statistik/erscheinungsjahre.svg", gameStatisticsYearSvg(statistics));
   const app = await generateApp(model, config, assets, statistics);
   for (const [file, value] of app.files) assets.set(file, value);
-  const pages = renderSite(model, config, cssFile, jsFile, tableFile, processFile, statistics);
+  const pages = renderSite(model, config, cssFile, jsFile, tableFile, processFile, statistics, { loader: mapLoaderFile, graph: mapGraphFile });
   for (const [file, content] of generateAiBot(model, config, pages)) assets.set(file, content);
   for (const [legacy, target] of Object.entries(generalPageAliases)) {
     const href = escapeHtml(config.href(target, legacy));
@@ -232,7 +262,7 @@ export async function generateSite({
   if (assetsStat) {
     if (!assetsStat.isDirectory() || assetsStat.isSymbolicLink()) throw new Error("Asset-Verzeichnis muss ein echtes Verzeichnis sein.");
     for (const file of retainPreviousAssets ? (await readdir(previousAssets)).sort() : []) {
-      const match = /^(?:site\.([a-f0-9]{12})\.css|(?:video-series|theme|game-table)\.([a-f0-9]{12})\.js)$/u.exec(file);
+      const match = /^(?:site\.([a-f0-9]{12})\.css|(?:video-series|theme|game-table|catalog-map|catalog-map-loader)\.([a-f0-9]{12})\.js)$/u.exec(file);
       if (!match) continue;
       const source = path.join(previousAssets, file);
       const sourceStat = await lstat(source);
