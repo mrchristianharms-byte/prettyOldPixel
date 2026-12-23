@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-22T01:28:32.057Z",
-  "lastModified": "2026-12-22T01:28:32.057Z",
+  "fetchedAt": "2026-12-23T23:44:25.151Z",
+  "lastModified": "2026-12-23T23:44:25.151Z",
   "complete": true,
   "playlists": [
     {
@@ -179,53 +179,59 @@
       "title": "re.play - Ultima Underworld II: Labyrinth of Worlds",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLKAk_zU7LotY",
-      "videoCount": 7,
+      "videoCount": 8,
       "videos": [
         {
           "position": 1,
+          "videoId": "oPGrMheNvvg",
+          "title": "Ultima Underworld II [re.play - #7] Gobliiins [German]",
+          "availability": "listed"
+        },
+        {
+          "position": 2,
           "videoId": "yMJKlcjQAbA",
           "title": "Ultima Underworld II [re.play - #6] Mana, Mana, Mana [German]",
           "availability": "listed"
         },
         {
-          "position": 2,
+          "position": 3,
           "videoId": "MCZ_MjCYESg",
           "title": "Ultima Underworld II [re.play - #5] Auf in den Dungeon [German]",
           "availability": "listed"
         },
         {
-          "position": 3,
+          "position": 4,
           "videoId": "M2JmqzdYmrQ",
           "title": "Ultima Underworld II [re.play - #4] Das Schloss Britania [German]",
           "availability": "listed"
         },
         {
-          "position": 4,
+          "position": 5,
           "videoId": "9WAwhlY584U",
           "title": "Ultima Underworld II [re.play - #4] Der Avatar entsteht [German]",
           "availability": "listed"
         },
         {
-          "position": 5,
+          "position": 6,
           "videoId": "7lSMVfCtNr4",
           "title": "Ultima Underworld II [re.play - #3] Die Geschichte von Ultima - Teil 2 [German]",
           "availability": "listed"
         },
         {
-          "position": 6,
+          "position": 7,
           "videoId": "eqlwk2CCocE",
           "title": "Ultima Underworld II [re.play - #2] Die Geschichte von Ultima - Teil 1 [German]",
           "availability": "listed"
         },
         {
-          "position": 7,
+          "position": 8,
           "videoId": "g3qVlBsl_Io",
           "title": "Ultima Underworld II: Labyrinth of Worlds [re.play - #1] Intro und Box [German]",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-12-17T00:56:57.569Z",
-      "checkedAt": "2026-12-22T01:28:32.057Z"
+      "lastModified": "2026-12-23T23:44:25.151Z",
+      "checkedAt": "2026-12-23T23:44:25.151Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -296,7 +302,7 @@
         }
       ],
       "lastModified": "2026-12-20T22:26:34.808Z",
-      "checkedAt": "2026-12-22T01:28:32.057Z"
+      "checkedAt": "2026-12-23T23:44:25.151Z"
     },
     {
       "id": "PLKsmhkv13pEw",
@@ -337,7 +343,7 @@
         }
       ],
       "lastModified": "2026-12-17T22:49:38.382Z",
-      "checkedAt": "2026-12-22T01:28:32.057Z"
+      "checkedAt": "2026-12-23T23:44:25.151Z"
     },
     {
       "id": "PLNceJpv0LbXw",
@@ -9857,7 +9863,7 @@
         }
       ],
       "lastModified": "2026-12-22T01:28:32.057Z",
-      "checkedAt": "2026-12-22T01:28:32.057Z"
+      "checkedAt": "2026-12-23T23:44:25.151Z"
     },
     {
       "id": "PLZW5k3rtbudqO_f5CFzzo22qgjkc3aE8C",
@@ -12917,7 +12923,7 @@
         }
       ],
       "lastModified": "2026-12-20T22:26:34.808Z",
-      "checkedAt": "2026-12-22T01:28:32.057Z"
+      "checkedAt": "2026-12-23T23:44:25.151Z"
     },
     {
       "id": "PLZW5k3rtbudrGsaQQM4K_wXyL5zzGiVes",
