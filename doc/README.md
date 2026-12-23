@@ -1208,16 +1208,20 @@ Spieljahr und summierte Videolängen.
 - `docs/build-manifest.json` enthält je Seite Inhalts-Fingerabdruck und
   `contentPublishedAt` aus den zugehörigen Video-Veröffentlichungen sowie
   `lastModified` für die zuletzt beim Erzeugen festgestellte Änderung am HTML.
-  Die Sitemap gibt diesen Wert als standardkonformes `<lastmod>` mit
-  UTC-Datum und Uhrzeit aus. Nur ein geänderter Inhalts-Fingerabdruck setzt
-  einen neuen Zeitpunkt; identische Seiten behalten ihn. Neue Seiten, alte
-  Manifeste ohne Änderungsdatum und Builds ohne Vorhistorie erhalten den
-  Zeitpunkt der ersten Erzeugung mit dieser Datierung.
+  Für Video- und Themenlisten, Spieledetailseiten sowie Zeitschriften-, Gäste-
+  und Ausgabenseiten gibt die Sitemap als `<lastmod>` stattdessen den neuesten
+  bekannten Veröffentlichungszeitpunkt der zugehörigen Videos aus. Fehlt
+  ein Videodatum, sowie für alle anderen Seiten, verwendet sie `lastModified`.
+  Redaktionelle Änderungen ohne neueres Video sind dort nicht am Sitemap-Datum
+  erkennbar. Nur ein geänderter Inhalts-Fingerabdruck setzt den technischen
+  Zeitpunkt neu; identische Seiten behalten ihn. Neue Seiten, alte Manifeste
+  ohne Änderungsdatum und Builds ohne Vorhistorie erhalten den Zeitpunkt
+  der ersten Erzeugung mit dieser technischen Datierung.
   `fetchedAt` und `checkedAt` sind keine Änderungsgrundlage.
   JSON-LD-`dateModified` bleibt vorerst ausgelassen.
 - GitHub Actions sichert das Manifest und `docs/assets/` per branchbezogenem
   Actions-Cache und stellt beides vor dem nächsten Build wieder her.
-  So bleiben Sitemap-Daten und ältere Asset-Versionen auch bei frischen
+  So bleiben technische Änderungsdaten und ältere Asset-Versionen auch bei frischen
   Checkouts erhalten. HTML wird nicht gecacht. Bei einem Cache-Verlust wird
   eine neue Ausgangsdatierung gesetzt; ältere Assets sind dann nur vorhanden,
   wenn sie noch im lokalen Ausgabeordner liegen. Für lückenlose
@@ -1338,6 +1342,11 @@ Website-, App- und Agentengenerierung, Darstellung und Browser-Skripte:
 ```sh
 npm test
 ```
+
+Der Test benötigt `xmllint` aus libxml2 und prüft die erzeugte Sitemap offline
+gegen das projektspezifische Ausgabeschema in `tests/fixtures/sitemap-output.xsd`.
+Das Schema deckt die hier erzeugten `loc`- und `lastmod`-Einträge ab, nicht
+alle Erweiterungen des Sitemap-Protokolls; öffentliche URLs werden nicht abgerufen.
 
 Die vollständige Suite einschließlich lokaler Archiv-, Logo-, Spielzuordnungs-
 und Transkriptaufgaben läuft ausschließlich lokal mit Entwicklungsabhängigkeiten:
@@ -2461,7 +2470,9 @@ Nach fehlgeschlagenen oder abgebrochenen Abrufen werden Build und Deployment
 `test` führt `npm test` aus; `build` startet nur bei Erfolg und verwendet
 denselben getesteten Commit. Erst nach erfolgreichem Build folgt `deploy`.
 Beide Node.js-Jobs installieren zuvor die im Lockfile festgelegten Abhängigkeiten;
-der npm-Downloadcache wird über `actions/setup-node` wiederverwendet.
+der npm-Downloadcache wird über `actions/setup-node` wiederverwendet. Beide Jobs
+installieren auch `xmllint`; der Build prüft damit die erzeugte Sitemap vor
+dem Deployment gegen das lokale Ausgabeschema.
 
 Lokale `dev:`-Aufbereitungsaufgaben laufen dabei nicht. Vorhandene manuelle
 Zuordnungen und fertige Metadaten-/Analyse-Caches bleiben erhalten und

@@ -14,6 +14,7 @@ re.consider-Detailseiten neben Spieleseiten. Die Zwei-Video-Schwelle und
 „keine Videoseiten“ gelten daher nicht ausnahmslos. Historische Seitenbäume
 sind keine abschließenden Listen heutiger Routen. Frühere ausstehende Prüfungen
 sind akzeptierte Nachweisgrenzen, keine offenen Abschlussbedingungen.
+Der Nachtrag in ADR 0003 regelt die Sitemap-Datierung von Videoseiten.
 
 **Datum:** 2026-10-17
 **Entscheider:** Christian Harms

@@ -254,7 +254,11 @@ export async function generateSite({
     })),
   };
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...pages]
-    .filter(([, page]) => page.indexable).map(([file, page]) => `<url><loc>${escapeHtml(config.absolute(page.route))}</loc><lastmod>${manifest.pages[file].lastModified}</lastmod></url>`).join("\n")}\n</urlset>\n`;
+    .filter(([, page]) => page.indexable).map(([file, page]) => {
+      // Video dates affect only the sitemap; the manifest retains technical change history.
+      const lastmod = (page.sitemapVideoDate && page.contentPublishedAt) || manifest.pages[file].lastModified;
+      return `<url><loc>${escapeHtml(config.absolute(page.route))}</loc><lastmod>${lastmod}</lastmod></url>`;
+    }).join("\n")}\n</urlset>\n`;
   assets.set("sitemap.xml", sitemap);
   assets.set("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${config.absolute("sitemap.xml")}\n`);
 

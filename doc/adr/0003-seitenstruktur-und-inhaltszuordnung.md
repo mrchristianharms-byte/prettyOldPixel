@@ -15,6 +15,15 @@ Prüfkriterien weiter unten sind insoweit ersetzt. Historische Bestandszahlen
 und Seitenübersichten sind keine vollständige Beschreibung heutiger Routen;
 frühere offene Schritte sind keine offenen Abschlussbedingungen.
 
+**Nachtrag 23.12.2026:** Auf Video- und Themenlisten, Spieledetailseiten
+sowie Zeitschriften-, Gäste- und Ausgabenseiten verwendet Sitemap-`lastmod`
+den neuesten bekannten Veröffentlichungszeitpunkt der jeweils zugeordneten
+Videos. Fehlt ein solches Datum, gilt der technische Änderungszeitpunkt.
+Für alle anderen Seiten bleibt die technische Datierung bestehen. Dies ersetzt
+nur die frühere pauschale Festlegung für Sitemap-`lastmod`; der technische
+`lastModified`-Wert im Manifest bleibt unverändert. Spätere redaktionelle
+Änderungen ohne neues Video sind bei diesen Seiten nicht am Sitemap-Wert erkennbar.
+
 **Datum:** 2026-10-17
 **Entscheider:** Christian Harms
 **Kontext:** Thematische Erschließung der Videos für Besucher und Suchmaschinen.
@@ -595,7 +604,8 @@ neueste Video-Veröffentlichungszeitpunkt erhöht. Der Fingerabdruck muss solche
 Der videoabhängige Inhaltszeitpunkt ist daher nicht automatisch ein belegter
 technischer Änderungszeitpunkt der Seite.
 
-Für das gewünschte Sitemap-`lastmod` wird deshalb ein getrennter technischer
+Historische Umsetzung; für Sitemap-`lastmod` gilt der Nachtrag im aktuellen
+Regelstand. Für das damalige Sitemap-`lastmod` wurde ein getrennter technischer
 Wert `lastModified` im Manifest geführt: der UTC-Zeitpunkt, an dem der Build
 erstmals den aktuellen HTML-Fingerabdruck erzeugt hat. Bei unverändertem
 Fingerabdruck bleibt der gespeicherte Zeitpunkt erhalten. Echte Änderungen

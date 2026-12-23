@@ -103,7 +103,7 @@ Externe Programme, Modellserver und deren Modelle werden nicht von npm verwaltet
 
 | npm-Target | Programme / Dienste zusätzlich zu Node.js und npm | Netzwerk und lokale Daten |
 |---|---|---|
-| `test` | Installierte Produktionsabhängigkeiten | Actions-taugliche Tests für YouTube-Abrufe, Seitengenerierung, Darstellung und Browser-Skripte; offline mit simulierten HTTP-Antworten. |
+| `test` | Installierte Produktionsabhängigkeiten und `xmllint` (libxml2) | Actions-taugliche Tests für YouTube-Abrufe, Seitengenerierung, Darstellung und Browser-Skripte; offline mit simulierten HTTP-Antworten. |
 | `generate:site` | Installierte Produktionsabhängigkeiten | Offline; benötigt die vorhandenen Video-, Playlist- und Blätterabend-Caches. Vorhandene Archivcaches, Logos und abgeschlossene Transkriptanalysen werden lokal eingelesen. Pico CSS 2.1.1 einschließlich Lizenz liegt bereits unter `src/site-generation/vendor/`; kein CDN-Abruf beim Build. |
 
 ### GitHub Actions: YouTube-Daten aktualisieren
@@ -215,12 +215,16 @@ npm test
 npm run dev:test
 ```
 
-Die GitHub-Pages-Pipeline verwendet Node.js 22 und führt `npm test`
-und `npm run generate:site` ohne npm-Installation aus.
+Für die Sitemap-Tests wird `xmllint` aus libxml2 benötigt (unter Debian/Ubuntu
+das Paket `libxml2-utils`). Geprüft werden XML und das projektspezifische
+Ausgabeformat offline; die Erreichbarkeit öffentlicher URLs wird nicht geprüft.
+
+Die GitHub-Pages-Pipeline verwendet Node.js 22 und installiert die
+Produktionsabhängigkeiten und `xmllint` vor Tests und Build.
 Sie hat drei aufeinanderfolgende Jobs: `test` → `build` → `deploy`.
 Nur erfolgreiche Tests geben den Build frei; gebaut wird genau der getestete Commit.
-Sie installiert keine npm-Pakete, Downloader,
-Browser oder Modelle und ruft keine Fetch- oder LLM-Schritte auf.
+Die erzeugte Sitemap wird vor dem Deployment erneut geprüft. Die Pipeline
+installiert keine Downloader, Browser oder Modelle und ruft keine Fetch- oder LLM-Schritte auf.
 Checkout, Actions-Cache und Pages-Deployment benötigen unabhängig davon
 die GitHub-Dienste.
 

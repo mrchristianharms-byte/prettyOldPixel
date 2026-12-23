@@ -37,14 +37,21 @@ const cliPath = (file) => {
   return `${entry[1]}/${file}`;
 };
 
-test("Pages-Jobs installieren Build-Abhängigkeiten vor Tests und Seitengenerierung", async () => {
+test("Pages-Jobs installieren Abhängigkeiten und validieren die Sitemap vor dem Deployment", async () => {
   const workflow = await readFile(new URL("../.github/workflows/pages.yml", import.meta.url), "utf8");
   for (const [job, command] of [["test", "npm test"], ["build", "npm run generate:site"]]) {
     const steps = workflow.match(new RegExp(`^  ${job}:\\n([\\s\\S]*?)(?=^  \\w+:|(?![\\s\\S]))`, "mu"))?.[1];
     assert.ok(steps, job);
     const install = steps.indexOf("run: npm ci --ignore-scripts --omit=dev");
+    const installXml = steps.indexOf("apt-get install -y libxml2-utils");
     const run = steps.indexOf(`run: ${command}`);
     assert.ok(install >= 0 && run > install, job);
+    assert.ok(installXml >= 0 && run > installXml, job);
+    if (job === "build") {
+      const validate = steps.indexOf("xmllint --nonet --noout --schema tests/fixtures/sitemap-output.xsd docs/sitemap.xml");
+      const upload = steps.indexOf("uses: actions/upload-pages-artifact@v3");
+      assert.ok(validate > run && upload > validate, job);
+    }
   }
 });
 

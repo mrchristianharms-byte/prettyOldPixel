@@ -377,7 +377,7 @@ function renderMagazinePages(model, siteConfig, add) {
         ? [entry.videoId] : entry.videoIds ?? []))].map((id) => model.videoById.get(id));
       const pageTitle = `${title}${page > 1 ? ` – Seite ${page}` : ""}`;
       add({
-        route, title: pageTitle,
+        route, title: pageTitle, sitemapVideoDate: true,
         description: previewDescription(`${pageTitle}: ${typeof description === "function" ? description(subset) : description}`),
         crumbs: page === 1 ? crumbs : [...crumbs, { route, name: `Seite ${page}` }],
         schema: [{
@@ -466,7 +466,7 @@ ${unresolved.length ? `<section><h2>Weitere Blätterabende</h2><p>Weitere Streif
       const videos = issue.videos.map((videoId) => model.videoById.get(videoId));
       const title = `${magazine.name} ${issue.label}`;
       add({
-        route: issue.route, title: `${title} – Blätterabend`, interactive: true,
+        route: issue.route, title: `${title} – Blätterabend`, interactive: true, sitemapVideoDate: true,
         description: previewDescription(`Blätterabend zu ${title}: Blättere gemeinsam durch die historische Ausgabe und entdecke verfügbare Archivlinks zum Heft.`),
         crumbs: [root, index, magazineCrumb, { route: issue.route, name: title }],
         schema: [collectionSchema(videos, config, issue.route, issue.route), periodicalSchema(magazine, config),
@@ -726,7 +726,7 @@ ${pagination(listing.route, page, pageCount, config)}`,
     const config = siteConfig.forPage(game.route);
     const videos = game.videos.map((id) => model.videoById.get(id));
     add({
-      route: game.route, title: `${game.name} – Spielinformationen und Videos`, interactive: true,
+      route: game.route, title: `${game.name} – Spielinformationen und Videos`, interactive: true, sitemapVideoDate: true,
       description: `${game.name}${game.platforms.length ? ` (${game.platforms.join(", ")})` : ""}: ${videoCount(videos.length)} von Pretty Old Pixel. Gameplay, Hintergründe und Spielinformationen zu Genre, Entwicklung und Veröffentlichung.`,
       crumbs: [root, index, { route: game.route, name: game.name }],
       schema: [{ ...collectionSchema(videos, config, game.route, game.route), about: { "@id": `${config.href(game.route)}#game` } },
@@ -758,7 +758,7 @@ function renderSectionPages(model, siteConfig, add) {
         listing = videoList(videos, config, byVideo);
       }
       add({
-        route, title: `${section.name}${page > 1 ? ` – Seite ${page}` : ""}`,
+        route, title: `${section.name}${page > 1 ? ` – Seite ${page}` : ""}`, sitemapVideoDate: true,
         description: previewDescription(section.description),
         crumbs: [{ route: "", name: "Startseite" }, { route: section.route, name: section.name },
           ...(page > 1 ? [{ route, name: `Seite ${page}` }] : [])],
@@ -816,6 +816,7 @@ export function renderSite(model, config, cssHref, jsHref = "assets/video-series
       html: layout(pageOptions, config.forPage(options.route), cssHref, jsHref, model.navigation, tableHref, processHref, mapAssets.loader),
       route: options.route, indexable: !options.noindex,
       ...(options.mapInteractive ? { mapGraphAsset: mapAssets.graph } : {}),
+      ...(options.sitemapVideoDate ? { sitemapVideoDate: true } : {}),
       contentPublishedAt: latestPublication(videos),
     });
   }
@@ -843,7 +844,7 @@ ${overview.html}`,
   }, model.videos);
   const newsConfig = config.forPage("news/");
   add({
-    route: "news/", title: "News – die 20 neuesten Videos",
+    route: "news/", title: "News – die 20 neuesten Videos", sitemapVideoDate: true,
     description: "Neue Videos von Pretty Old Pixel: die neuesten Beiträge zu Retrospielen, Blätterabenden, Hardware und Gesprächen aus der Computerkultur.",
     crumbs: [root, { route: "news/", name: "News" }],
     schema: collectionSchema(model.news, newsConfig, "news/"),
@@ -858,7 +859,7 @@ ${overview.html}`,
       ? { route: "zeitschriften/", name: "Zeitschriften" }
       : video.sections.find((section) => video.detailRoute.startsWith(section.route));
     add({
-      route: video.detailRoute, title: `${video.title} – ${video.blaetterabend ? "Blätterabend" : "Videoinformationen"}`, interactive: true,
+      route: video.detailRoute, title: `${video.title} – ${video.blaetterabend ? "Blätterabend" : "Videoinformationen"}`, interactive: true, sitemapVideoDate: true,
       description: video.blaetterabend
         ? `${video.title}: klassische Computer- und Spielezeitschriften im Blätterabend von Pretty Old Pixel.`
         : `${video.title}: ${section.name} bei Pretty Old Pixel.`,

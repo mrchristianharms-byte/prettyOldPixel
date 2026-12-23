@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import { mkdir, mkdtemp, readFile, readdir, rm, stat, symlink, utimes, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import test from "node:test";
+import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { generateSite, validateSite } from "../../src/site-generation/generate-site.mjs";
 import { createSiteConfig } from "../../src/site-generation/site-config.mjs";
@@ -14,6 +16,26 @@ import { linkText } from "../../src/site-generation/site-html.mjs";
 import { renderMarkdown } from "../../src/ai-bot-generation/site-markdown.mjs";
 
 const channel = { id: "UC-build", title: "Pretty Old Pixel" };
+const sitemapSchema = fileURLToPath(new URL("../fixtures/sitemap-output.xsd", import.meta.url));
+
+function xmlLint(xml, args) {
+  const result = spawnSync("xmllint", ["--nonet", ...args, "-"], { input: xml, encoding: "utf8" });
+  if (result.error) throw result.error;
+  return result;
+}
+
+function sitemapCount(xml, xpath) {
+  const result = xmlLint(xml, ["--xpath", xpath]);
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout.trim(), /^\d+$/u);
+  return Number(result.stdout.trim());
+}
+
+function assertSitemapDate(sitemap, route, date) {
+  const url = `https://prettyoldpixel.com/${route}`;
+  assert.equal(sitemapCount(sitemap, `count(//*[local-name()='url'][*[local-name()='loc' and text()='${url}'] and *[local-name()='lastmod' and text()='${date}']])`), 1, route);
+}
+
 function fixture(count = 53) {
   const videos = Array.from({ length: count }, (_, index) => ({
     id: `b${String(index).padStart(10, "0")}`, title: `Video ${index} – Retrospiel`,
@@ -809,7 +831,7 @@ test("akzeptiert CSS genau am gzip-Budget und lehnt ein Byte darüber ab", () =>
   });
 });
 
-test("baut offline mit Produktionsdomain, Sitemap und Inhalts-Manifest; übernimmt unveränderte Dateien", async (t) => {
+test("baut offline, validiert die Sitemap und übernimmt unveränderte Dateien", async (t) => {
   const options = await setup(t);
   const originalFetch = globalThis.fetch;
   globalThis.fetch = () => { throw new Error("Netzwerk im Build verboten"); };
@@ -850,11 +872,13 @@ test("baut offline mit Produktionsdomain, Sitemap und Inhalts-Manifest; übernim
   assert.match(stylesheet, /\.detail-page \.container\s*\{[^}]*width:\s*100%;[^}]*max-width:\s*none/u);
   assert.match(stylesheet, /@media\s*\(min-width:\s*768px\)\s*\{\s*\.detail-page \.video-player\s*\{[^}]*height:\s*auto;[^}]*max-height:\s*none/u);
   const sitemap = await readFile(path.join(options.outputDirectory, "sitemap.xml"), "utf8");
+  const sitemapValidation = xmlLint(sitemap, ["--noout", "--schema", sitemapSchema]);
+  assert.equal(sitemapValidation.status, 0, sitemapValidation.stderr);
   assert.ok(sitemap.includes("https://prettyoldpixel.com/news/"));
   assert.ok(!sitemap.includes("github.io"));
   assert.ok(!sitemap.includes("404.html"));
   assert.ok(!sitemap.includes("/videos/"));
-  assert.equal((sitemap.match(/<lastmod>/gu) ?? []).length, first.pages - 1);
+  assert.equal(sitemapCount(sitemap, "count(//*[local-name()='url'])"), first.pages - 1);
   assert.match(await readFile(path.join(options.outputDirectory, "robots.txt"), "utf8"), /Sitemap: https:\/\/prettyoldpixel\.com\/sitemap.xml/u);
   const llms = await readFile(path.join(options.outputDirectory, "llms.txt"), "utf8");
   const apiCatalog = JSON.parse(await readFile(path.join(options.outputDirectory, ".well-known/api-catalog"), "utf8"));
@@ -994,7 +1018,7 @@ test("verweigert beschädigte oder verlinkte historische Assets und erhält den 
   assert.equal(await readFile(htmlPath, "utf8"), previousHtml);
 });
 
-test("setzt Sitemap-lastmod nur bei Inhaltsänderungen und erhält Zeitpunkte aus dem CI-Manifest", async (t) => {
+test("erhält technische Änderungszeiten und nutzt für Videolisten das neueste Videodatum", async (t) => {
   const input = fixture();
   const options = await setup(t, input);
   const firstTime = Date.parse("2021-01-01T12:00:00Z");
@@ -1008,9 +1032,9 @@ test("setzt Sitemap-lastmod nur bei Inhaltsänderungen und erhält Zeitpunkte au
   assert.equal(first.pages["news/index.html"].lastModified, new Date(firstTime).toISOString());
   assert.equal(first.pages["privacy/index.html"].lastModified, new Date(firstTime).toISOString());
   assert.ok(!firstSitemap.includes("404.html"));
-  for (const url of firstSitemap.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod><\/url>/gu)) {
-    assert.equal(url[2], new Date(firstTime).toISOString());
-  }
+  assertSitemapDate(firstSitemap, "", new Date(firstTime).toISOString());
+  assertSitemapDate(firstSitemap, "privacy/", new Date(firstTime).toISOString());
+  assertSitemapDate(firstSitemap, "news/", "2020-02-22T00:00:00.000Z");
   input.videos.fetchedAt = "2021-02-01T12:00:00Z";
   await options.save(input);
   const unchanged = await generateSite({ ...options, now: laterTime });
@@ -1024,7 +1048,7 @@ test("setzt Sitemap-lastmod nur bei Inhaltsänderungen und erhält Zeitpunkte au
   assert.equal(updated.pages["news/index.html"].lastModified, new Date(laterTime).toISOString());
   assert.equal(updated.pages["news/index.html"].contentPublishedAt, first.pages["news/index.html"].contentPublishedAt);
   assert.equal(updated.pages["privacy/index.html"].lastModified, first.pages["privacy/index.html"].lastModified);
-  assert.ok((await readFile(sitemapPath, "utf8")).includes(`<lastmod>${new Date(laterTime).toISOString()}</lastmod>`));
+  assertSitemapDate(await readFile(sitemapPath, "utf8"), "news/", "2020-02-22T00:00:00.000Z");
 
   const restoredOutput = path.join(path.dirname(options.outputDirectory), "ci", "docs");
   await mkdir(restoredOutput, { recursive: true });
@@ -1041,6 +1065,54 @@ test("setzt Sitemap-lastmod nur bei Inhaltsänderungen und erhält Zeitpunkte au
     assert.equal(page.lastModified, new Date(laterTime + 86400000).toISOString());
   }
   assert.ok((await readFile(sitemapPath, "utf8")).includes("https://example.com/other/news/"));
+});
+
+test("datiert Spiele und Zeitschriften nach ihren Videos, andere Seiten technisch", async (t) => {
+  const input = fixture(4);
+  input.videos.videos[0].publishedAt = "2020-01-05T12:00:00+02:00";
+  input.videos.videos[1].publishedAt = "2020-01-06T09:00:00+01:00";
+  input.videos.videos[2].publishedAt = "2020-03-01T00:00:00Z";
+  input.videos.videos[3].publishedAt = null;
+  input.playlists.playlists = [{
+    id: "PLZW5k3rtbudqSHgAFraosQMdGOpK08alM", title: "re.play - Cadaver", description: "",
+    videos: input.videos.videos.slice(0, 2).map((video, index) => ({
+      videoId: video.id, position: index + 1, availability: "listed",
+    })),
+  }];
+  const issue = { label: "11/1992", year: 1992, months: [11], number: null, special: false };
+  input.magazines.videos = [
+    ...input.videos.videos.slice(0, 2).map((video) => ({ id: video.id, magazines: [{ name: "PC Games", issue }] })),
+    { id: input.videos.videos[3].id, magazines: [{ name: "Power Play", issue: null }] },
+  ];
+  const options = await setup(t, input);
+  const now = Date.parse("2021-01-01T12:00:00Z");
+  const readSitemap = () => readFile(path.join(options.outputDirectory, "sitemap.xml"), "utf8");
+  await generateSite({ ...options, now });
+  let sitemap = await readSitemap();
+  for (const route of ["spiele/cadaver/", "zeitschriften/", "zeitschriften/pc-games/", "zeitschriften/pc-games/pc-games-11-1992/"]) {
+    assertSitemapDate(sitemap, route, "2020-01-06T08:00:00.000Z");
+  }
+  assertSitemapDate(sitemap, "news/", "2020-03-01T00:00:00.000Z");
+  assertSitemapDate(sitemap, "sonstiges/", "2020-03-01T00:00:00.000Z");
+  for (const route of ["", "spiele/", "spiele/statistik/", "zeitschriften/power-play/", "privacy/"]) {
+    assertSitemapDate(sitemap, route, "2021-01-01T12:00:00.000Z");
+  }
+
+  input.videos.videos[1].description = "Redaktionelle Korrektur";
+  await options.save(input);
+  await generateSite({ ...options, now: now + 86400000 });
+  sitemap = await readSitemap();
+  assertSitemapDate(sitemap, "spiele/cadaver/", "2020-01-06T08:00:00.000Z");
+  assertSitemapDate(sitemap, "zeitschriften/pc-games/", "2020-01-06T08:00:00.000Z");
+  const manifest = JSON.parse(await readFile(path.join(options.outputDirectory, "build-manifest.json"), "utf8"));
+  assert.equal(manifest.pages["spiele/cadaver/index.html"].lastModified, "2021-01-02T12:00:00.000Z");
+
+  input.videos.videos[1].publishedAt = "2020-01-07T08:00:00Z";
+  await options.save(input);
+  await generateSite({ ...options, now: now + 2 * 86400000 });
+  sitemap = await readSitemap();
+  assertSitemapDate(sitemap, "spiele/cadaver/", "2020-01-07T08:00:00.000Z");
+  assertSitemapDate(sitemap, "zeitschriften/pc-games/", "2020-01-07T08:00:00.000Z");
 });
 
 test("migriert alte Manifeste und lehnt beschädigte Änderungsdaten vor dem Schreiben ab", async (t) => {
