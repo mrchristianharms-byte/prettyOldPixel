@@ -111,6 +111,7 @@ Externe Programme, Modellserver und deren Modelle werden nicht von npm verwaltet
 | npm-Target | Programme / Dienste zusätzlich zu Node.js und npm | Netzwerk und lokale Daten |
 |---|---|---|
 | `fetch:videos`, `fetch:playlists`, `fetch:all` | Keine; insbesondere kein `yt-dlp` oder Browser | HTTPS zu YouTube für öffentliche Video-/Playlistdaten. Mit `GOOGLE_YT_DATA_API_KEY` (Umgebungsvariable, `.env` oder Actions-Secret) über die YouTube Data API v3, sonst anonym über die öffentlichen Webseiten; vorhandene Caches werden verwendet. `fetch:all` umfasst nur Videos und Playlists, nicht Archive oder Transkripte. |
+| `fetch:views` | Keine; zwingend API-Schlüssel | Ausschließlich YouTube Data API v3 über `GOOGLE_YT_DATA_API_KEY`; aktualisiert Gesamtaufrufe und Abrufzeitpunkte im vorhandenen Video-Cache. |
 
 ### Lokal: Zeitschriften und Archive pflegen
 
@@ -129,7 +130,7 @@ Externe Programme, Modellserver und deren Modelle werden nicht von npm verwaltet
 | `dev:build:game-title-index -- --input gdb.sql` | Keine | Liest den lokalen MobyGames-SQL-Dump als Daten (keine SQL-Ausführung) und schreibt `cache/game-title-index.json.gz` (gzip, Spiele mit Erstjahr bis 2005, änderbar mit `--max-year`) mit Titeln, Alternativtiteln, Genres und Releases sowie `cache/game-platform-index.json` (beide Git-ignoriert). Einzige Stelle, die `gdb.sql` liest; `--delete-input` löscht den Dump nach geprüftem Indexbau. |
 | `dev:import:game-dump` | Keine | Exportiert Katalogkandidaten ausschließlich aus dem Titelindex (optional `--index datei.json`); bricht bei veraltetem Index oder unpassendem Plattformindex ab. |
 | `dev:verify:game-dump` | Keine | Validiert offline Katalogabdeckung, Titel/Aliasse, IDs und Veröffentlichungen des lokalen Dump-Reports. Schreibt `local-dump/verification.json`; keine anderen Referenzquellen. |
-| `dev:prepare:game-metadata` | Keine | Erzeugt `cache/game-metadata/ready.json` aus Report, Katalog und gespeicherten Freigaben. Alle 147 Spiele zugeordnet. |
+| `dev:prepare:game-metadata` | Keine | Erzeugt `cache/game-metadata/ready.json` aus Report, Katalog und gespeicherten Freigaben. Alle 159 Spiele zugeordnet. |
 
 ### Lokal: Vorschau und vollständige Tests
 
@@ -141,7 +142,7 @@ Externe Programme, Modellserver und deren Modelle werden nicht von npm verwaltet
 ### Actions-Tasks und lokale Entwicklung
 
 Ohne Präfix `dev:` bleiben `fetch:videos`, `fetch:playlists`,
-`fetch:all`, `generate:site` und `test` für Actions verfügbar.
+`fetch:views`, `fetch:all`, `generate:site` und `test` für Actions verfügbar.
 Alle Archiv-, Spielemetadaten-, Zuordnungs- und Transkriptaufgaben sind mit
 `dev:` gekennzeichnet und werden ausschließlich lokal ausgeführt, ebenso
 deren Tests innerhalb von `dev:test`. Auch die Blätterabend-Aufbereitung
@@ -179,6 +180,7 @@ löscht ihn nach geprüftem Indexbau.
 
 ```sh
 npm run fetch:all              # Öffentliche YouTube-Videos und Playlists laden
+npm run fetch:views            # Gesamtaufrufe der Videos aktualisieren
 npm run dev:fetch:archives         # Benötigte Zeitschriftenarchive aktualisieren
 npm run dev:fetch:gamestar         # Optional nur GameStar bei PC Games Database aktualisieren
 npm run dev:fetch:amiga-action     # Optional nur Amiga Action und Logo bei AMR aktualisieren
@@ -318,9 +320,10 @@ Die beiden Workflows haben getrennte Aufgaben:
   abgerufen noch Entwicklungsabhängigkeiten wie `sharp` installiert.
 - **Update YouTube caches** startet täglich um **20:17 Uhr deutscher Zeit**
   (`Europe/Berlin`, einschließlich Sommer-/Winterzeit) oder manuell.
-  Er ruft `fetch:videos` und nur bei neuen Videos danach `fetch:playlists` auf,
-  das nur bis zum Fund der neuen Videos sucht (vollständig manuell erzwingbar
-  mit `force_playlists`), und committet ausschließlich
+  Er ruft `fetch:videos`, nur bei neuen Videos danach `fetch:playlists` und
+  anschließend `fetch:views` auf. Playlists sucht das Tool nur bis zum Fund der
+  neuen Videos (vollständig manuell erzwingbar mit `force_playlists`). Der Workflow
+  committet ausschließlich
   die beiden aktualisierten Cache-Dateien nach `main`. Der Workflow
   veröffentlicht selbst keine Website; sein erfolgreicher Abschluss startet
   den Pages-Workflow automatisch.

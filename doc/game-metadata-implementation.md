@@ -53,9 +53,9 @@ Daten. Beschädigte oder veraltete fertige Caches brechen den Build ab.
 - Mehrere Kandidaten auf der gewählten Plattform bleiben gesperrt; es gibt
   keinen Ausweichversuch auf die nächste Plattform.
 - Titel/Aliasse und Edition müssen passen. Keine erratenen Fortsetzungen oder
-  weggefallenen Untertitel. 18 ausdrücklich geprüfte Dump-Entscheidungen
+  weggefallenen Untertitel. 25 ausdrücklich geprüfte Dump-Entscheidungen
   lösen bekannte Mehrdeutigkeiten auf.
-- Derzeit sind alle 148 Spiele zugeordnet; keines bleibt unverifiziert.
+- Derzeit sind alle 159 Spiele zugeordnet; keines bleibt unverifiziert.
   Darunter ist nun auch `Kabuki: Quantum Fighter` für NES.
 - `Ultima Underworld II: Labyrinth of Worlds` ist über die geprüfte Playlist
   `PLKAk_zU7LotY` katalogisiert. Der lokale Titelindex enthält das Spiel bereits

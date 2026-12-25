@@ -260,6 +260,7 @@ nicht den gesamten Actions-Job.
 |---|---|---|---|
 | `fetch:all` | Ja | Nein | YouTube; lädt Videos und danach nur bei neuen Videos die Playlists. |
 | `fetch:videos`, `fetch:playlists` | Ja | YouTube-Workflow, nacheinander; Playlists nur bei neuen Videos | YouTube |
+| `fetch:views` | Ja | YouTube-Workflow nach Videos und Playlists | YouTube Data API v3, API-Key erforderlich |
 | `dev:fetch:archives`, `dev:fetch:archives:refresh`, `dev:fetch:gamestar`, `dev:fetch:amiga-action` | Ja | Nein | Archivseiten und Logos; Caches werden berücksichtigt. |
 | `dev:fetch:transcripts` | Ja | Nein | YouTube über `yt-dlp` und HTTP |
 | `dev:generate:blaetterabend` | Ja | Nein | Keines; lokale Caches |

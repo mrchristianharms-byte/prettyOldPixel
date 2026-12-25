@@ -792,7 +792,7 @@ erfordert zugleich aktualisierte Imports und Dokumentationsverweise.
   lokalen Games-Dump aufbereitet; auch Jahre kommen ausschließlich daraus.
   Quellenlinks erscheinen als Link-Icons. Nicht eindeutig zugeordnete Titel
   bleiben unverifiziert. [Datenfluss und Pflege](game-metadata-implementation.md).
-- Der aktuelle Katalog enthält 147 geprüfte Spielidentitäten aus den
+- Der aktuelle Katalog enthält 159 geprüfte Spielidentitäten aus den
   143 re.play-Playlists, der ebenfalls geprüften 1942-Playlist und der
   manuell bestätigten Patrizier-Reihe mit 17 Videos einschließlich re.minder und streamstag sowie Airships: Conquer
   the Skies (vier Videos) und Hyperspace Delivery Service (sechs Videos)
@@ -1502,7 +1502,7 @@ bei jedem Lauf die 50 neuesten nach Veröffentlichungszeitpunkt. Sobald
 14 Tage seit dem letzten vollständigen Abgleich vergangen sind, werden wieder
 alle Videos abgefragt. GitHub kann geplante Läufe verzögern; der nächste Lauf
 holt einen fälligen Abgleich nach. Die API erhält höchstens 50 Video-IDs pro
-Anfrage. Ein erfolgreicher Gesamtabgleich von 2.200 Videos benötigt 44
+Anfrage. Ein erfolgreicher Gesamtabgleich von 2202 Videos benötigt 45
 Anfragen; der tägliche Abruf der neuesten 50 benötigt eine.
 
 Je Video stehen die Gesamtaufrufe zum Abrufzeitpunkt als `viewCount` und
