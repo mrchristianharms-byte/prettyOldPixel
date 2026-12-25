@@ -1,0 +1,52 @@
+{
+  "gameId":"seal-team-ms-dos",
+  "overview":"SEAL Team ist eine Vietnam-Taktiksimulation, die Electronic Arts 1993 für MS-DOS veröffentlichte. Man führt vier Navy SEALs durch Einsätze im Mekong-Delta mit großer Kartenfläche, Funkunterstützung und tödlichem Feuer.",
+  "facts":[
+    "Genre: Taktik-Shooter und Militärsimulation.",
+    "Plattform: MS-DOS.",
+    "Entwickler und Publisher: Electronic Arts.",
+    "Erscheinungsjahr: 1993.",
+    "Einzelspieler.",
+    "Spielzeit und USK sind nicht belastbar belegt."
+  ],
+  "story":"Das Spiel spielt im Vietnamkrieg, konzentriert sich auf das Mekong-Delta und übernimmt einen Trupp von vier Navy SEALs. Missionen reichen von Patrouillen über Sprengungen und Feuerunterstützung bis zu komplexeren Attentaten.",
+  "gameplay":"Vor dem Einsatz werden Waffen und Ausrüstung verteilt. Im Feld führt der Spieler den Trupp aus Ego- oder Verfolgerperspektive. Fallen müssen erkannt werden, Gegner bestehen aus Vietcong und nordvietnamesischer Armee. Feuerunterstützung und Evakuierung werden per Funk angefordert.",
+  "strengths":[
+    {"text":"Kotaku lobt historische Genauigkeit, offene Karten und realistische Taktiken. Der Ein-Schuss-tödlich-Gefühl erinnert an spätere Operation-Flashpoint- und ArmA-Spiele.","source":0},
+    {"text":"Gry-Online und Kotaku betonen Truppenführung, Ausrüstungsplanung und Funkunterstützung als besondere taktische Eigenheiten.","source":1}
+  ],
+  "weaknesses":[
+    {"text":"Die polygonale Landschaft und bitmapbasierte Einheiten wirken technisch überholt.","source":0},
+    {"text":"Die Benutzeroberfläche bleibt grob, und einzelne Missionen sind durch karge Bedienung und hohe Härte frustrierend.","source":1}
+  ],
+  "audience":"Für geduldige Taktikfans, die Realismus und Planung über schnelle Action stellen. Wer Corridor-Shooter oder kurze Fortschritte erwartet, wird enttäuscht.",
+  "sources":[
+    {
+      "title":"Vietnam Was Hell, Kotaku",
+      "url":"https://kotaku.com/vietnam-was-hell-not-a-series-of-green-corridors-5851150",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://kotaku.com/vietnam-was-hell-not-a-series-of-green-corridors-5851150",
+      "attribution":"Luke Plunkett / Kotaku",
+      "changes":"Spielmechanik, Taktik, Offenheit und rückblickende Kritik zusammengefasst."
+    },
+    {
+      "title":"SEAL Team, Gry-Online",
+      "url":"https://www.gry-online.pl/opinie/doomni-trzydziestolatkowie-10-najlepszych-gier-1993-roku/seal-team-gra-nie-jest-zadna-strzelanka/z2ef7",
+      "language":"Polnisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.gry-online.pl/opinie/doomni-trzydziestolatkowie-10-najlepszych-gier-1993-roku/seal-team-gra-nie-jest-zadna-strzelanka/z2ef7",
+      "attribution":"Dariusz Matusiak / Gry-Online",
+      "changes":"Hardwareanforderungen, Spielklassifikation und polnische Wertung zusammengefasst."
+    },
+    {
+      "title":"English Wikipedia: SEAL Team",
+      "url":"https://en.wikipedia.org/wiki/SEAL_Team_(video_game)",
+      "language":"Englisch",
+      "license":"CC BY-SA 4.0",
+      "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution":"Wikipedia-Mitwirkende",
+      "changes":"Identität, Plattform und Jahr abgeglichen."
+    }
+  ]
+}

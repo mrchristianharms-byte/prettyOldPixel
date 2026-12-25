@@ -1,17 +1,29 @@
 {
   "gameId": "wetlands-ms-dos",
-  "overview": "Wetlands ist ein 1995 erschienenes MS-DOS-Rail-Shooter-Spiel von Hypnotix und New World Computing. Eine belastbare, unabhängige Spielbesprechung fehlt noch; die vorhandenen Quellen bestätigen vor allem Identität, Plattform und grundlegende Spielstruktur.",
-  "facts": [
-    "Genre: Rail Shooter.",
-    "MS-DOS-Fassung von 1995.",
-    "Entwickler: Hypnotix; Publisher: New World Computing.",
-    "Einzelspieler.",
-    "Routengebundene Gegner und lineare Actionabschnitte."
-  ],
-  "story": "Eine ausführliche erzählerische Handlung ist in den belastbaren Quellen nicht belegt.",
-  "gameplay": "Die Wikipedia-Zusammenfassung beschreibt vorgegebenen Streckenverlauf und 20 Level, ohne ausreichend unabhängige Angaben zu Waffen, Steuerung oder Schwierigkeitsverlauf zu liefern.",
-  "audience": "Noch nicht veröffentlicht: Umfangreiche Bewertungen und eine unabhängige fassungsspezifische Mechanikquelle fehlen.",
+  "overview": "Wetlands ist ein 1995 erschienenes Science-Fiction-Rail-Shooter-Spiel von Hypnotix und New World Computing. Als Söldner John Cole jagt man in 20 Leveln den Terroristenführer Phillip Nahj.",
+  "facts": ["Genre: Science-Fiction-Rail-Shooter.","Plattform: MS-DOS.","Entwickler: Hypnotix; Publisher: New World Computing.","Erscheinungsjahr: 1995.","Einzelspieler.","20 Level und geschätzte 3,5 bis 4 Stunden Spielzeit laut GOG-Anzeige."],
+  "story": "Im Jahr 2495 fällt nach einem fehlgeschlagenen Atomtest beständiger Regen. Menschen leben in Unterwasserstädten und bekämpfen die Terrorgruppe Volarins unter Phillip Nahj.",
+  "gameplay": "Die Bewegung übernimmt weitgehend der Computer; der Spieler zielt und schießt mit Maus oder Joystick. Kämpfe finden im Weltraum, unter Wasser und zu Fuß statt.",
+  "audience": "Für Archiv-Sammler und Fans früher Rail-Shooter. Eine belastbare Vergleichs- oder Zielgruppeneinschätzung fehlt.",
   "sources": [
+    {
+      "title": "ScummVM: Wetlands",
+      "url": "https://www.scummvm.org/news/20220506/",
+      "language": "Englisch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "ScummVM",
+      "changes": "Story, 20 Level, Plattform und Projektreife zusammengefasst."
+    },
+    {
+      "title": "GOG: Wetlands",
+      "url": "https://www.gog.com/game/wetlands",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/game/wetlands",
+      "attribution": "GOG",
+      "changes": "Händlerbeschreibung und geschätzte Spielzeit kontrolliert."
+    },
     {
       "title": "English Wikipedia: Wetlands",
       "url": "https://en.wikipedia.org/wiki/Wetlands_(video_game)",

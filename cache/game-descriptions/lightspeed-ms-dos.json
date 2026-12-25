@@ -1,0 +1,61 @@
+{
+  "gameId": "lightspeed-ms-dos",
+  "overview": "Lightspeed ist ein Weltraumspiel von MPS Labs, das MicroProse 1990 für MS-DOS veröffentlichte. Als Pilot eines Scoutschiffs sucht man in einem Sternhaufen einen Kolonieplaneten und kämpft, handelt oder verhandelt mit Alienvölkern.",
+  "facts": [
+    "Genre: Weltraumsimulation mit Handel und Diplomatie.",
+    "Plattform: IBM-PC-kompatibles MS-DOS mit VGA-Unterstützung.",
+    "Entwickler: MPS Labs; Publisher: MicroProse.",
+    "Erscheinungsjahr: 1990.",
+    "Einzelspieler.",
+    "Spielzeit und USK sind nicht belastbar belegt."
+  ],
+  "story": "Die Erde ist durch Umweltverschmutzung unbewohnbar geworden. Die Menschheit lebt auf riesigen Raumtransportern und sucht eine neue Heimat. Der Spieler fliegt ein Scoutschiff der Trailblazer-Klasse und erkundet einen Sternhaufen, bevor ein Kolonieschiff eintrifft.",
+  "gameplay": "Das Schiff wird über Brücke, Blasterturm, Maschinenraum und Jäger-Cockpits bedient. Der Spieler kämpft mit Waffen und Raketen, verhandelt und handelt über einen Übersetzer mit Aliens. Zerstörte Komponenten werden ersetzt oder eingetauscht. Bündnisse sind möglich, und der Spieler wählt zwischen diplomatischer oder rücksichtsloser Vorgehensweise.",
+  "strengths": [
+    {"text":"Die Besprechung lobt die Mischung aus Raumkampf, Diplomatie und Handel sowie die Möglichkeit verschiedener Spielweisen.","source":0},
+    {"text":"COMPUTE! hebt die schattierte Polygongrafik, abwechslungsreiche Schiffsdesigns und animierten Alienkontakt hervor.","source":1}
+  ],
+  "weaknesses": [
+    {"text":"Das Handbuch erklärt laut Rezensent nicht ausreichend, wie ein Spiel beendet wird und wie die Kolonieansicht funktioniert.","source":0},
+    {"text":"Der Jägermodus geht mit Steuerungsverlust einher, während Diplomatie und Handel zu einfach wirken.","source":0}
+  ],
+  "audience": "Für Fans von Weltraumabenteuern mit viel Raumkampf und offenen Spielstrukturen. Das Handbuch ist wegen des Kopierschutzes erforderlich.",
+  "sources": [
+    {
+      "title":"Lightspeed Evaluation, COMPUTE!",
+      "url":"https://atarimagazines.com/compute/issue135/142_Lightspeed.php",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://atarimagazines.com/compute/issue135/142_Lightspeed.php",
+      "attribution":"Steve Hudson / COMPUTE!",
+      "changes":"Systemanforderungen, Strategie, Diplomatie und zeitgenössische Einschätzung zusammengefasst."
+    },
+    {
+      "title":"LIGHTSPEED Review",
+      "url":"https://mirror.cyberbits.eu/textfiles.com/games/REVIEWS/lightspd.rev",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://mirror.cyberbits.eu/textfiles.com/games/REVIEWS/lightspd.rev",
+      "attribution":"Autor nicht belegbar",
+      "changes":"IBM-PC-Fassung, Raumkampf, Handel, Schwächen und Handbuchprobleme zusammengefasst."
+    },
+    {
+      "title":"Lightspeed, GOG",
+      "url":"https://www.gog.com/game/lightspeed",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.gog.com/game/lightspeed",
+      "attribution":"GOG",
+      "changes":"Erscheinungsjahr und Entwicklerangabe kontrolliert."
+    },
+    {
+      "title":"English Wikipedia: Lightspeed",
+      "url":"https://en.wikipedia.org/wiki/Lightspeed_(video_game)",
+      "language":"Englisch",
+      "license":"CC BY-SA 4.0",
+      "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution":"Wikipedia-Mitwirkende",
+      "changes":"Identität, Entwickler, Publisher und Jahr abgeglichen."
+    }
+  ]
+}

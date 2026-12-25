@@ -1,5 +1,15 @@
 {
   "gameId": "mortal-coil-adrenalin-intelligence",
-  "overview": "Für Mortal Coil: Adrenalin Intelligence fehlen eine tatsächlich gelesene unabhängige Quellenbestätigung und eine fassungsspezifische Mechanikbeschreibung.",
-  "sources": [{"title":"English Wikipedia: Mortal Coil: Adrenalin Intelligence","url":"https://en.wikipedia.org/wiki/Mortal_Coil:_Adrenalin_Intelligence","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Recherchehinweis; keine Veröffentlichung freigegeben."}]
+  "overview": "Mortal Coil: Adrenalin Intelligence ist ein taktischer Ego-Shooter von 1995, in dem ein Team aus bis zu vier Figuren geführt wird. PC Gamer beschreibt die Wegpunkt-Planung als innovativ, die Umsetzung aber als buggy, grafisch schwach und mit fehleranfälliger KI.",
+  "facts": ["Genre: Taktischer Ego-Shooter.","MS-DOS, 1995.","Entwickler: Crush! Limited laut Vorabversion, nur als Suchauszug belegt.","Publisher widersprüchlich: Virgin Interactive beziehungsweise Vic Tokai Europe.","Einzelspieler.","Spielzeit, USK und Schwierigkeit sind nicht belastbar belegt."],
+  "story": "Mortal Coil ist eine verdeckte Kommandoeinheit; das Hauptquartier liegt laut PC Gamer unter einer Pizzeria. Die Heldin Candy wird von Dani Behr gesprochen. Eine Alien-Ameisenarmee bedroht die Welt.",
+  "gameplay": "Der Spieler wechselt jederzeit zwischen bis zu vier Figuren, bestimmt einen Squad-Leader und gibt einfache Befehle. Ein Wegpunktsystem erlaubt komplexere Missionspläne. Der Schusskampf wird als simpel beschrieben.",
+  "strengths": [{"text":"Die Vierer-Teamsteuerung und das Wegpunktsystem waren 1995 innovativ und wurden von PC Gamer als reizvoll bewertet.","source":0}],
+  "weaknesses": [{"text":"PC Gamer kritisiert Bugs, die durchgehende KI, schwache Grafik, schwache Sprecher und einfachen Schusskampf.","source":0}],
+  "audience": "Für Archiv-Sammler und frühe Squad-Taktik-Fans, die Konzepte höher gewichten als Politur.",
+  "sources": [
+    {"title":"PC Gamer: Mortal Coil Retro Review","url":"https://www.pcgamer.com/uk/saturday-crapshoot-mortal-coil","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.pcgamer.com/uk/saturday-crapshoot-mortal-coil","attribution":"Richard Cobbett / PC Gamer","changes":"Retrospektive zu Teamsteuerung, Wegpunkten, Handlung und Kritik zusammengefasst."},
+    {"title":"Mortal Coil Readme, Vorabversion","url":"https://discmaster.textfiles.com/view/27421/WHAT_PC_MAY_96.ISO/mcoil/readme.txt","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://discmaster.textfiles.com/view/27421/WHAT_PC_MAY_96.ISO/mcoil/readme.txt","attribution":"Crush! Limited / Vic Tokai Europe","changes":"Entwickler- und Publisherangabe geprüft; nur Suchauszug."},
+    {"title":"English Wikipedia: Mortal Coil","url":"https://en.wikipedia.org/wiki/Mortal_Coil:_Adrenalin_Intelligence","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Identität abgeglichen."}
+  ]
 }

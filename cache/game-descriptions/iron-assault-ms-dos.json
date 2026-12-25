@@ -1,0 +1,43 @@
+{
+  "gameId": "iron-assault-ms-dos",
+  "overview": "Iron Assault ist eine Mech-Simulation von Graffiti, dem späteren Milestone, die Virgin Interactive 1995 für MS-DOS veröffentlichte. Neben MechWarrior 2 und Earthsiege wirkt der Titel wie eine Randnotiz: Viele Optionen und ein globales Kriegsszenario stehen gegen repetitive Missionen und veraltete Optik.",
+  "facts": [
+    "Genre: Mech-Simulation.",
+    "Plattform: MS-DOS-CD-ROM.",
+    "Entwickler: Graffiti; Publisher: Virgin Interactive Entertainment.",
+    "Erscheinungsjahr: 1995.",
+    "Einzelspieler; Kopplung zweier PCs für Duelle.",
+    "Spielzeit und USK sind nicht belastbar belegt."
+  ],
+  "story": "In einer nahen Zukunft entscheiden riesige Kampfroboter den Konflikt zwischen globalen Konzernen und Rebellen. Der Spieler erhält Aufträge über eine Basis, in der Nachrichten des Senders WNET die Lage schildern. Die Erzählung bleibt dünn, und die Briefings wiederholen sich häufig.",
+  "gameplay": "Vor jeder Mission wählt man Mech, Fahrzeuge und Waffen; neuere Hardware wird im Verlauf freigeschaltet. Aufträge reichen von Zerstörung und Bombenlegung bis zur Rettung von Piloten und dem Beseitigen von Fässern. Innenlevels sind eng und bieten keine Karte, während Außenmissionen Städte, Wüsten, Schnee und Meer zeigen. Später werden Missionen auf einer Weltkarte gewählt und strategische Prioritäten gesetzt. Die KI-Kameraden sind nur begrenzt hilfreich.",
+  "strengths": [
+    {"text": "Die Rezension lobt zahlreiche Einstell- und Steuerungsoptionen sowie ein anpassbares HUD.","source": 0},
+    {"text": "Das globale Kriegsszenario ermöglicht später Missionen auf einer Weltkarte mit strategischen Prioritäten.","source": 0}
+  ],
+  "weaknesses": [
+    {"text": "Die grafische Darstellung wird als veraltet beschrieben: flache Sprites und kleine Roboter lassen kaum Größe oder Gefahr wirken.","source": 0},
+    {"text": "Wiederholende Innenlevels ohne Karte, unklare Missionsziele, dünne Story und schwache KI-Teamkameraden mindern den Erfolgseindruck.","source": 0}
+  ],
+  "audience": "Für Mech-Fans und Archiv-Komplettisten, die auch Randtitel der 1990er sammeln. Wer MechWarrior-2-Tiefe oder die Wucht von Earthsiege erwartet, wird laut Rezension enttäuscht.",
+  "sources": [
+    {
+      "title": "Iron Assault - Force for Good",
+      "url": "https://forceforgood.co.uk/?p=13552",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://forceforgood.co.uk/?p=13552",
+      "attribution": "Rik / Force for Good",
+      "changes": "Rezension zu Entwickler, Publisher, Gameplay, Schwächen und Schwierigkeit zusammengefasst."
+    },
+    {
+      "title": "Iron Assault PC CD-ROM, Eli's Software Encyclopedia",
+      "url": "https://elisoftware.org/wiki/Iron_Assault_(PC,_CD-ROM)_Virgin_Interactive_Entertainment_-_1995_UK_Release",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://elisoftware.org/wiki/Iron_Assault_(PC,_CD-ROM)_Virgin_Interactive_Entertainment_-_1995_UK_Release",
+      "attribution": "Eli's Software Encyclopedia",
+      "changes": "Verpackungsdaten, Copyrightjahr, Systemanforderungen und Spielbeschreibung kontrolliert."
+    }
+  ]
+}

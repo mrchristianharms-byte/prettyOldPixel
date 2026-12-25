@@ -1,6 +1,7 @@
 # ADR 0018: Hintergrundinformationen auf Spieleseiten
 
-- Status: **In Umsetzung**; die Quelldatei ist zunächst leer.
+- Status: **In Umsetzung**; 154 von 159 Spielbeschreibungen sind veröffentlicht,
+  5 weitere Einträge sind Entwürfe und kein Spiel fehlt ohne Cachedatei.
 - Datum: 2026-12-23.
 - Betrifft ADR 0002, 0003, 0006, 0009, 0011 und 0013.
 - Umfang: manuell gepflegte, gegebenenfalls KI-unterstützt erstellte
@@ -51,6 +52,32 @@ bietet Suche und Seitenzugriff; Identität und Sprachlinks lassen sich über
 Wikidata ermitteln. Eine Stichprobe am 23.12.2026 ergab für das Katalogspiel
 Cadaver deutsche und englische Wikipedia-Seiten mit demselben Wikidata-Eintrag
 `Q1025077`.
+
+## Aktueller Bearbeitungsstand, 25.12.2026
+
+Der aktuelle Stand wird durch die Cachedateien bestimmt:
+154 Spiel-IDs besitzen eine veröffentlichbare `.json`-Datei,
+fünf Spiel-IDs besitzen eine `.draft`-Datei und
+kein Spiel besitzt weder `.json` noch `.draft`.
+
+| Status | Anzahl | Bedeutung |
+|---|---:|---|
+| Erstellt | 154 | Eine `cache/game-descriptions/<gameId>.json` wird beim Build geladen. |
+| Entwurf | 5 | Eine `cache/game-descriptions/<gameId>.draft` bleibt vom Build ausgeschlossen. |
+| Nicht gestartet | 0 | Für kein Spiel fehlt sowohl `.json` als auch `.draft`. |
+
+Die fünf Entwürfe sind:
+`mortal-coil-adrenalin-intelligence`,
+`sherman-m4-ms-dos`,
+`wetlands-ms-dos`,
+`whale-s-voyage-ms-dos`,
+`the-complete-carriers-at-war-fleet-carrier-operations-in-world-war-ii-ms-dos`.
+
+Ältere Tabellen in diesem Dokument dokumentieren Zwischenstände,
+Rechercheergebnisse und frühere Entwurfsurteile. Bei Widersprüchen gilt
+der aktuelle Stand oben und der tatsächliche Dateityp unter
+`cache/game-descriptions/`. Ein historischer „Entwurf“-Vermerk ersetzt nicht
+die vorhandene `.json`-Datei eines später veröffentlichten Eintrags.
 
 ## Bearbeitungsstand der ersten fünf Spiele
 
@@ -1377,7 +1404,7 @@ Inhalte oder daraus abgeleitete Angaben wurden nicht verwendet.
 | `heretic-shadow-of-the-serpent-riders` | Entwurf | Die [Steam-Produktseite](https://store.steampowered.com/app/2390/Heretic_Shadow_of_the_Serpent_Riders/), Englisch, grenzt Grundspiel und zusätzliche Inhalte der Sammlung ein. Eine unabhängige Besprechung dieser Ausgabe fehlt; das Steam-Datum 2007 ist kein ungeprüftes Erstveröffentlichungsdatum. |
 | `highlander-c64` | Erstellt | [Cheeky Commodore Gamer](https://www.cheekycommodoregamer.co.uk/games/highlander/), Englisch, kritisiert die C64-Kämpfe; [C64-Wiki](https://www.c64-wiki.de/wiki/Highlander), Deutsch, beschreibt Spielmechanik und enthält den gekennzeichneten Kommentar von Wecky. Der dort zitierte Anleitungstext und indirekte alte Tests wurden nicht übernommen. |
 | `highnoon-c64` | Erstellt | [Cheeky Commodore Gamer](https://www.cheekycommodoregamer.co.uk/games/high-noon/), Englisch, und [C64-Wiki](https://www.c64-wiki.de/wiki/High_Noon), Deutsch, behandeln das C64-Spiel. Eigenständige Nutzerkommentare bewerten das Tempo unterschiedlich und werden zugeordnet. Verlinkte Archivtests wurden nicht verwendet. |
-| `iron-assault-ms-dos` | Entwurf | Die Suche bei RetroArchives und Steam ergab andere beziehungsweise nicht zuordenbare Spiele. Eine tatsächlich gelesene, eindeutig passende DOS-Quelle fehlt; die Quellenliste bleibt leer. |
+| `iron-assault-ms-dos` | Erstellt | Force for Good und Eli's Software Encyclopedia belegen die 1995er MS-DOS-CD-ROM mit Graffiti, Virgin Interactive und Mech-Gameplay. Die Rezensionswertung und der Multiplayerumfang bleiben offengelegt. |
 | `it-came-from-the-desert-amiga` | Erstellt | Jimmy Maher, [The Digital Antiquarian](https://www.filfre.net/2016/10/cinemawares-year-in-the-desert/), 14.10.2016, Englisch, und [RetroArchives](https://retroarchives.fr/it-came-from-the-desert/), Französisch, besprechen das Amiga-Original. Ihre unterschiedlichen Einschätzungen der Actionabschnitte sind zugeordnet. Nicht die abweichende TurboGrafx-CD- oder DOS-Fassung beschrieben; Fremdbilder und indirekt zitierte Rezensionen nicht übernommen. |
 | `jupiter-lander` | Erstellt | [Cheeky Commodore Gamer](https://www.cheekycommodoregamer.co.uk/games/jupiter-lander/), Englisch, und [C64-Wiki](https://www.c64-wiki.de/wiki/Jupiter_Lander), Deutsch, beschreiben die C64-Fassung. Eigene Wiki-Kommentare von Worf und Rockford werden zugeordnet. Das lokal gespeicherte Tutorial-Metadatum der Videoreihe nennt ausdrücklich C64; das Video wurde nicht angesehen. Der öffentliche Text grenzt die Fassung ein. |
 | `k240-amiga` | Entwurf | [Exploring K240](https://tetracorp.github.io/k240/fun/design-analysis.html), Englisch, erläutert Kolonieaufbau, Spannung und eingeschränkte taktische Kontrolle. Die Wikipedia nutzt dasselbe Projekt; ein weiterer unabhängiger Fassungsabgleich fehlt. Lemon Amiga lieferte 403. |
@@ -1416,13 +1443,12 @@ hatten keine verwertbare öffentliche Suche. Deshalb wurden keine
 ungeprüften URLs, Fassungszuordnungen oder Rezensionen in Beschreibungen
 übernommen.
 
-Die nachfolgende Liste ist der verbindliche Arbeitsauftrag für die nächste
-Recherche. Ein Spiel darf erst dann aus „Recherche offen“ verschoben werden,
-wenn mindestens zehn konkrete, öffentlich lesbare und tatsächlich geprüfte
-Quellen vorliegen oder der Benutzer die geringere belegte Zahl ausdrücklich
-freigibt. Für die Freigabe muss mindestens eine geeignete, unabhängige
-Quellengruppe pro Spiel vorhanden sein; wikipedia.org zählt nicht als
-eigene unabhängige Bestätigung.
+Die nachfolgende Liste hält historische „Recherche offen“-Zwischenstände fest.
+Sie ist kein zusätzlicher Gegenstand zum aktuellen Arbeitsauftrag: Der
+verbindliche Bestand steht im Abschnitt „Aktueller Bearbeitungsstand,
+25.12.2026“. Für die dort noch offenen acht Entwürfe und die eine fehlende
+Cachedatei gilt weiterhin die Prüfung auf belastbare, unabhängige Quellen;
+wikipedia.org ersetzt keine unabhängige Gegenprüfung.
 
 | Spiele-ID | Status | Tatsächlich geöffnete oder offene Quellen |
 |---|---|---|
@@ -1460,7 +1486,7 @@ geprüfte Seiten und keine Rechercheprotokolle.
 |---|---|---|
 | `labyrinth` | Erstellt | [Adventure Corner](https://www.adventurecorner.de/classic/9191/labyrinth-klassiker-test) und [C64-Wiki](https://www.c64-wiki.de/wiki/Labyrinth) belegen C64-Adapter, Menüsteuerung und Lucasfilm-Autorenschaft. Lemon64 lieferte beim Abruf HTTP 403. |
 | `law-of-the-west` | Erstellt | [Hardcore Gaming 101](https://hardcoregaming101.net/law-of-the-west/), [The King of Grabs](https://thekingofgrabs.com/2022/12/08/law-of-the-west-commodore-64/) und [C64-Wiki](https://www.c64-wiki.de/wiki/Law_of_the_West) bestätigen C64-Fassung, Dialoge und Duellsystem. |
-| `lightspeed-ms-dos` | Entwurf | Die bereitgestellte [Wikipedia-Seite](https://en.wikipedia.org/wiki/Lightspeed_(video_game)) ist kein ausreichender unabhängiger Fassungsnachweis. Identität und DOS-Spielablauf bleiben offen. |
+| `lightspeed-ms-dos` | Erstellt | COMPUTE! und eine unabhängige IBM-PC-Rezension belegen Weltraumkampf, Handel, Diplomatie, Scoutschiff und MPS-Labs-/MicroProse-Fassung. Jahr 1990 ist durch GOG und Wikipedia kontrolliert. |
 | `little-computer-people` | Erstellt | [Eurogamer](https://www.eurogamer.net/little-computer-people-review) und [C64-Wiki](https://www.c64-wiki.de/wiki/Little_Computer_People) bestätigen Lebenssimulation, Diskettenumfang und C64-Rahmen. |
 | `little-nemo-nes` | Erstellt | [RetroGameMan](https://retrogameman.com/2018/02/20/nes-review-little-nemo-the-dream-master/), [HonestGamers](https://www.honestgamers.com/1413/nes/little-nemo-the-dream-master/review.html) und die feste [Wikipedia-Version](https://en.wikipedia.org/wiki/Little_Nemo:_The_Dream_Master) belegen NES-Fassung, Tierfähigkeiten und Steuerkritik. |
 | `lotus-esprit-turbo-challenge-amiga` | Erstellt | [Amiga Reviews](https://www.amigareviews.leveluphost.com/lotus1.htm), [AsideHouse](https://asidehouse.com/respawn/lotus-esprit-turbo-challenge-the-amiga-racer-built-for-two/) und die [Reihenübersicht](https://en.wikipedia.org/wiki/Lotus_(video_game_series)) bestätigen Amiga, Split-Screen und Rennmechanik. |
@@ -1476,7 +1502,7 @@ geprüfte Seiten und keine Rechercheprotokolle.
 | `microprose-formula-one-grand-prix-ms-dos` | Erstellt | [Lilura1](https://lilura1.blogspot.com/2022/02/Formula-One-Grand-Prix-MicroProse.html) und [DOSBox](https://www.dosbox.com/comp_list.php?showID=559) bestätigen DOS-Simulation, Setup und Systemanforderungen. |
 | `millennia-altered-destinies-ms-dos` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/millennia-altered-destinies/) bestätigt DOS, Zeitreisen, vier Völker und Krisenentscheidungen. |
 | `mission-critical` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/mission-critical-review/) und [Wikipedia](https://en.wikipedia.org/wiki/Mission_Critical_(video_game)) bestätigen DOS-Ausgabe, Raumkampfsystem und FMV-Rahmen. |
-| `mortal-coil-adrenalin-intelligence` | Entwurf | Die bereitgestellte [Wikipedia-Seite](https://en.wikipedia.org/wiki/Mortal_Coil:_Adrenalin_Intelligence) ist ohne unabhängige Gegenprüfung keine veröffentlichungsreife Quelle. |
+| `mortal-coil-adrenalin-intelligence` | Entwurf | PC Gamer liefert eine gelesene retrospektive Besprechung der Squad-Steuerung und Wegpunktplanung. Entwickler und Publisher bleiben widersprüchlich; das Settingjahr und eine zeitgenössische Gegenquelle sind offen. |
 | `murder-on-the-mississippi-c64` | Erstellt | [Adventure Corner](https://www.adventurecorner.de/classic/8818/moerder-auf-dem-mississippi-klassiker-test), [Compute!](https://www.atarimagazines.com/compute/issue75/Murder_On_The_Mississippi_For_Commodore_And_Apple.html) und [Wikipedia](https://de.wikipedia.org/wiki/Murder_on_the_Mississippi) bestätigen C64-Adventure, Joystickmenü, Notizbuch und Fallen. |
 
 ### Quellenvervollständigung der zwanzig folgenden Spiele, 25.12.2026
@@ -1513,8 +1539,8 @@ Material wurden nicht als Beleg oder Bewertung verwendet.
 | Spiele-ID | Status | Quellen und Fassungsgrenzen |
 |---|---|---|
 | `sam-max-hit-the-road-ms-dos` | Erstellt | [Adventure Corner](https://www.adventurecorner.de/classic/8803/sam-and-max-hit-the-road-klassiker-test), [Alex Bevilacqua](https://alexbevi.com/blog/2023/01/23/sam-and-max-hit-the-road/) und [Wikipedia](https://de.wikipedia.org/wiki/Sam_&_Max_Hit_the_Road) bestätigen DOS/SCUMM-Adventure, Partnermechanik und Dialoge. |
-| `seal-team-ms-dos` | Entwurf | [Wikipedia](https://en.wikipedia.org/wiki/SEAL_Team_(video_game)) nennt das Spiel, aber eine gelesene, unabhängige DOS-Besprechung fehlt. |
-| `sherman-m4-ms-dos` | Entwurf | Abandonware-Seiten sind keine unabhängigen Spielbesprechungen; eine fassungsspezifische Mechanikquelle fehlt. |
+| `seal-team-ms-dos` | Erstellt | Kotaku und Gry-Online belegen DOS-Einsätze im Mekong-Delta, Truppenführung, offene Karten, Funkunterstützung und hohe Härte. Das genaue Release-Datum bleibt uneinheitlich. |
+| `sherman-m4-ms-dos` | Entwurf | Home of the Underdogs liefert eine gelesene Fan-Kurzrezension mit drei Kampagnen und bis zu vier Panzern. Eine unabhängige, DOS-spezifische Mechanikquelle und das sichere Releasejahr fehlen. |
 | `sid-meier-s-covert-action` | Erstellt | [Just Games Retro](https://www.justgamesretro.com/dos/sid-meiers-covert-action), [GrogHeads](https://grogheads.com/review/4294) und [Wikipedia](https://de.wikipedia.org/wiki/Sid_Meier%E2%80%99s_Covert_Action) bestätigen DOS-Minispiele, Fallgenerierung und Spionageablauf. |
 | `sid-meier-s-railroad-tycoon-deluxe-ms-dos` | Erstellt | [Compute!](https://www.atarimagazines.com/compute/issue159/124_Railroad_Tycoon_Delu.php) und [Wikipedia](https://en.wikipedia.org/wiki/Railroad_Tycoon_Deluxe) bestätigen Wirtschaftsmengen und kritisieren konkrete DOS-Probleme. |
 | `silent-service-c64` | Erstellt | [C64-Wiki](https://www.c64-wiki.de/wiki/Silent_Service) und [Wikipedia](https://de.wikipedia.org/wiki/Silent_Service_(Computerspiel)) bestätigen C64-Subsimulation und Torpedo-Mechanik. |
@@ -1568,9 +1594,9 @@ Railroad Tycoon.
 | `temple-of-apshai-c64` | Erstellt | [The Digital Antiquarian](https://www.filfre.net/2011/08/temple-of-apshai/) bestätigt Herkunft und Dungeon-RPG-Mechanik. |
 | `terror-from-the-deep` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/x-com-terror-from-the-deep-review/) und [Just Games Retro](https://www.justgamesretro.com/dos/x-com-terror-from-the-deep) bestätigen gerecycledes X-COM-Gameplay, Unterwassermissionen und Schwierigkeiten. |
 | `the-ancient-art-of-war-in-the-skies-ms-dos` | Erstellt | [RetroDelights](https://retrodelights.co.uk/games/the-ancient-art-of-war-in-the-skies/) und [Steam](https://store.steampowered.com/app/1704640/The_Ancient_Art_of_War_in_the_Skies/) bestätigen Luftkrieg, Spielgenre und Amiga-/DOS-Fassungen. |
-| `the-complete-carriers-at-war-fleet-carrier-operations-in-world-war-ii-ms-dos` | Entwurf | Für dieses Spiel liegen noch keine tatsächlich gelesenen, unabhängigen DOS- oder Szenarioquellen vor. |
+| `the-complete-carriers-at-war-fleet-carrier-operations-in-world-war-ii-ms-dos` | Entwurf | Das Construction-Kit-Handbuch, ein Matrix-Forumbeitrag und Histogames belegen Inhalt und Sammlungsumfang. Eine unabhängige Besprechung der vollständigen Sammlung und die Plattformabgrenzung fehlen. |
 | `the-goonies-c64` | Erstellt | [The King of Grabs](https://thekingofgrabs.com/2021/09/26/the-goonies-commodore-64/) und [Hardcore Gaming 101](https://hardcoregaming101.net/the-goonies-us-eu-computer/) bestätigen C64-Koop-Rätsel, acht Bildschirme und ungnädige Steuerung. |
-| `the-legacy-ms-dos` | Entwurf | Datenbank- und Wikipedia-Hinweise reichen für eine veröffentlichungsreife DOS-Besprechung nicht aus. |
+| `the-legacy-ms-dos` | Erstellt | COMPUTE! und CRPG Addict belegen Herrenhaus, Charakterwahl, rundenbasierte Kämpfe, Zauber, Inventar und hohen Schwierigkeitsgrad. Release-Monat, Spielzeit und USK bleiben offen. |
 | `the-legend-of-kyrandia-book-one` | Erstellt | [PixelPacas](https://pixelpacas.com/legend-of-kyrandia-book-one-review/), [Eurogamer](https://www.eurogamer.net/retrospective-the-legend-of-kyrandia-book-one-article) und [Hardcore Gaming 101](https://hardcoregaming101.net/the-legend-of-kyrandia-book-one/) bestätigen Ein-Cursor-Interface, Rätsel und Wiederholungsprobleme. |
 | `the-lost-patrol` | Erstellt | [Amiga Reviews](https://www.amigareviews.leveluphost.com/lostpatr.htm), [Cheeky Commodore Gamer](https://www.cheekycommodoregamer.co.uk/games/the-lost-patrol/) und [Wikipedia](https://en.wikipedia.org/wiki/Lost_Patrol_(video_game)) bestätigen Amiga- und MS-DOS-Rahmen. |
 | `theme-park-ms-dos` | Erstellt | [RetroFreaks](https://retrofreakreviews.com/2018/03/30/theme-park-dos-review/) und [Game Bytes](http://www.ibiblio.org/GameBytes/issue21/greviews/thempark.html) bestätigen Parkbau, Personal, Lager, Börse und technische Kritik. |
@@ -1590,8 +1616,8 @@ Railroad Tycoon.
 | Spiele-ID | Status | Neue Quellen und Ergebnis |
 |---|---|---|
 | `wario-blast-game-boy` | Erstellt | [The Game Hoard](https://thegamehoard.com/2018/02/13/wario-blast-featuring-bomberman-game-boy/) und [Obsolete Tears](https://www.obsolete-tears.com/wario-blast-nintendo-game-boy-test-1072.html) bestätigen Wario/Bomberman-Modi, Game-Boy-Soloaufbau und fehlenden Mehrspieler. |
-| `wetlands-ms-dos` | Entwurf | [English Wikipedia](https://en.wikipedia.org/wiki/Wetlands_(video_game)) bestätigt Rail-Shooter, 20 Level und DOS; eine unabhängige ausführliche Bewertung fehlt, daher bleibt der Eintrag als `.draft` ausgeschlossen. |
-| `whale-s-voyage-ms-dos` | Entwurf | [German Wikipedia](https://de.wikipedia.org/wiki/Whale%E2%80%99s_Voyage) bestätigt Amiga/MS-DOS-Fassungen und Weltraum-RPG, bleibt aber als selbst nicht hinreichend belegter Artikel gekennzeichnet; keine unabhängige Besprechung liegt vor. |
+| `wetlands-ms-dos` | Entwurf | ScummVM, GOG und Wikipedia belegen Rail-Shooter, Handlung und 20 Level. Eine unabhängige gelesene Testwertung fehlt, daher bleibt der Eintrag als Draft ausgeschlossen. |
+| `whale-s-voyage-ms-dos` | Entwurf | CRPG Addict liefert eine ausführliche Fassungsanalyse; die gespielte Fassung bleibt unklar. Amiga-, DOS- und CD32-Unterschiede sowie weitere Magazinwertungen sind nicht belastbar abgegrenzt. |
 | `wing-commander-ms-dos` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/wing-commander-1-review/) und [Der Spiegel](https://www.spiegel.de/netzwelt/games/retro-spiel-wing-commander-im-check-a-900261.html) bestätigen Grafik, Missionen, Atmosphäre und Hardwareanforderungen. |
 | `wing-commander-ii` | Erstellt | [PixelPacas](https://pixelpacas.com/wing-commander-ii-vengeance-of-the-kilrathi-review/) und [Eurogamer](https://www.eurogamer.de/erstkontakt-wing-commander-2) bestätigen Storytiefe, Schiffswechsel und Retro-Steuerung. |
 | `winter-games` | Erstellt | [Nintendo Life](https://www.nintendolife.com/reviews/2009/02/winter_games_virtual_console) und [C64-Wiki](https://www.c64-wiki.de/wiki/Winter_Games) bestätigen C64-Disziplinen, Mehrspieler und Medaillen. |

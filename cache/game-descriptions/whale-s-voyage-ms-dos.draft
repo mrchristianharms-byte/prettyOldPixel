@@ -1,17 +1,31 @@
 {
   "gameId": "whale-s-voyage-ms-dos",
-  "overview": "Whale’s Voyage ist ein Weltraum-Rollenspiel für Amiga und MS-DOS aus den Jahren 1993/1994. Die vorhandenen Quellen reichen für eine neutrale ausführliche Beschreibung nicht aus; der Wikipedia-Artikel ist zusätzlich selbst als belegungsbedürftig gekennzeichnet.",
-  "facts": [
-    "Genre: Weltraum-RPG.",
-    "Amiga- und MS-DOS-Fassung.",
-    "Entwickler: neo Software; Publisher: Flair.",
-    "Einzelspieler.",
-    "Raumschiff, Handel, Kommunikation und Kämpfe."
-  ],
-  "story": "Eine fassungsspezifische Handlungsbeschreibung liegt ohne belastbare unabhängige Quelle nicht vor.",
-  "gameplay": "Die allgemeine Beschreibung nennt Raumreise, Handel und Kämpfe. Konkrete Systeme, Missionsstruktur und Spielgefühl bleiben für eine Veröffentlichung zu wenig abgesichert.",
-  "audience": "Noch nicht veröffentlicht: unabhängige Besprechungen und belastbare fassungsspezifische Quellen fehlen.",
+  "overview": "Whale’s Voyage ist ein 1993 von neo Software entwickeltes Science-Fiction-Rollenspiel mit Handelselementen. Es erschien für Amiga und MS-DOS sowie 1994 für Amiga CD32.",
+  "facts": ["Genre: Science-Fiction-Rollenspiel mit Handel.","Plattformen: Amiga, MS-DOS und Amiga CD32.","Entwickler: neo Software Produktions; Publisher: Flair Software, USA Pro One Software.","Release: 1993, CD-Fassung 1994.","Einzelspieler.","Spielzeit laut Blog etwa 22 Stunden."],
+  "story": "Der Spieler besitzt ein schlecht gekauftes, halb zerstörtes Raumschiff namens Whale. Eine Föderation und ein Widerstand bilden den politischen Rahmen, die Handlung ist nach der verfügbaren Analyse stark linear.",
+  "gameplay": "Das Spiel verbindet Erkundung, Handel, Rollenspielelemente und rundenbasierte Schiffskämpfe. Charaktererstellung und UI sind originell, Klassen und Fähigkeiten verlieren später an Gewicht.",
+  "strengths": [{"text":"Der Blogger lobt die originelle Charaktererstellung, detaillierte Planetenbeschreibungen und gute Musik.","source":0}],
+  "weaknesses": [{"text":"Die Steuerung ist umständlich, Kämpfe und Rätsel wirken geskriptet oder unlogisch, die Balance ist schwach.","source":0}],
+  "audience": "Für geduldige Fans von Sci-Fi-Handels-Rollenspielen und Archiv-Komplettisten.",
   "sources": [
+    {
+      "title": "CRPG Addict: Whale's Voyage",
+      "url": "https://crpgaddict.blogspot.com/2024/07/whales-voyage-won-with-summary-and.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2024/07/whales-voyage-won-with-summary-and.html",
+      "attribution": "CRPG Addict",
+      "changes": "Fassungen, Gameplay, Balance, Steuerung und persönliche Bewertung zusammengefasst."
+    },
+    {
+      "title": "TheGamesDB: Whale's Voyage",
+      "url": "https://thegamesdb.net/game.php?id=55164",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://thegamesdb.net/game.php?id=55164",
+      "attribution": "TheGamesDB",
+      "changes": "Amiga-CD32-Fassung kontrolliert."
+    },
     {
       "title": "German Wikipedia: Whale’s Voyage",
       "url": "https://de.wikipedia.org/wiki/Whale%E2%80%99s_Voyage",

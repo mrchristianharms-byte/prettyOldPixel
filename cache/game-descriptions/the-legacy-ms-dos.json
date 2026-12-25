@@ -1,0 +1,52 @@
+{
+  "gameId":"the-legacy-ms-dos",
+  "overview":"The Legacy: Realm of Terror ist ein Horror-Rollenspiel von Magnetic Scrolls, das MicroProse 1992 in Europa und 1993 in Nordamerika für MS-DOS veröffentlichte. Man erbt ein Herrenhaus in Neuengland, in dem Untote und Dämonen lauern.",
+  "facts":[
+    "Genre: Horror-Rollenspiel mit Adventure-Elementen.",
+    "Plattform: MS-DOS.",
+    "Entwickler: Magnetic Scrolls; Publisher: MicroProse.",
+    "Erscheinung: 1992 in Europa, 1993 in Nordamerika.",
+    "Einzelspieler.",
+    "Spielzeit und USK sind nicht belastbar belegt."
+  ],
+  "story":"Der Spieler erbt von entfernten Verwandten ein riesiges Herrenhaus in Neuengland. Die Familie Winthrop gilt als verflucht, und ein Vorfahr hinterließ Notizen über Dämonen, Portale und Zombies. Nach dem Betreten schließt sich die Tür von selbst.",
+  "gameplay":"Die First-Person-Ansicht liegt auf einem Raster. Der Spieler wählt einen von acht vorgefertigten Charakteren oder erstellt einen eigenen. Attribute tragen Fertigkeiten und Magiepunkte. Der Kampf ist rundenbasiert, Inventar und Kartenfunktion sind begrenzt.",
+  "strengths":[
+    {"text":"Für die Zeit scharfe Grafik in wichtigen Räumen, atmosphärische Musik und intuitive Bedienung.","source":0},
+    {"text":"Die Mischung aus Rätseln, Mystery, Rollenspiel und unterschiedlichen Charakteren bietet verschiedene Herausforderungen.","source":1}
+  ],
+  "weaknesses":[
+    {"text":"Die Kartenfunktion geht im Verlauf verloren und das Inventar bietet nur vier Taschen sowie zwei Hände.","source":1},
+    {"text":"Wiederkehrende Texturen in den Gängen lassen das Anwesen groß, aber wenig abwechslungsreich wirken.","source":1}
+  ],
+  "audience":"Für Fans von Horror-Rollenspielen und Hybriden aus Adventure und RPG, die einen hohen Schwierigkeitsgrad nicht scheuen.",
+  "sources":[
+    {
+      "title":"The Legacy, COMPUTE!",
+      "url":"https://www.atarimagazines.com/compute/issue161/122_The_Legacy.php",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.atarimagazines.com/compute/issue161/122_The_Legacy.php",
+      "attribution":"Wallace Poulter / COMPUTE!",
+      "changes":"Herrenhaus, Umgebung, Kampfrahmen und zeitgenössische Kritik zusammengefasst."
+    },
+    {
+      "title":"The CRPG Addict: The Legacy",
+      "url":"https://crpgaddict.blogspot.com/2020/06/game-368-legacy-1992.html",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://crpgaddict.blogspot.com/2020/06/game-368-legacy-1992.html",
+      "attribution":"CRPG Addict",
+      "changes":"Charaktere, Attribute, Inventar, Karten, Kampf und Schwierigkeit zusammengefasst."
+    },
+    {
+      "title":"English Wikipedia: The Legacy",
+      "url":"https://en.wikipedia.org/wiki/The_Legacy:_Realm_of_Terror",
+      "language":"Englisch",
+      "license":"CC BY-SA 4.0",
+      "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution":"Wikipedia-Mitwirkende",
+      "changes":"Identität, Entwickler, Publisher und Arbeitstitel abgeglichen."
+    }
+  ]
+}
