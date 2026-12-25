@@ -65,7 +65,6 @@ export function catalogMapData(model, href, videoHref) {
     }
   }
   const facetValues = Object.fromEntries(fields.map((field) => [field, []]));
-  const pairs = new Map();
   for (const [fieldIndex, field] of fields.entries()) {
     const groups = new Map();
     games.forEach((game, index) => {
@@ -76,17 +75,7 @@ export function catalogMapData(model, href, videoHref) {
       }
     });
     for (const [value, members] of groups) {
-      const valueIndex = facetValues[field].push(value) - 1;
-      for (let i = 0; i < members.length; i++) {
-        for (let j = i + 1; j < members.length; j++) {
-          const s = members[i];
-          const t = members[j];
-          const key = `${s}:${t}`;
-          if (!pairs.has(key)) pairs.set(key, { s, t, facet: [] });
-          // Indizes statt wiederholter Facettentexte halten das eingebettete JSON kompakt.
-          pairs.get(key).facet.push([fieldIndex, valueIndex]);
-        }
-      }
+      facetValues[field].push(value);
     }
   }
   const magazines = model.magazines.map((magazine) => ({
@@ -105,5 +94,5 @@ export function catalogMapData(model, href, videoHref) {
       }),
     ],
   }));
-  return { hubs, games, magazines, facetFields: fields, facetValues, edges: [...pairs.values()] };
+  return { hubs, games, magazines, facetFields: fields, facetValues };
 }

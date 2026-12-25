@@ -8,6 +8,11 @@ const byId = (id) => document.getElementById(id);
 const svgNs = "http://www.w3.org/2000/svg";
 const lineOpacity = (count) => Math.max(0.015, Math.min(0.35, 30 / Math.max(count, 1)));
 const videoCount = (count) => `${count} ${count === 1 ? "Video" : "Videos"}`;
+const gameFacetValues = (data, index, fieldIndex) => {
+  const field = data.facetFields[fieldIndex];
+  const game = data.games[index];
+  return field === "year" ? (game.year === null ? [] : [String(game.year)]) : game[field];
+};
 
 export async function openCatalogMap(data) {
   for (const hub of data.hubs) {
@@ -365,9 +370,18 @@ export async function openCatalogMap(data) {
     const positions = new Map(items.filter((item) => item.game).map((item) => [item.index, item.position]));
     const connections = viewKind === "facets" || viewKind === "related" || viewKind === "magazine"
       ? items.slice(1).map((item) => [items[0].position, item.position])
-      : data.edges.filter((edge) => positions.has(edge.s) && positions.has(edge.t)
-        && (!activeFacet || edge.facet.some(([field, value]) => field === activeFacet.field && value === activeFacet.value)))
-        .map((edge) => [positions.get(edge.s), positions.get(edge.t)]);
+      : [...positions.keys()].flatMap((s, sOffset, indexes) => indexes.slice(sOffset + 1)
+        .filter((t) => {
+          const shared = data.facetFields.some((_, fieldIndex) => {
+            const sourceValues = gameFacetValues(data, s, fieldIndex);
+            const targetValues = gameFacetValues(data, t, fieldIndex);
+            return sourceValues.some((value) => targetValues.includes(value));
+          });
+          return shared && (!activeFacet
+            || gameFacetValues(data, s, activeFacet.field).includes(activeFacet.text)
+              && gameFacetValues(data, t, activeFacet.field).includes(activeFacet.text));
+        })
+        .map((t) => [positions.get(s), positions.get(t)]));
     const fov = graph ? graph.camera().fov : 50;
     const aspect = container.clientWidth / container.clientHeight;
     const distance = Math.max(viewBounds.height, viewBounds.width / aspect) / (2 * Math.tan(fov * Math.PI / 360));

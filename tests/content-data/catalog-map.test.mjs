@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { catalogMapData } from "../../src/content-data/catalog-map.mjs";
+import { gameFacets } from "../../src/site-generation/catalog-map-facets.mjs";
 
-test("berechnet belegte Facettenkanten und mehrfache Themenzuordnungen beim Build", () => {
+test("berechnet belegte Facetten und mehrfache Themenzuordnungen beim Build", () => {
   const game = (id, platform, year, developer, publisher) => ({
     id, name: id, route: `spiele/${id}/`, platforms: [platform], releaseYear: year, videos: [id],
     metadata: developer ? { status: "ready", data: {
@@ -34,14 +35,9 @@ test("berechnet belegte Facettenkanten und mehrfache Themenzuordnungen beim Buil
   ]);
   assert.deepEqual(data.magazines[0].years, [1992]);
   assert.equal(data.magazines[0].issues, 1);
-  assert.equal(data.edges.length, 1);
-  const edge = data.edges[0];
-  assert.deepEqual([edge.s, edge.t], [0, 1]);
-  const facets = edge.facet.map(([field, value]) => {
-    const name = data.facetFields[field];
-    return [name, data.facetValues[name][value]];
-  });
-  assert.deepEqual(facets, [
+  assert.equal(Object.hasOwn(data, "edges"), false);
+  assert.deepEqual(gameFacets(data, 0).filter((facet) => facet.matches.includes(1)).map((facet) =>
+    [data.facetFields[facet.field], facet.text]), [
     ["developer", "MicroProse"], ["publisher", "MicroProse"], ["genre", "Simulation"], ["year", "1992"],
   ]);
   assert.equal(data.games[2].year, null);

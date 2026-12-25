@@ -7,9 +7,11 @@ export function gameFacets(data, index) {
     const values = field === "year" ? (game.year === null ? [] : [String(game.year)]) : game[field];
     for (const value of new Set(values)) {
       const valueIndex = data.facetValues[field].indexOf(value);
-      const matches = data.edges.filter((edge) => (edge.s === index || edge.t === index)
-        && edge.facet.some(([type, entry]) => type === fieldIndex && entry === valueIndex))
-        .map((edge) => edge.s === index ? edge.t : edge.s);
+      const matches = data.games.flatMap((other, otherIndex) => {
+        if (otherIndex === index) return [];
+        const otherValues = field === "year" ? (other.year === null ? [] : [String(other.year)]) : other[field];
+        return otherValues.includes(value) ? [otherIndex] : [];
+      });
       result.push({
         field: fieldIndex, value: valueIndex, origin: index, text: value,
         label: `${labels[field]}: ${value} (${matches.length + 1})`, matches,
