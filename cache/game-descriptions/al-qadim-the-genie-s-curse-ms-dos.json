@@ -1,0 +1,26 @@
+{
+  "gameId": "al-qadim-the-genie-s-curse-ms-dos",
+  "overview": "Al-Qadim: The Genie's Curse ist ein Action-Rollenspiel für MS-DOS, das in der Fantasywelt Zakhara angesiedelt ist. Als junger Angehöriger der Familie Al-Hazrad untersucht man einen Konflikt um die eigene Familie und verbindet direkt gesteuerte Kämpfe mit Aufgaben und Rätseln; statt eine Gruppe selbst zusammenzustellen, begleitet man dabei einen vorgegebenen Korsaren durch die Geschichte um Familienfehde, Anschuldigungen und die Rettung seiner Angehörigen.",
+  "facts": [
+    "Genre: Action-Rollenspiel.",
+    "Plattform der beschriebenen Ausgabe: MS-DOS.",
+    "Entwickler: Cyberlore Studios; ursprünglicher Publisher: SSI.",
+    "Erscheinungsjahr: 1994.",
+    "Spielmodus: Einzelspieler.",
+    "Schauplatz: Al-Qadim-Welt des Rollenspiel-Regelwerks Advanced Dungeons & Dragons."
+  ],
+  "story": "Die Handlung spielt auf Zakhara, einem Kontinent der Fantasywelt Abeir-Toril. Im Mittelpunkt steht ein junger Angehöriger der Adelsfamilie Al-Hazrad. Seine Familie und das Haus Wassab verbindet eine lange Feindschaft, doch zunächst zeichnet sich eine Versöhnung ab. Nach einem Schiffbruch werden die Al-Hazrads beschuldigt und Familienmitglieder festgesetzt. Die Spielfigur macht sich auf, ihre Angehörigen zu befreien und die Familienehre wiederherzustellen. Damit verbindet das Spiel ein persönliches Ziel mit einer größeren Familienfehde; die weiteren Wendungen bleiben hier offen.",
+  "gameplay": "Die Spielfigur wird aus einer Ansicht von oben direkt durch die Spielwelt gesteuert. Anders als bei manchen anderen Advanced-Dungeons-&-Dragons-Spielen erstellt man keine eigene Figurengruppe: Der Vorname ist wählbar, die Rolle als Korsar und die übrigen Charakterwerte sind vorgegeben. Aufgaben bringen Erfahrungspunkte und können Kämpfe, aber auch friedliche Lösungen oder Geschicklichkeitsrätsel umfassen. Für Auseinandersetzungen stehen Nah- und Fernangriffe sowie Magie zur Verfügung. Zur Bewaffnung gehören das Schwert der Familie und eine Schleuder. Dadurch verbindet das Spiel Rollenspielaufgaben mit unmittelbarer Steuerung und einem festgelegten Helden, dessen Geschichte sich durch die Familienfehde ergibt.",
+  "audience": "Das Spiel eignet sich für Interessierte an actionbetonten Rollenspielen, die eine vorgegebene Figur durch eine Fantasygeschichte begleiten möchten. Wer eine eigene Gruppe zusammenstellen will, sollte beachten, dass die Rolle des Helden feststeht. Neben Kämpfen gehören auch Aufgaben mit anderen Lösungswegen zum Spiel. Für die konkrete DOS-Ausgabe wird hier keine ungeprüfte Spielzeit oder Altersfreigabe angegeben.",
+  "sources": [
+    {
+      "title": "Al-Qadim: The Genie’s Curse – deutschsprachige Wikipedia, Version vom 22. September 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Al-Qadim%3A_The_Genie%E2%80%99s_Curse&oldid=270709528",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Spielinformationen zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

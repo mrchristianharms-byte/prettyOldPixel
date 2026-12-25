@@ -617,6 +617,27 @@ ${additional.length ? `<details><summary>Weitere Veröffentlichungen (${addition
 </table></div></details>` : ""}</section>`;
 }
 
+function renderGameBackground(description) {
+  if (!description) return "";
+  const paragraph = (title, value) => value ? `<h3>${escapeHtml(title)}</h3><p>${escapeHtml(value)}</p>` : "";
+  const list = (title, values) => values.length ? `<h3>${escapeHtml(title)}</h3><ul>${values.map((value) => `<li>${escapeHtml(value)}</li>`).join("")}</ul>` : "";
+  const assessment = (title, values) => values.length ? `<h4>${title}</h4><ul>${values.map((value) =>
+    `<li>${escapeHtml(value.text)} (Quelle: ${externalLink(description.sources[value.source].url, description.sources[value.source].title)})</li>`).join("")}</ul>` : "";
+  const sections = [
+    paragraph("Teaser", description.overview),
+    list("Kurzfakten", description.facts),
+    paragraph("Setting & Story", description.story),
+    paragraph("Gameplay & Besonderheiten", description.gameplay),
+    description.strengths.length || description.weaknesses.length
+      ? `<h3>Stärken &amp; Schwächen – Fremdeinschätzungen</h3>${assessment("Stärken", description.strengths)}${assessment("Schwächen", description.weaknesses)}` : "",
+    paragraph("Für wen geeignet?", description.audience),
+  ].filter(Boolean).join("\n");
+  const sources = description.sources.map((source) => `<li>${externalLink(source.url, source.title)} (${escapeHtml(source.language)}); ${escapeHtml(source.attribution)}; ${externalLink(source.licenseUrl, source.license)}; ${escapeHtml(source.changes)}</li>`).join("\n");
+  return `<section><h2>Hintergrundinformationen zum Spiel</h2>
+${sections}
+<h3>Quellen und Lizenz</h3><ul>${sources}</ul></section>`;
+}
+
 function renderGamePages(model, siteConfig, add, filters, statistics) {
   if (!model.games.length) return;
   const root = { route: "", name: "Startseite" };
@@ -732,7 +753,7 @@ ${pagination(listing.route, page, pageCount, config)}`,
       schema: [{ ...collectionSchema(videos, config, game.route, game.route), about: { "@id": `${config.href(game.route)}#game` } },
         gameSchema(game, config), ...videos.map((video) => videoSchema(video, config, game.route))],
       body: `${seriesVideos(videos, game.name, config, game, `<p>${videoCount(videos.length)} rund um ${escapeHtml(game.name)} auf Pretty Old Pixel.</p>
-${renderGameMetadata(game, config, filters)}`)}`,
+${renderGameMetadata(game, config, filters)}`)}${renderGameBackground(game.backgroundDescription)}`,
     }, videos);
   }
 }

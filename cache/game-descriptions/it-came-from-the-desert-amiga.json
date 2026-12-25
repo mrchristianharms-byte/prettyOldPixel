@@ -1,0 +1,26 @@
+{
+  "gameId": "it-came-from-the-desert-amiga",
+  "overview": "It Came from the Desert verbindet auf dem Amiga eine Science-Fiction-Geschichte im Stil amerikanischer Monsterfilme der 1950er Jahre mit Erkundung, Action und Strategie. In einer Kleinstadt sammelt ein Geologe Hinweise auf eine ungewöhnliche Bedrohung. Die verstreichende Zeit und verschiedene Möglichkeiten, auf Ereignisse zu reagieren, prägen den Ablauf.",
+  "facts": [
+    "Genre: Abenteuer mit Action- und Strategieabschnitten.",
+    "Beschriebene Fassung: Amiga, 1989.",
+    "Entwickler: Cinemaware; europäischer Publisher: Mirrorsoft.",
+    "Einzelspieler; Steuerung mit Maus und Joystick.",
+    "Die Amiga-Fassung erschien auf drei Disketten."
+  ],
+  "story": "Die Handlung spielt 1951 im kalifornischen Wüstenort Lizard Breath. Der Geologe Greg Bradley untersucht dort Material eines kürzlich niedergegangenen Meteoriten. Nach und nach verdichten sich Berichte über seltsame Vorfälle und ungewöhnlich große Ameisen. Bradley spricht mit Bewohnern, geht Hinweisen nach und versucht, die Stadt von der Gefahr zu überzeugen. Dabei trifft er auf Personen mit unterschiedlichen Aufgaben und Reaktionen, vom Wissenschaftler bis zum Bürgermeister. Für die Abwehr der Bedrohung stehen insgesamt fünfzehn Tage zur Verfügung. Wie die Ermittlungen und die Verteidigung verlaufen, hängt auch davon ab, welche Orte aufgesucht und welche Informationen rechtzeitig gesammelt werden.",
+  "gameplay": "Das Spiel kombiniert mehrere Arten von Aufgaben. Zunächst stehen Gespräche, Ortswechsel und das Sammeln von Hinweisen im Vordergrund. Gebäude und Personen sind nicht immer jederzeit erreichbar; auch Termine und die vergehende Zeit spielen eine Rolle. Unterwegs kommt es zu unterschiedlichen Actionsequenzen, etwa zu Begegnungen mit Ameisen oder Verfolgungen. Misslingt eine solche Szene, kann Bradley im Krankenhaus aufwachen und Zeit zur Genesung benötigen oder versuchen, früher aufzubrechen. Später lässt sich die Verteidigung der Stadt auf einer Übersichtskarte organisieren. Jimmy Maher beschreibt, dass es für verschiedene Aufgaben mehrere Lösungswege gibt und andere Figuren gelegentlich eingreifen, wenn der Spieler etwas versäumt. Die Abschnitte unterscheiden sich deutlich in ihrer Steuerung und ihren Anforderungen. Anders als bei der späteren PC-Version bezieht sich diese Beschreibung auf die ursprüngliche Amiga-Ausgabe und nicht auf die grundlegend andere TurboGrafx-CD-Umsetzung.",
+  "strengths": [
+    {"text": "Jimmy Maher hebt die veränderliche Handlung und die unterschiedlichen Wege hervor, mit Ereignissen und Rückschlägen umzugehen. Er empfindet auch die abwechslungsreichen Actionsequenzen als gelungen.", "source": 0},
+    {"text": "RetroArchives lobt die Gestaltung der Fünfzigerjahre-Atmosphäre sowie das Erkunden der Stadt und ihrer Bewohner.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "RetroArchives findet die kurzen Actionabschnitte weniger gelungen und bemängelt, dass ihre Ziele nicht immer klar sind.", "source": 1},
+    {"text": "Die ersten Versuche können laut RetroArchives durch Zeitdruck und das notwendige Erlernen der verschiedenen Szenen frustrierend ausfallen.", "source": 1}
+  ],
+  "audience": "Das Spiel eignet sich für Interessierte an filmisch inszenierten Amiga-Abenteuern, die Ermittlung und Gespräche mit wechselnden Actionaufgaben verbinden möchten. Der Zeitdruck und die unterschiedlichen Steuerungsanforderungen verlangen Bereitschaft zum Ausprobieren. Wer ein reines Point-and-Click-Abenteuer oder ausschließlich schnelle Action sucht, sollte den Wechsel zwischen den Spielarten berücksichtigen. RetroArchives und Maher setzen bei der Bewertung der Actionsequenzen unterschiedliche Schwerpunkte.",
+  "sources": [
+    {"title": "Jimmy Maher: Cinemaware’s Year in the Desert, The Digital Antiquarian, 14.10.2016", "url": "https://www.filfre.net/2016/10/cinemawares-year-in-the-desert/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.filfre.net/2016/10/cinemawares-year-in-the-desert/", "attribution": "Jimmy Maher / The Digital Antiquarian", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "RetroArchives: It Came from the Desert, Amiga-Test", "url": "https://retroarchives.fr/it-came-from-the-desert/", "language": "Französisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://retroarchives.fr/it-came-from-the-desert/", "attribution": "RetroArchives", "changes": "Tatsachen und Einschätzungen zusammengefasst."}
+  ]
+}

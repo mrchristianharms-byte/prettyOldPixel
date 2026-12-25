@@ -1,0 +1,11 @@
+{
+  "gameId":"neuromancer-amiga",
+  "overview":"Neuromancer ist ein 1988 erschienenes Cyberpunk-Adventure von Interplay. Der Spieler übernimmt Case in Chiba City, beschafft einen Cyberdeck und erkundet Datenbanken sowie das Cyberspace.",
+  "facts":["Genre: Cyberpunk-Adventure.","Amiga-Fassung von 1988.","Entwickler: Interplay; Publisher: Mediagenic.","Einzelspieler.","Adventure, Cyberspace-Kampf und Dialoge."],
+  "story":"Case ist ein heruntergekommener Hacker in einer stark von Konzernen geprägten Zukunft. Die Auftraggeber stellen Aufgaben im realen und digitalen Raum.",
+  "gameplay":"Der Spieler bewegt sich durch Chiba City, kauft Ausrüstung und übernimmt Aufträge. Datenbanken werden mit Linkcodes, Software und ICE-Brechern erkundet. Geld kann durch Bankzugriffe oder Körperteilebeschaffung gewonnen werden.",
+  "strengths":[{"text":"Alex Bevilacqua lobt die frühe Verbindung aus Stadtgeschehen, PAX-System, Hacking und Cyberdeck-Aufrüstung.","source":0}],
+  "weaknesses":[{"text":"Navigation, wenige klare Hinweise und häufiges Ausprobieren erschweren den Fortschritt.","source":0},{"text":"Der Tod kann kostspielig sein und erfordert sorgfältiges Speichern.","source":0}],
+  "audience":"Geeignet für Cyberpunk-Fans und Liebhaber komplexer Text-/Grafik-Adventures.",
+  "sources":[{"title":"Alex Bevilacqua: Neuromancer - 1988","url":"https://alexbevi.com/blog/2025/01/22/neuromancer/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://alexbevi.com/blog/2025/01/22/neuromancer/","attribution":"Alex Bevilacqua","changes":"Amiga-Fassung und Spielablauf zusammengefasst."},{"title":"German Wikipedia: Neuromancer","url":"https://de.wikipedia.org/wiki/Neuromancer_(Computerspiel)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Tatsachenkontrolle."}]
+}

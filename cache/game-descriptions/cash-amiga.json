@@ -1,0 +1,42 @@
+{
+  "gameId": "cash-amiga",
+  "overview": "Cash ist eine Handelssimulation von Max Design für den Amiga. Im Mittelpunkt stehen konkurrierende Unternehmen und ein Markt, auf dem wirtschaftliche Entscheidungen das Angebot und die Nachfrage beeinflussen. Die Partie lässt sich allein gegen Computergegner oder mit mehreren Personen spielen. Anders als bei einem Actionspiel geht es dabei um den Verlauf eines Handelsgeschäfts und um Entscheidungen gegenüber der Konkurrenz.",
+  "facts": [
+    "Genre: Handels- und Wirtschaftssimulation.",
+    "Plattform: Amiga; Entwickler und Publisher: Max Design.",
+    "Veröffentlichung: 1991 in Europa.",
+    "Ein bis sechs Personen können spielen; Computergegner haben laut Verpackung einstellbare Spielstärken.",
+    "Sprache: Die Amiga-Ausgabe wird auf der Verpackung als vollständig deutschsprachig bezeichnet."
+  ],
+  "gameplay": "Die Beteiligten führen Handelsunternehmen und konkurrieren auf einem gemeinsamen Markt. Die Verpackung beschreibt, dass sich Angebot und Nachfrage durch die Aktionen der Spielenden verändern. Der Markt ist damit nicht bloß eine feste Preisliste: Entscheidungen der Konkurrenz gehören zur Ausgangslage für das eigene Unternehmen. Es gibt Computergegner mit einstellbarer Spielstärke und eine speicherbare Bestenliste. Zur Handelssimulation gehören auch Schiffe. Eine gemeinsame Runde mehrerer Personen ist ebenso möglich wie das Spiel allein gegen den Computer.",
+  "audience": "Cash richtet sich an Interessierte an wirtschaftlichen Planspielen, die lieber Handelsentscheidungen treffen als eine Figur durch Actionsequenzen steuern. Der Wettbewerb kann allein gegen den Computer oder mit weiteren Personen stattfinden. Die einstellbare Spielstärke der Computergegner erlaubt es, die Konkurrenz an die gewünschte Partie anzupassen.",
+  "sources": [
+    {
+      "title": "GameBiz: Cash – Die Handelssimulation, Amiga-Verpackung",
+      "url": "https://gamebiz.org/videospiele/cash-die-handelssimulation/",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://gamebiz.org/videospiele/cash-die-handelssimulation/",
+      "attribution": "Max Design; Verpackung dokumentiert von GameBiz",
+      "changes": "Verpackungsangaben eigenständig zusammengefasst."
+    },
+    {
+      "title": "GameFAQs: Cash, Amiga",
+      "url": "https://gamefaqs.gamespot.com/amiga/644823-cash",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://gamefaqs.gamespot.com/amiga/644823-cash",
+      "attribution": "GameFAQs",
+      "changes": "Veröffentlichungsangaben abgeglichen."
+    },
+    {
+      "title": "Pretty Old Pixel: Cash – Die ersten Schritte, Folge 2",
+      "url": "https://www.youtube.com/watch?v=c6FWrWmOCkY",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.youtube.com/watch?v=c6FWrWmOCkY",
+      "attribution": "Pretty Old Pixel",
+      "changes": "Videobeschreibung ausgewertet."
+    }
+  ]
+}

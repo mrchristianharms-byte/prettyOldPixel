@@ -1,0 +1,11 @@
+{
+  "gameId":"summer-games-c64",
+  "overview":"Summer Games ist eine C64-Sporteserie von 1984. Der Spieler tritt in mehreren olympischen Disziplinen an und versucht, nationale Rekorde zu erreichen.",
+  "facts":["Genre: Sport und Wettkampf.","C64-Fassung 1984.","Entwickler: Epyx.","Einzel- oder Mehrspieler.","Mehrere Leichtathletik-Disziplinen."],
+  "story":"Es gibt keinen erzählerischen Rahmen. Ziel ist der sportliche Sieg in einer Mehrdisziplinveranstaltung.",
+  "gameplay":"Tastatur oder Joystick steuern Sprint, Weitsprung, Schwimmen und weitere Disziplinen.",
+  "strengths":[{"text":"Games Explained lobt die Vielseitigkeit der Disziplinen und die Mehrspielerwertung.","source":0}],
+  "weaknesses":[{"text":"Die C64-Steuerung kann für einzelne Disziplinen schwer zu beherrschen sein.","source":0}],
+  "audience":"Für Familien und Mehrspielergruppen, die kurze Wettbewerbe suchen.",
+  "sources":[{"title":"Games Explained: Summer Games C64","url":"https://gamesexplained.com/c64/summer-games/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://gamesexplained.com/c64/summer-games/","attribution":"Games Explained","changes":"C64-Fassung und Sportmechanik geprüft."},{"title":"C64-Wiki: Summer Games","url":"https://www.c64-wiki.de/wiki/Summer_Games","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Disziplinen und Bewertung kontrolliert."}]
+}

@@ -1,0 +1,53 @@
+{
+  "gameId": "dune-ii-the-building-of-a-dynasty",
+  "overview": "Dune II: The Building of a Dynasty ist ein Echtzeitstrategiespiel von Westwood Studios, das 1992 erschien. Auf dem Wüstenplaneten Arrakis kämpfen drei Häuser um die Kontrolle über Land und den Rohstoff Spice. Eine Basis muss aufgebaut und versorgt werden, während Einheiten erkunden und gegnerische Stellungen angreifen. Die DOS-Fassung trägt in Europa auch den Untertitel Battle for Arrakis.",
+  "facts": [
+    "Genre: Echtzeitstrategie mit Basisbau und Ressourcenverwaltung.",
+    "Entwickler: Westwood Studios; Publisher: Virgin Interactive.",
+    "Das Spiel erschien 1992 zunächst für MS-DOS und später für weitere Systeme.",
+    "Spielmodus: Einzelspieler mit einer Kampagne für eines von drei Häusern.",
+    "Weitere Fassungen unterscheiden sich gegebenenfalls in Darstellung und Bedienung."
+  ],
+  "story": "Der Wüstenplanet Arrakis ist wegen des begehrten Spice umkämpft. Die Häuser Atreides, Harkonnen und Ordos treten gegeneinander an, um ihren Einfluss über den Planeten auszudehnen. Zu Beginn wird eines der Häuser gewählt; dessen Feldzug führt durch aufeinanderfolgende Missionen. Die Ausgangslage greift Motive aus der Welt von Dune auf, erzählt aber eine eigene Auseinandersetzung der rivalisierenden Mächte. Die Kontrolle über den Rohstoff und die Fähigkeit, eine Streitmacht zu versorgen, bilden den Rahmen für den militärischen Wettbewerb.",
+  "gameplay": "In den Missionen entsteht aus einer Basis schrittweise eine Wirtschaft und eine Armee. Sammler fördern Spice, dessen Erlös für Gebäude und Einheiten benötigt wird. Die Basis muss so ausgebaut werden, dass weitere Produktionsmöglichkeiten und Verteidigung zur Verfügung stehen. Gleichzeitig erkunden Einheiten die Karte und greifen feindliche Kräfte oder Gebäude an. Die Aufgaben werden in Echtzeit ausgeführt: Während ein Teil der Streitmacht unterwegs ist, laufen Bau und Rohstoffgewinnung weiter. Der Ausbau schaltet neue Gebäude und Einheiten frei; die drei Häuser verfügen zum Teil über eigene Spezialwaffen und Fahrzeuge. Einheiten erhalten ihre Befehle einzeln. Im Verlauf einer Kampagne steigen die Anforderungen und die Konkurrenz um das Gelände nimmt zu. Auch Sandwürmer stellen auf dem Wüstenplaneten eine Gefahr für Fahrzeuge dar. Das Strategiespiel ist keine spielerische Fortsetzung des ebenfalls 1992 erschienenen Adventures Dune.",
+  "strengths": [
+    { "text": "Vincent Lopez hebt bei IGN hervor, wie Echtzeit, Basisbau und die unterschiedlichen Spezialfähigkeiten der Häuser strategische Entscheidungen miteinander verbinden.", "source": 1 },
+    { "text": "Nightfire lobt bei HonestGamers die Vielfalt der Kampfmöglichkeiten und dass im Kampagnenverlauf weitere Einheiten und Gebäude hinzukommen.", "source": 2 }
+  ],
+  "weaknesses": [
+    { "text": "Lopez kritisiert die umständliche Befehlsvergabe und das fehlende Gruppieren von Einheiten.", "source": 1 },
+    { "text": "Auch Nightfire bemängelt, dass Einheiten nicht gemeinsam ausgewählt werden können und Befehle einzeln erteilt werden müssen.", "source": 2 },
+    { "text": "Nightfire bemängelt außerdem eine Begrenzung der gleichzeitig vorhandenen Einheiten, die sich in späteren Missionen bemerkbar macht.", "source": 2 },
+    { "text": "Lopez bedauert, dass das Spiel keinen Mehrspielermodus bietet.", "source": 1 }
+  ],
+  "audience": "Dune II richtet sich an Interessierte an frühen Echtzeitstrategiespielen, die den Aufbau einer Basis mit dem Sammeln von Rohstoffen und dem Steuern militärischer Einheiten verbinden möchten. Die Dune-Welt bietet den Rahmen, während die Entscheidungen über Wirtschaft und Vorstöße das Spiel bestimmen. Wer spätere Vertreter des Genres kennt, sollte die Bedienung und den Funktionsumfang als Produkt ihrer Entstehungszeit betrachten.",
+  "sources": [
+    {
+      "title": "Wikipedia: Dune II, Version vom 13.12.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Dune_II_%E2%80%93_Kampf_um_Arrakis&oldid=273017305",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Handlung und Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "Vincent Lopez: PC Retroview: Dune II, IGN",
+      "url": "https://www.ign.com/articles/2000/07/13/pc-retroview-dune-ii",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.ign.com/articles/2000/07/13/pc-retroview-dune-ii",
+      "attribution": "Vincent Lopez / IGN",
+      "changes": "PC-Rückblick zusammengefasst."
+    },
+    {
+      "title": "Nightfire: Dune II, HonestGamers",
+      "url": "https://www.honestgamers.com/13122/pc/dune-ii-the-building-of-a-dynasty/review.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.honestgamers.com/13122/pc/dune-ii-the-building-of-a-dynasty/review.html",
+      "attribution": "Nightfire / HonestGamers",
+      "changes": "PC-Besprechung zusammengefasst."
+    }
+  ]
+}

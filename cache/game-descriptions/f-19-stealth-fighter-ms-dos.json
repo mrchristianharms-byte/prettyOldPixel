@@ -1,0 +1,34 @@
+{
+  "gameId": "f-19-stealth-fighter-ms-dos",
+  "overview": "F-19 Stealth Fighter ist eine Kampfflugsimulation von MicroProse für MS-DOS. Im Mittelpunkt stehen Einsätze mit einem als schwer erkennbar dargestellten Flugzeug, bei denen Flugweg und Angriff sorgfältig vorbereitet werden. Unterschiedliche Einsatzgebiete und Ansichten ergänzen das Fliegen aus dem Cockpit. Das Spiel ist von späteren Portierungen und anderen Titeln der Stealth-Fighter-Reihe zu unterscheiden.",
+  "facts": [
+    "Genre: Kampfflugsimulation mit Schwerpunkt auf Tarnung.",
+    "Beschriebene Fassung: MS-DOS; später folgten Umsetzungen unter anderem für Amiga und Atari ST.",
+    "Entwickler und ursprünglicher Publisher: MicroProse.",
+    "Spielmodus: Einzelspieler.",
+    "Für die DOS-Veröffentlichung werden sowohl 1988 als auch 1989 genannt."
+  ],
+  "story": "Eine fortlaufende Geschichte einzelner Figuren steht nicht im Vordergrund. Den Rahmen bilden militärische Einsätze in verschiedenen Regionen, darunter Mitteleuropa und der Persische Golf. Je nach gewähltem Konflikt und Auftrag unterscheiden sich die Bedingungen, unter denen geflogen wird. Die Rolle der Spielenden ist die eines Piloten, der Ziele erreichen und anschließend zurückkehren soll. Die Schauplätze greifen reale Regionen auf, die Szenarien sind jedoch Teil einer Flugsimulation und nicht als Nacherzählung eines einzelnen historischen Einsatzes zu verstehen.",
+  "gameplay": "Vor einem Einsatz werden Auftrag und Bewaffnung vorbereitet. Die Aufgaben reichen laut Wikipedia von Trainingsflügen bis zu Luftkämpfen und Angriffen auf Bodenziele. GOG nennt vier Einsatzregionen sowie Starts und Landungen an Land oder auf einem Flugzeugträger. Während des Fluges werden Höhe, Richtung und Schub gesteuert; zugleich gilt es, die eigene Erkennbarkeit und gegnerische Bedrohungen zu beachten. Verschiedene Kameraperspektiven ergänzen die Cockpitansicht. Trainingsmissionen ermöglichen es, sich mit den Grundlagen vertraut zu machen, bevor anspruchsvollere Einsätze folgen. Die spätere digitale Ausgabe verwendet DOSBox und wird hier zum Abgleich des Spielprinzips herangezogen. Ihre aktuellen Systemanforderungen und Altersangaben sind nicht automatisch Eigenschaften der ursprünglichen Veröffentlichung.",
+  "audience": "F-19 Stealth Fighter eignet sich für Interessierte an älteren Flugsimulationen, die Missionsvorbereitung und vorsichtiges Vorgehen mit Luft- und Bodenangriffen verbinden möchten. Die Trainingsflüge bieten einen Einstieg in die Steuerung; unterschiedliche Einsatzgebiete und Perspektiven erweitern die Auswahl. Wer eine bestimmte andere Fassung oder eine spätere Fortsetzung sucht, sollte die Unterschiede zur hier beschriebenen DOS-Ausgabe berücksichtigen.",
+  "sources": [
+    {
+      "title": "Wikipedia: F-19 Stealth Fighter, feste Version",
+      "url": "https://de.wikipedia.org/w/index.php?title=F-19_Stealth_Fighter&oldid=272777954",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "GOG: F-19 Stealth Fighter",
+      "url": "https://www.gog.com/en/game/f19_stealth_fighter",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/f19_stealth_fighter",
+      "attribution": "GOG / MicroProse",
+      "changes": "Einsatzgebiete und Spielprinzip abgeglichen."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"powermonger-ms-dos",
+  "overview":"Powermonger ist eine 1990 erschienene God-and-Strategy-Simulation von Bullfrog. Der Spieler erobert eine Welt durch Kriegsführung, Diplomatie und Einfluss auf Bevölkerungsbewegungen.",
+  "facts":["Genre: Echtzeitstrategie und God-Game.","DOS-Fassung 1990.","Entwickler: Bullfrog; Publisher: Electronic Arts.","Einzelspieler.","Gebiete, Truppen, Diplomatie und Territorien."],
+  "story":"Der Spieler ist ein Kriegsherr, der eine fragmentierte Welt einnimmt und dabei Stämme und Führer beeinflusst.",
+  "gameplay":"Einheiten werden über eine Karte geführt. Dörfer werden versorgt, gegnerische Gebiete erobert und Ressourcen verwaltet.",
+  "strengths":[{"text":"Powermonger wird wegen seines kartografischen Echtzeitansatzes und der Kombination aus Krieg und Bevölkerungssteuerung geschätzt.","source":0}],
+  "weaknesses":[{"text":"Die Komplexität und der langsame Informationsfluss können taktisch frustrierend wirken.","source":0}],
+  "audience":"Geeignet für Fans früher Echtzeitstrategien und indirekter Gottespielsteuerung.",
+  "sources":[{"title":"Abandonware DOS: Powermonger","url":"https://www.abandonwaredos.com/abandonware-game.php?abandonware=Powermonger&gid=1136","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.abandonwaredos.com/abandonware-game.php?abandonware=Powermonger&gid=1136","attribution":"Abandonware DOS","changes":"DOS-Fassung und Metadaten kontrolliert."},{"title":"English Wikipedia: Powermonger","url":"https://en.wikipedia.org/wiki/Populous_(video_game)#Powermonger","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Reihen- und Spielsystem kontrolliert."}]
+}

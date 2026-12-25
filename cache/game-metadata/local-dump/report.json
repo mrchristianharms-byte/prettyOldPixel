@@ -1,7 +1,7 @@
 {
   "version": 1,
   "provider": "mobygames-local-dump",
-  "importedAt": "2026-12-15T09:13:50.606Z",
+  "importedAt": "2026-12-25T18:29:27.693Z",
   "source": {
     "fileName": "gdb.sql",
     "sha256": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
@@ -24,7 +24,9 @@
     {
       "gameId": "wizardry-proving-grounds-of-the-mad-overlord",
       "title": "Wizardry: Proving Grounds of the Mad Overlord",
-      "platforms": [],
+      "platforms": [
+        "MS-DOS"
+      ],
       "status": "needs-identity-review",
       "candidates": [
         {
@@ -56,8 +58,10 @@
               "info": "Japanese MSX/PC-98 in-game title"
             }
           ],
-          "platformMatch": null,
-          "matchingReleaseIds": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            129898
+          ],
           "releases": [
             {
               "mobyid": 1209,
@@ -6018,6 +6022,7 @@
       "gameId": "worms",
       "title": "Worms",
       "platforms": [
+        "Amiga",
         "MS-DOS"
       ],
       "status": "needs-identity-review",
@@ -6037,6 +6042,8 @@
           ],
           "platformMatch": true,
           "matchingReleaseIds": [
+            10218,
+            56382,
             2441,
             104871,
             104872,
@@ -6413,8 +6420,11 @@
               "info": "Working title"
             }
           ],
-          "platformMatch": false,
-          "matchingReleaseIds": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            10219,
+            173291
+          ],
           "releases": [
             {
               "mobyid": 7407,
@@ -14708,6 +14718,7 @@
       "gameId": "whale-s-voyage-ms-dos",
       "title": "Whale's Voyage",
       "platforms": [
+        "Amiga",
         "MS-DOS"
       ],
       "status": "needs-identity-review",
@@ -14727,6 +14738,9 @@
           ],
           "platformMatch": true,
           "matchingReleaseIds": [
+            23434,
+            43092,
+            227678,
             20512,
             177223,
             302466,
@@ -19843,7 +19857,10 @@
     {
       "gameId": "cadaver",
       "title": "Cadaver",
-      "platforms": [],
+      "platforms": [
+        "Amiga",
+        "MS-DOS"
+      ],
       "status": "needs-identity-review",
       "candidates": [
         {
@@ -19854,8 +19871,13 @@
             "Action"
           ],
           "alternativeTitles": [],
-          "platformMatch": null,
-          "matchingReleaseIds": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            10039,
+            262337,
+            1746,
+            74277
+          ],
           "releases": [
             {
               "mobyid": 1980,
@@ -21017,7 +21039,9 @@
     {
       "gameId": "zork-i",
       "title": "Zork I",
-      "platforms": [],
+      "platforms": [
+        "MS-DOS"
+      ],
       "status": "needs-identity-review",
       "candidates": [
         {
@@ -21053,8 +21077,16 @@
               "info": "Alternative Apple II media title"
             }
           ],
-          "platformMatch": null,
-          "matchingReleaseIds": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            3271,
+            172009,
+            172011,
+            172012,
+            172010,
+            3272,
+            129905
+          ],
           "releases": [
             {
               "mobyid": 50,
@@ -23989,7 +24021,9 @@
     {
       "gameId": "winter-games",
       "title": "Winter Games",
-      "platforms": [],
+      "platforms": [
+        "C64"
+      ],
       "status": "needs-identity-review",
       "candidates": [
         {
@@ -24000,8 +24034,15 @@
             "Sports"
           ],
           "alternativeTitles": [],
-          "platformMatch": null,
-          "matchingReleaseIds": [],
+          "platformMatch": true,
+          "matchingReleaseIds": [
+            14376,
+            71256,
+            192228,
+            209259,
+            192232,
+            192229
+          ],
           "releases": [
             {
               "mobyid": 1215,

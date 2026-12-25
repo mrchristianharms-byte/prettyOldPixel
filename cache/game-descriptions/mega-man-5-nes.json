@@ -1,0 +1,11 @@
+{
+  "gameId": "mega-man-5-nes",
+  "overview": "Mega Man 5 ist ein 1992 erschienenes NES-Actionspiel von Capcom. Die Serie setzt mit acht Robot-Mastern, einem echten Endgegner und verschiedenen Zusatzleveln fort. Die Installation in der frühen NES-Fassung bleibt geradlinig.",
+  "facts": ["Genre: 2D-Actionplattformspiel.", "NES-Fassung von 1992.", "Entwickler und Publisher: Capcom.", "Einzelspieler.", "Mega Buster, Rush-Varianten und Proto-Man-Story."],
+  "story": "Proto Man wird zunächst als Urheber einer Roboterangriffswelle dargestellt. Dr. Wily zeigt sich am Ende als wahre Bedrohung.",
+  "gameplay": "Mega Man läuft durch acht wählbare Levels, übernimmt die Robot-Master-Waffen und erreicht danach die Festung. Gravity, Jet Ski und Low Gravity bieten abwechslungsreiche Szenen.",
+  "strengths": [{"text":"IGN beschreibt Mega Man 5 als leicht zugängliches Pick-up-and-play-Spiel mit gelungenen Highlight-Leveln.", "source": 0}],
+  "weaknesses": [{"text":"IGN kritisiert schwache Bosswaffen und die Rush-Coil-Veränderung.", "source": 0},{"text":"Die mechanische Tiefe gilt als geringer als bei den anderen beliebten Teilen.", "source": 0}],
+  "audience": "Das Spiel richtet sich an Einsteiger in die Serie und Spielerinnen und Spieler, die eine zugänglichere NES-Kampagne suchen.",
+  "sources": [{"title":"Lucas M. Thomas: Mega Man 5 Review","url":"https://www.ign.com/articles/2011/06/30/mega-man-5-review","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.ign.com/articles/2011/06/30/mega-man-5-review","attribution":"Lucas M. Thomas / IGN","changes":"NES-Fassung und Bewertung zusammengefasst."},{"title":"Eyes on Nintendo: Mega Man 5","url":"https://www.eyesonnintendo.de/nes-mega-man-5_r640","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.eyesonnintendo.de/nes-mega-man-5_r640","attribution":"Eyes on Nintendo","changes":"Zusätzlicher deutscher Rückblick zur NES-Fassung."}]
+}

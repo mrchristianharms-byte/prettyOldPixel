@@ -1,0 +1,28 @@
+{
+  "gameId": "ace-of-aces-c64",
+  "overview": "Ace of Aces ist ein Luftkampfspiel für den C64, in dem ein britischer Mosquito-Pilot verschiedene Einsätze im Zweiten Weltkrieg übernimmt. Zwischen Luftkämpfen, Angriffen auf Ziele und der Orientierung auf einer Karte wechselt der Blick auf die Aufgaben des Flugzeugs.",
+  "facts": [
+    "Genre: Luftkampfspiel mit Simulationselementen.",
+    "Ursprüngliche Plattform: Commodore 64; später folgten weitere Umsetzungen.",
+    "Entwickler: Artech Digital Entertainment.",
+    "Publisher: unter anderem Accolade und U.S. Gold.",
+    "Erstveröffentlichung: 1986; Spielmodus: Einzelspieler."
+  ],
+  "story": "Das Spiel versetzt den Spieler in die Rolle eines Piloten der britischen Royal Air Force während des Zweiten Weltkriegs. Geflogen wird eine Mosquito. Eine fortlaufende Figurenhandlung steht nicht im Vordergrund; den Rahmen bilden einzelne militärische Aufträge. Die Ziele unterscheiden sich je nach Einsatz und reichen von gegnerischen Flugzeugen und Flugkörpern bis zu Zügen und U-Booten.",
+  "gameplay": "Vier Missionstypen geben unterschiedliche Ziele vor: Neben Luftkämpfen müssen anfliegende V1-Flugkörper abgefangen sowie Züge und U-Boote angegriffen werden. Eine Navigationsansicht zeigt die Positionen von Zielen und feindlichen Einheiten. Anhand der Karte lässt sich der Weg zum Einsatzgebiet planen, bevor die jeweilige Aufgabe angegangen wird. Das Spiel verbindet damit die Orientierung und Vorbereitung eines Einsatzes mit direkter Flugaktion. Auch wenn später Fassungen für andere Systeme erschienen, beziehen sich die Angaben hier auf das ursprüngliche Spiel und den C64.",
+  "strengths": [
+    { "text": "Der zeitgenössische C64-Test der ASM lobte laut Wikipedia die Grafik, die Motorgeräusche und das wechselnde Wetter.", "source": 0 }
+  ],
+  "audience": "Das Spiel eignet sich für Menschen, die frühe C64-Luftkampfspiele mit verschiedenen Einsatzzielen kennenlernen möchten. Wer neben direkter Flugaktion auch eine Kartenansicht zur Orientierung schätzt, findet hier eine Verbindung beider Ansätze. Ein belastbarer Vergleich des Schwierigkeitsgrads liegt für diesen Text nicht vor.",
+  "sources": [
+    {
+      "title": "Ace of Aces (Computerspiel) – deutschsprachige Wikipedia, Version vom 7. März 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Ace_of_Aces_%28Computerspiel%29&oldid=265009829",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

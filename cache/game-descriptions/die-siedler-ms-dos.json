@@ -1,0 +1,62 @@
+{
+  "gameId": "die-siedler-ms-dos",
+  "overview": "Die Siedler ist ein Aufbau- und Strategiespiel, in dem aus einem Schloss und begrenzten Vorräten eine arbeitsteilige Siedlung entsteht. Wege verbinden Betriebe, deren Erzeugnisse für weitere Gebäude und die Ausrüstung von Rittern benötigt werden. Die DOS-Umsetzung des Amiga-Spiels erlaubt es, alleine oder zu zweit am geteilten Bildschirm zu spielen. Dabei stehen die Organisation des Warenverkehrs und die Ausdehnung des eigenen Gebiets im Mittelpunkt.",
+  "facts": [
+    "Genre: Aufbau- und Echtzeitstrategie mit Wirtschafts- und Militäranteilen.",
+    "Beschriebene Fassung: MS-DOS; die Amiga-Erstveröffentlichung erschien 1993.",
+    "Entwickler des Originals: Blue Byte; an der PC-Portierung war Massive Development beteiligt.",
+    "Die DOS-Ausgabe erschien 1994; in Nordamerika hieß sie Serf City: Life is Feudal.",
+    "Einzelspieler und zwei Personen am geteilten Bildschirm; für die französische DOS-Diskettenfassung nennt RetroArchives zwei Mäuse."
+  ],
+  "story": "Die Handlung entsteht vor allem aus dem Aufbau einer mittelalterlich geprägten Siedlung und dem Wettbewerb um Land. Ausgangspunkt ist ein Schloss auf einer Karte, auf der Bauplätze und natürliche Vorräte unterschiedlich verteilt sind. Andere Herrscher errichten ebenfalls Siedlungen und können zu Konkurrenten werden. Anstelle einer ausführlichen Geschichte über einzelne Figuren stehen die Entwicklung der eigenen Wirtschaft, die Versorgung der Bewohner und die Ausdehnung des Gebiets im Vordergrund. Der Verlauf hängt davon ab, wo Gebäude entstehen, welche Rohstoffe erreichbar sind und wie sich die Nachbarn verhalten.",
+  "gameplay": "Gebäude werden auf geeigneten Flächen platziert und über Wege miteinander verbunden. Siedler transportieren Waren zwischen den Betrieben, während die Spielenden die Reihenfolge des Ausbaus und die Verteilung der Mittel beeinflussen. Ein Holzfäller liefert beispielsweise Stämme an ein Sägewerk, das daraus Baumaterial herstellt. Für die Weiterverarbeitung von Getreide werden andere Betriebe benötigt. Wer Waffen herstellt und Ritter ausrüstet, kann militärische Gebäude besetzen und dadurch sein Gebiet erweitern. Mit wachsender Siedlung wird es wichtig, den Bedarf der verschiedenen Betriebe aufeinander abzustimmen: Ein Gebäude hilft nur dann weiter, wenn es die nötigen Waren erhält und seine Erzeugnisse weitertransportiert werden. Neben Partien gegen Computergegner bietet die DOS-Fassung einen geteilten Bildschirm für zwei Beteiligte. RetroArchives hebt hervor, dass die höhere SVGA-Auflösung auf dem PC gerade im Zweispielermodus mehr Überblick verschafft.",
+  "strengths": [
+    { "text": "RetroArchives schätzt an der DOS-Fassung die höhere Auflösung, die sowohl allein als auch auf dem geteilten Bildschirm die Übersicht verbessert.", "source": 1 },
+    { "text": "Die Besprechung auf e-gry lobt die verzahnte Wirtschaft und die vielen spezialisierten Tätigkeiten der Siedler.", "source": 2 },
+    { "text": "Faramant von Old-Games.RU schätzt den Reiz, den Ausbau und die Verteilung der Rohstoffe über längere Zeit zu optimieren.", "source": 3 }
+  ],
+  "weaknesses": [
+    { "text": "RetroArchives bedauert, dass die PC-Umsetzung nur ein Musikstück enthält.", "source": 1 },
+    { "text": "Die e-gry-Besprechung findet die Kämpfe taktisch vereinfacht, da die Soldaten nach dem Angriffsbefehl selbstständig kämpfen.", "source": 2 },
+    { "text": "Auch Faramant kritisiert den geringen Einfluss auf laufende Kämpfe und findet die symbolreiche Oberfläche zunächst unübersichtlich.", "source": 3 }
+  ],
+  "audience": "Die Siedler richtet sich an Menschen, die lieber Produktionsketten und Transportwege planen, als einzelne Figuren unmittelbar durch Kämpfe zu steuern. Die Mischung aus Wirtschaftsaufbau und Gebietserweiterung verlangt einen Blick auf Materialvorräte und den Platzbedarf der Betriebe. Wer ein geradlinig erzähltes Abenteuer sucht, findet stattdessen eine Partie, deren Ablauf wesentlich durch die eigene Planung und die Nachbarsiedlungen bestimmt wird.",
+  "sources": [
+    {
+      "title": "Wikipedia: Die Siedler, Version vom 02.08.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Die_Siedler_%28Computerspiel%29&oldid=269304149",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "RetroArchives: The Settlers, PC-Version",
+      "url": "https://retroarchives.fr/the-settlers/",
+      "language": "Französisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://retroarchives.fr/the-settlers/",
+      "attribution": "RetroArchivesFr",
+      "changes": "DOS-Besprechung zusammengefasst."
+    },
+    {
+      "title": "e-gry: Magia osadników w pierwszej odsłonie",
+      "url": "https://stare.e-gry.net/recenzje/the-settlers/magia-osadnikow-w-pierwszej-odslonie",
+      "language": "Polnisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://stare.e-gry.net/recenzje/the-settlers/magia-osadnikow-w-pierwszej-odslonie",
+      "attribution": "e-gry",
+      "changes": "PC-Besprechung zusammengefasst."
+    },
+    {
+      "title": "Faramant: The Settlers, Old-Games.RU",
+      "url": "https://www.old-games.ru/game/312.html",
+      "language": "Russisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.old-games.ru/game/312.html",
+      "attribution": "Faramant / Old-Games.RU",
+      "changes": "DOS-Besprechung zusammengefasst."
+    }
+  ]
+}

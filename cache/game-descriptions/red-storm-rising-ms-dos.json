@@ -1,0 +1,11 @@
+{
+  "gameId":"red-storm-rising-ms-dos",
+  "overview":"Red Storm Rising ist eine 1988 erschienene U-Boot-Simulation von Sid Meier und MicroProse für DOS. Der Spieler kommandiert US-U-Boote im hypothetischen Nordatlantikkonflikt.",
+  "facts":["Genre: U-Boot-Simulation.","DOS-Fassung von 1988.","Entwickler: Sid Meier/MicroProse.","Einzelspieler.","Training, Einsatzsimulation und strategische Kampagne."],
+  "story":"Die Sowjetunion greift die NATO an. Der Spieler soll Konvois, Kriegsschiffe und Landekräfte in der Nordatlantikkampagne bekämpfen.",
+  "gameplay":"Der Spieler wählt U-Bootklassen, fährt strategisch auf einer Karte und führt taktische Gefechte aus. Die Kampagne greift auf den Realitätsgrad von Tom Clancys Roman zurück.",
+  "strengths":[{"text":"Alex Diaz-Granados lobt die Kombination aus strategischer Karte und taktischem U-Bootkampf.","source":0}],
+  "weaknesses":[{"text":"Die komplizierte Steuerung und das Tempo der Echtzeitsimulation verlangen Geduld.","source":0}],
+  "audience":"Für Militaria-Fans und Liebhaber komplexer U-Boot-Simulationen.",
+  "sources":[{"title":"Alex Diaz-Granados: Retro Review - Red Storm Rising","url":"https://alexdiaz-granados.com/2020/07/05/retro-review-red-storm-rising-by-microprose/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://alexdiaz-granados.com/2020/07/05/retro-review-red-storm-rising-by-microprose/","attribution":"Alex Diaz-Granados","changes":"DOS-Fassung und Kampagnenmechanik zusammengefasst."},{"title":"German Wikipedia: Red Storm Rising","url":"https://de.wikipedia.org/wiki/Red_Storm_Rising","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Plattformdaten kontrolliert."}]
+}

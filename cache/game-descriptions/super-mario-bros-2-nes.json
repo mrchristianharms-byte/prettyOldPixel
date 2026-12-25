@@ -1,0 +1,11 @@
+{
+  "gameId":"super-mario-bros-2-nes",
+  "overview":"Super Mario Bros. 2 ist ein NES-Plattformspiel aus dem Westen, das auf Doki Doki Panic basiert. Mario, Luigi, Toad und Peach haben unterschiedliche Fähigkeiten.",
+  "facts":["Genre: 2D-Plattformspiel.","NES-Fassung von 1988.","Entwickler: Nintendo/Capcom-Herleitung; Publisher: Nintendo.","Einzelspieler.","Vier auswählbare Charaktere, Subcon und Träumen."],
+  "story":"Mario träumt von der Welt Subcon und muss gegen Wart kämpfen, um die Einwohner zu befreien.",
+  "gameplay":"Gegner werden nicht getreten, sondern angehoben und geworfen. Gemüse, Bomben und Potion öffnen Teile des Levelraums. Jeder Charakter hat eigene Sprung- und Trageeigenschaften.",
+  "strengths":[{"text":"Nintendo Life lobt Grafik, Charakterwahl, Geheimnisse und die Cutesy-Variante als eigenständiges Abenteuer.","source":2},{"text":"HonestGamers nennt vier Charaktere und ungewöhnliche Plattformmechanik positiv.","source":0}],
+  "weaknesses":[{"text":"Die begrenzte Anzahl Continues und die große Herausforderung können frustrieren.","source":2}],
+  "audience":"Für Mario-Fans und Plattformspieler, die Charakterauswahl und ungewöhnliche Gegnereinflüsse mögen.",
+  "sources":[{"title":"Nintendo Life: Super Mario Bros. 2 Review","url":"https://www.nintendolife.com/reviews/3ds-eshop/super_mario_bros_2_nes","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.nintendolife.com/reviews/3ds-eshop/super_mario_bros_2_nes","attribution":"Philip J. Reed / Nintendo Life","changes":"NES-Fassung und Mechanik zusammengefasst."},{"title":"Cubed3: Super Mario Bros. 2","url":"https://www.cubed3.com/games/reviews/nes/super-mario-bros-2","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.cubed3.com/games/reviews/nes/super-mario-bros-2","attribution":"Cubed3","changes":"Ergänzende NES-Einschätzung geprüft."},{"title":"German Wikipedia: Super Mario Bros. 2","url":"https://de.wikipedia.org/wiki/Super_Mario_Bros._2","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsabgrenzung kontrolliert."}]
+}

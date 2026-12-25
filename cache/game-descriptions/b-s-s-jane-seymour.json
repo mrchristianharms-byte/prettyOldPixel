@@ -1,0 +1,44 @@
+{
+  "gameId": "b-s-s-jane-seymour",
+  "overview": "B.S.S. Jane Seymour ist ein Science-Fiction-Abenteuer, das Erkundung und Reparaturarbeiten auf einem havarierten Raumschiff verbindet. In der hier beschriebenen Amiga-Fassung müssen Räume untersucht, Gegenstände eingesetzt und Gefahren abgewehrt werden, während die Technik an Bord ausfällt; das Spiel ist auch unter dem Titel Spacewrecked: 14 Billion Light Years From Earth bekannt.",
+  "facts": [
+    "Genre: Science-Fiction-Adventure mit Echtzeitkämpfen.",
+    "Beschriebene Fassung: Amiga; der Katalog führt auch MS-DOS.",
+    "Weitere Titel: Federation Quest 1 und Spacewrecked: 14 Billion Light Years From Earth.",
+    "Publisher der Amiga-Fassung: Gremlin.",
+    "Erscheinungsjahr der Amiga-Fassung: 1990.",
+    "Spielmodus: Einzelspieler."
+  ],
+  "story": "Die Jane Seymour ist Teil einer Forschungsmission im Weltraum. An Bord sind die Systeme beschädigt, und gefährliche Lebensformen bewegen sich durch die Räume. Auch die Besatzung stellt eine Gefahr dar. Wer das Schiff betritt, muss deshalb nicht nur einen Weg durch seine Gänge finden, sondern sich zugleich um die ausgefallene Technik kümmern.",
+  "gameplay": "Die Amiga-Fassung zeigt das Schiffsinnere aus der Perspektive der Spielfigur. Über eine symbolgesteuerte Oberfläche bewegt man sich durch Räume und verwaltet die eingesammelten Gegenstände. Zugangskarten helfen beim Öffnen von Türen; Waffen dienen zur Verteidigung, wenn Gegner auftauchen. Die Kämpfe laufen in Echtzeit ab. Für die Reparatur der Schiffssysteme werden passende Hilfsmittel benötigt. Außerdem lassen sich Roboter programmieren und für Aufgaben einsetzen. Dabei vergeht Zeit, während die technischen Probleme an Bord weiter bestehen. Welche dieser Einzelheiten in der DOS-Ausgabe genauso umgesetzt sind, wurde für diesen Text nicht überprüft.",
+  "audience": "Die Amiga-Fassung eignet sich für Interessierte an Science-Fiction-Abenteuern, die Räume erkunden und mit Ausrüstung und technischen Systemen umgehen möchten. Neben der Orientierung auf dem Schiff gehören Kämpfe in Echtzeit zum Spiel. Eine verlässliche Spielzeit oder Altersfreigabe für diese Ausgabe ist hier nicht belegt.",
+  "sources": [
+    {
+      "title": "Paul Glancey: BSS Jane Seymour, Computer & Video Games 104, S. 44–45",
+      "url": "https://www.everygamegoing.com/larticle/BSS-Jane-Seymour-000/44099",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.everygamegoing.com/larticle/BSS-Jane-Seymour-000/44099",
+      "attribution": "Paul Glancey; Computer & Video Games",
+      "changes": "Amiga-Test zum Abgleich einzelner Tatsachen genutzt; keine Testpassagen oder Wertungen übernommen."
+    },
+    {
+      "title": "Paul Nielsen: Industry News, Computer Gaming World 85, August 1991",
+      "url": "https://www.cgwmuseum.org/galleries/issues/cgw_85.pdf",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.cgwmuseum.org/galleries/issues/cgw_85.pdf",
+      "attribution": "Paul Nielsen; Computer Gaming World",
+      "changes": "Meldung auf PDF-Seite 82 zum Abgleich der Titelzuordnung geprüft; keine Testbewertung oder Textpassage übernommen."
+    },
+    {
+      "title": "Federation Quest 1: BSS Jane Seymour – Dazeland, Amiga-Rückblick",
+      "url": "https://www.dazeland.com/en/Amiga/Federation_Quest1.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.dazeland.com/en/Amiga/Federation_Quest1.html",
+      "attribution": "Dazeland; namentlicher Autor auf der Artikelseite nicht festgestellt",
+      "changes": "Amiga-Rückblick und Namensvarianten zum Tatsachenabgleich geprüft; keine Wertungen oder Textpassagen übernommen."
+    }
+  ]
+}

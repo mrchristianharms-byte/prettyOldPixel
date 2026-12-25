@@ -1,0 +1,55 @@
+{
+  "gameId": "bubble-bobble-c64",
+  "overview": "Bubble Bobble ist ein Arcade-Geschicklichkeitsspiel, das für den Commodore 64 umgesetzt wurde und allein oder zu zweit gleichzeitig gespielt werden kann. Die Drachen Bub und Bob fangen Gegner in Blasen und lassen diese anschließend platzen. Dabei werden aus einfachen Bewegungen kleine Aufgaben auf eng begrenzten Bildschirmen: Wer sich geschickt positioniert und die Blasen nutzt, erreicht Gegner und sammelt Bonusgegenstände ein.",
+  "facts": [
+    "Genre: Arcade- und Plattformspiel mit einzelnen Bildschirmräumen.",
+    "Beschriebene Fassung: Commodore 64; Vorlage ist das Arcade-Spiel von Taito.",
+    "C64-Umsetzung: Software Creations; unter den Verlegern nennt das C64-Wiki Firebird.",
+    "Erscheinungsjahr der C64-Fassung laut C64-Wiki: 1987.",
+    "Spielmodi: allein oder mit zwei Personen gleichzeitig.",
+    "Steuerung: Joystick; die C64-Fassung umfasst 100 Stufen mit jeweils einem Bildschirm."
+  ],
+  "story": "Im Mittelpunkt stehen Bub und Bob, zwei kleine Drachen, die sich durch eine Folge von Räumen voller Gegner bewegen. Der Ausgangspunkt liefert den Rahmen für das Spiel, während die unmittelbare Aufgabe auf jedem Bildschirm im Vordergrund steht: Die Figuren müssen die dort auftauchenden Monster ausschalten, um weiterzukommen. Das geschieht nicht nur mit direkten Angriffen, sondern mit Hilfe selbst erzeugter Blasen. Auf ihrem Weg können die beiden unterschiedliche Bonusgegenstände entdecken. Die C64-Umsetzung übernimmt zahlreiche Stufen der Arcade-Vorlage, ist aber eine eigene Heimcomputerfassung. Details anderer Umsetzungen und deren mögliche alternative Enden lassen sich daher nicht ohne Weiteres auf diese konkrete Version übertragen.",
+  "gameplay": "Jede Stufe passt auf einen Bildschirm und enthält Plattformen sowie Gegner. Bub und Bob bewegen und springen sich durch den Raum, erzeugen Blasen und schließen damit Monster ein. Durch Berührung können sie die gefangenen Gegner anschließend ausschalten. Erst wenn der Bildschirm von Gegnern befreit ist, geht es zur nächsten Stufe. Wer zu lange braucht, muss mit zusätzlichem Druck rechnen. Blasen dienen außerdem als Sprunghilfe, um höher gelegene Bereiche zu erreichen. Verschiedene Gegenstände bringen Punkte oder besondere Effekte; ihre Verwendung ergänzt das Grundprinzip. Zu zweit spielen beide Figuren gleichzeitig, helfen sich beim Räumen der Stufen und können um Bonusgegenstände konkurrieren. Im Einzelspiel müssen dieselben Aufgaben allein bewältigt werden. Laut C64-Wiki kostet die Berührung eines Gegners ein Leben. Die C64-Fassung enthält laut Hardcore Gaming 101 100 Stufen; andere Heimversionen unterscheiden sich unter anderem in Umfang und Darstellung.",
+  "strengths": [
+    {
+      "text": "Michael und Vita Ayala beschreiben die C64-Fassung bei Hardcore Gaming 101 als gelungene Umsetzung, die die 100 Stufen und wesentliche Mechaniken der Vorlage bewahrt.",
+      "source": 1
+    },
+    {
+      "text": "C64-Wiki-Mitwirkender Sledgie hebt die Möglichkeit hervor, gleichzeitig zu zweit zu spielen.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Die Ayala-Autoren weisen darauf hin, dass in den Geheimräumen der C64-Fassung die codierten Nachrichten der Vorlage fehlen.",
+      "source": 1
+    },
+    {
+      "text": "C64-Wiki-Mitwirkender ThunderBlade empfindet das Spielprinzip auf Dauer als eintönig und den Neustart nach einem Game Over als wenig motivierend.",
+      "source": 0
+    }
+  ],
+  "audience": "Bubble Bobble richtet sich an Fans übersichtlicher Arcade- und Plattformspiele, die gern Gegner umgehen, Sprünge abstimmen und Punkte sammeln. Besonders naheliegend ist die C64-Fassung für zwei Personen an einem Gerät, sie lässt sich aber auch allein spielen. Das Erreichen höherer Plattformen mit Blasen und der Umgang mit mehreren Gegnern verlangen Übung; allein stehen dafür keine unmittelbaren Hilfen einer zweiten Spielfigur bereit.",
+  "sources": [
+    {
+      "title": "C64-Wiki: Bubble Bobble, abgerufen am 24.12.2026",
+      "url": "https://www.c64-wiki.de/wiki/Bubble_Bobble",
+      "language": "Deutsch",
+      "license": "GNU Free Documentation License 1.2 oder später",
+      "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen",
+      "attribution": "Mitwirkende des C64-Wiki; einzelne Einschätzungen von Sledgie und ThunderBlade",
+      "changes": "C64-Umsetzung, Steuerung und Spielmodi zum Faktenabgleich geprüft; zugeordnete Einzelmeinungen eigenständig zusammengefasst, keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "Michael und Vita Ayala: Bubble Bobble (Console Ports), Hardcore Gaming 101, 27.06.2020",
+      "url": "https://hardcoregaming101.net/bubble-bobble-console-ports/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://hardcoregaming101.net/bubble-bobble-console-ports/",
+      "attribution": "Michael Ayala und Vita Ayala / Hardcore Gaming 101",
+      "changes": "Abschnitt zur C64-Fassung für unabhängigen Fassungsabgleich gelesen; Einschätzungen zugeordnet und eigenständig zusammengefasst, keine Artikelpassagen oder Bilder übernommen."
+    }
+  ]
+}

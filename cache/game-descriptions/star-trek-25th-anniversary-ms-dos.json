@@ -1,0 +1,11 @@
+{
+  "gameId":"star-trek-25th-anniversary-ms-dos",
+  "overview":"Star Trek: 25th Anniversary ist ein 1992 erschienenes DOS-Abenteuer von Interplay. Kirk und seine Crew lösen sieben planetarische Missionen und führen Weltraumkämpfe.",
+  "facts":["Genre: Adventure und Weltraumkampf.","DOS-Fassung 1992.","Entwickler und Publisher: Interplay.","Einzelspieler.","Sieben Episoden, Originalschauplätze und Besatzungsdialoge."],
+  "story":"Die Serie wird als Missionssammlung mit Kirk, Spock und McCoy weitergeführt. Je Mission sind verschiedene planetarische Konflikte zu lösen.",
+  "gameplay":"Abenteuer wird per Icon-Menü, Inventar und Dialog geführt. Danach greifen Weltraumschlacht-Systeme ein.",
+  "strengths":[{"text":"Death by Troggles lobt Dialoge, Grafik, Stimme und Missionsvielfalt.","source":0}],
+  "weaknesses":[{"text":"Eine mathematische Puzzle- und das Kampfinterface können schwer verständlich sein.","source":0}],
+  "audience":"Geeignet für Star-Trek-Fans und Liebhaber klassischer Lizenzadventures.",
+  "sources":[{"title":"Death by Troggles: Star Trek 25th Anniversary","url":"https://deathbytroggles.com/2013/02/15/23-star-trek-25th-anniversary/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://deathbytroggles.com/2013/02/15/23-star-trek-25th-anniversary/","attribution":"Beau / Death by Troggles","changes":"DOS-Fassung und Kritik zusammengefasst."},{"title":"German Wikipedia: Star Trek 25th Anniversary","url":"https://de.wikipedia.org/wiki/Star_Trek:_25th_Anniversary","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Missionsdaten kontrolliert."}]
+}

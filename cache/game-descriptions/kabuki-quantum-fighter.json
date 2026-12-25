@@ -1,0 +1,54 @@
+{
+  "gameId": "kabuki-quantum-fighter",
+  "overview": "Kabuki: Quantum Fighter ist ein Action-Plattformspiel für das NES. Ein Soldat dringt in einen Computer ein und kämpft dort in Gestalt einer Kabuki-Figur gegen die Bedrohung des Systems. Die seitlich scrollenden Abschnitte verbinden Sprünge, Kämpfe und den Einsatz verschiedener Waffen.",
+  "facts": [
+    "Genre: Action-Plattformspiel.",
+    "Beschriebene Fassung: internationale NES-Version.",
+    "Entwickler: Human Entertainment; Publisher: HAL Laboratory.",
+    "Die japanische Famicom-Fassung verwendet eine andere Hintergrundgeschichte."
+  ],
+  "story": "Ein unbekanntes Programm bedroht einen zentralen Verteidigungscomputer. Colonel Scott O'Connor soll in das System eindringen, um die Gefahr abzuwenden. Dafür wird sein Bewusstsein mit einer experimentellen Technik in den Computer übertragen. Innerhalb der digitalen Umgebung erscheint er als Kabuki-Figur. Dort muss er sich gegen feindliche Gestalten und die Gefahren der einzelnen Abschnitte behaupten. Diese Ausgangslage gehört zur internationalen Fassung; die japanische Version erzählt eine andere Geschichte und verwendet einen anderen Protagonisten.",
+  "gameplay": "Die Spielfigur bewegt sich durch seitlich dargestellte Bereiche, springt über Hindernisse und bekämpft Gegner. Zu ihren Angriffen gehört der Einsatz der langen Haare; zusätzlich stehen Waffen zur Verfügung, deren Nutzung eine begrenzte Chip-Energie verbraucht. Aufgesammelte Gegenstände können Lebens- und Chip-Anzeige auffüllen. An bestimmten Stellen kann sich die Figur festhalten und weiterschwingen. Jeder Abschnitt steht unter Zeitdruck; am Ende einer Runde wartet ein stärkerer Gegner. Der auf IGN veröffentlichte Leitfaden beschreibt die Steuerung und weist darauf hin, dass das Timing des Haarangriffs insbesondere in der Luft Übung verlangt. Die Handlung der japanischen Fassung wird nicht auf die internationale Version übertragen.",
+  "strengths": [
+    {
+      "text": "Der Autor des IGN-Leitfadens beschreibt die Figur als beweglich und die grundlegende Steuerung als leicht zugänglich.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Dass der Haarangriff besonders in der Luft präzises Timing erfordert, bezeichnet der Autor als Übungssache.",
+      "source": 1
+    }
+  ],
+  "audience": "Das Spiel richtet sich an Interessierte an klassischen NES-Actionspielen, die gerne springen, Gegner bekämpfen und ihre begrenzte Energie einteilen. Der Leitfaden vergleicht den Stil mit Ninja Gaiden und beschreibt das Spiel als schwierig. Wer vor allem die Handlung einordnen möchte, sollte die Unterschiede zwischen der internationalen und der japanischen Fassung beachten.",
+  "sources": [
+    {
+      "title": "Kabuki Quantum Fighter, IGN: Spieleintrag",
+      "url": "https://www.ign.com/games/kabuki-quantum-fighter",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.ign.com/games/kabuki-quantum-fighter",
+      "attribution": "IGN",
+      "changes": "Tatsachen abgeglichen."
+    },
+    {
+      "title": "Kain Stryder: Kabuki Quantum Fighter Walkthrough, IGN",
+      "url": "https://www.ign.com/articles/2004/03/26/kabuki-quantum-fighter-walkthrough-474632",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.ign.com/articles/2004/03/26/kabuki-quantum-fighter-walkthrough-474632",
+      "attribution": "Kain Stryder / IGN",
+      "changes": "Tatsachen abgeglichen; Einschätzungen zugeordnet."
+    },
+    {
+      "title": "Kabuki: Quantum Fighter, Wikipedia, Version 1374466706",
+      "url": "https://en.wikipedia.org/w/index.php?title=Kabuki:_Quantum_Fighter&oldid=1374466706",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende",
+      "changes": "Fassungen abgeglichen."
+    }
+  ]
+}

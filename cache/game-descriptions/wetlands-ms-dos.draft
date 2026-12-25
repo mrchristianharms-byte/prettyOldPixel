@@ -1,0 +1,34 @@
+{
+  "gameId": "wetlands-ms-dos",
+  "overview": "Wetlands ist ein 1995 erschienenes MS-DOS-Rail-Shooter-Spiel von Hypnotix und New World Computing. Eine belastbare, unabhängige Spielbesprechung fehlt noch; die vorhandenen Quellen bestätigen vor allem Identität, Plattform und grundlegende Spielstruktur.",
+  "facts": [
+    "Genre: Rail Shooter.",
+    "MS-DOS-Fassung von 1995.",
+    "Entwickler: Hypnotix; Publisher: New World Computing.",
+    "Einzelspieler.",
+    "Routengebundene Gegner und lineare Actionabschnitte."
+  ],
+  "story": "Eine ausführliche erzählerische Handlung ist in den belastbaren Quellen nicht belegt.",
+  "gameplay": "Die Wikipedia-Zusammenfassung beschreibt vorgegebenen Streckenverlauf und 20 Level, ohne ausreichend unabhängige Angaben zu Waffen, Steuerung oder Schwierigkeitsverlauf zu liefern.",
+  "audience": "Noch nicht veröffentlicht: Umfangreiche Bewertungen und eine unabhängige fassungsspezifische Mechanikquelle fehlen.",
+  "sources": [
+    {
+      "title": "English Wikipedia: Wetlands",
+      "url": "https://en.wikipedia.org/wiki/Wetlands_(video_game)",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende",
+      "changes": "Identität, DOS-Fassung und Grundstruktur kontrolliert; keine Veröffentlichung freigegeben."
+    },
+    {
+      "title": "owiki: Wetlands",
+      "url": "https://owiki.org/wiki/Wetlands_(video_game)",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "owiki-Mitwirkende",
+      "changes": "Zusätzlicher Plattform-/Identitätsabgleich; keine unabhängige Rezension."
+    }
+  ]
+}

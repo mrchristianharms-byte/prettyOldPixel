@@ -1,0 +1,11 @@
+{
+  "gameId":"ultima-underworld-ii-labyrinth-of-worlds",
+  "overview":"Ultima Underworld II: Labyrinth of Worlds ist ein 1993 erschienenes DOS-Rollenspiel von Looking Glass und Origin. Der Avatar erkundet eine Gefängniswelt und parallel mehrere Parallelwelten.",
+  "facts":["Genre: First-Person-Rollenspiel.","MS-DOS-Fassung 1993.","Entwickler: Looking Glass; Publisher: Origin.","Einzelspieler.","First-Person-Exploration, Magie und Rätsel."],
+  "story":"Eine Gaeball-Inszenierung sperrt den Avatar in eine Weltenstruktur ein. Das Ziel ist die Rettung der gefangenen Figuren.",
+  "gameplay":"Der Spieler erkundet mehrere Welten in Echtzeit-First-Person. Magie, Inventar und NPCs beeinflussen den Verlauf.",
+  "strengths":[{"text":"CRPG Addict lobt die frei erkundbaren Welten und die konsequente First-Person-Umsetzung.","source":1}],
+  "weaknesses":[{"text":"Die komplexe Weltstruktur kann Orientierung erfordern.","source":1}],
+  "audience":"Für Rollenspielfans mit Interesse an frühem 3D-Exploration.",
+  "sources":[{"title":"English Wikipedia: Ultima Underworld II","url":"https://en.wikipedia.org/wiki/Ultima_Underworld_II:_Labyrinth_of_Worlds","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"DOS-Fassung und Story kontrolliert."},{"title":"CRPG Addict: Ultima Underworld II","url":"http://crpgaddict.blogspot.com/2022/06/ultima-underworld-ii-labyrinth-of.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"http://crpgaddict.blogspot.com/2022/06/ultima-underworld-ii-labyrinth-of.html","attribution":"CRPG Addict","changes":"Spielmechanik und Kritik zusammengefasst."}]
+}

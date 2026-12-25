@@ -1,0 +1,26 @@
+{
+  "gameId": "gunship-2000-ms-dos",
+  "overview": "Gunship 2000 ist eine Hubschraubersimulation von MicroProse. Die DOS-Fassung verbindet einzelne Einsätze und eine Kampagne mit der Möglichkeit, nach einem Aufstieg weitere Maschinen zu führen. Unterschiedliche Hubschrauber, Missionsaufgaben und Einsatzgebiete bestimmen die Vorbereitung ebenso wie das Fliegen selbst.",
+  "facts": [
+    "Genre: Hubschraubersimulation.",
+    "Beschriebene Fassung: PC mit MS-DOS.",
+    "Entwickler und Publisher: MicroProse.",
+    "Einsatzgebiete: Mitteleuropa und Golfregion.",
+    "Modi: Training, einzelne Einsätze und Kampagne."
+  ],
+  "story": "Eine fortlaufende Geschichte mit festen Hauptfiguren steht nicht im Vordergrund. Stattdessen übernimmt man die Rolle eines Hubschrauberpiloten und fliegt militärische Einsätze in zwei verschiedenen Regionen. Die Aufgaben reichen von Aufklärung über Transporte bis zum Angriff auf Ziele. Der Ausgang eines einzelnen Fluges und der Fortschritt des Piloten geben dem Ablauf seinen Rahmen. Mit zunehmendem Dienstgrad erweitert sich die Verantwortung: Zu einem späteren Zeitpunkt können weitere Hubschrauber im eigenen Verband hinzukommen. Die zeitgenössischen Tests beschreiben eine fiktive militärische Einsatzwelt und keine einzelne nacherzählte historische Operation.",
+  "gameplay": "Zu Beginn stehen Training und Einsätze mit einem Hubschrauber zur Wahl. Peter Olafson beschreibt im PC-Test sieben Maschinentypen, darunter Apache, Blackhawk und Comanche. Je nach Auftrag werden Ziele bekämpft, Gebiete aufgeklärt oder Personen und Material transportiert. Später lässt sich ein Verband von bis zu fünf Hubschraubern führen. Eine Kampagne verbindet mehrere Einsätze; alternativ sind einzelne Missionen möglich. Während des Fluges helfen unter anderem eine Karte, ein Autopilot und eine Zeitbeschleunigung. Wer sich zunächst auf das Fliegen konzentrieren möchte, kann bestimmte Waffen- und Abwehrfunktionen dem Computer überlassen. Nach der Landung lässt sich der Einsatz aus verschiedenen Perspektiven erneut ansehen. Die Umgebung mit Gelände und Straßen ist in der DOS-Fassung dreidimensional dargestellt. Laut den zeitgenössischen Tests hängt die Geschwindigkeit der Darstellung deutlich von der damaligen PC-Hardware ab.",
+  "strengths": [
+    {"text": "Peter Olafson lobt in Compute die Auswahl an Hubschraubern und Einsätzen sowie die spätere Führung eines eigenen Verbands.", "source": 0},
+    {"text": "ACE hebt die detaillierte Landschaft und die Atmosphäre durch den Ton mit Soundkarte hervor.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "ACE beschreibt das Fliegen als anspruchsvoll und verweist auf den Bedarf an einem schnellen damaligen PC.", "source": 1},
+    {"text": "Olafson beobachtet auf langsamer Hardware eine zähe Darstellung und bei bestimmten Soundlösungen Pausen während der Sprachausgabe; mit seiner Sound Blaster tritt Letzteres nicht auf.", "source": 0}
+  ],
+  "audience": "Die DOS-Fassung richtet sich an Interessierte an militärischen Flugsimulationen, die sich mit Hubschraubersteuerung und unterschiedlichen Aufträgen beschäftigen möchten. Training und zuschaltbare Unterstützung erleichtern den Einstieg, trotzdem setzt insbesondere das sichere Fliegen Übung voraus. Wer statt eines einzelnen Luftfahrzeugs später einen kleinen Verband führen möchte, findet darin eine zusätzliche taktische Ebene. Die Einschätzungen zur Leistung beziehen sich auf zeitgenössische Hardware.",
+  "sources": [
+    {"title": "Peter Olafson: Gunship 2000, Compute, Ausgabe 138", "url": "https://www.atarimagazines.com/compute/issue138/100_Gunship_2000.php", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.atarimagazines.com/compute/issue138/100_Gunship_2000.php", "attribution": "Peter Olafson / Compute", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "ACE: Gunship 2000, Ausgabe 55, April 1992", "url": "https://www.everygamegoing.com/larticle/gunship-2000/54683", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.everygamegoing.com/larticle/gunship-2000/54683", "attribution": "ACE / Future Publishing; Transkription bei Everygamegoing", "changes": "Einschätzungen sinngemäß zusammengefasst."}
+  ]
+}

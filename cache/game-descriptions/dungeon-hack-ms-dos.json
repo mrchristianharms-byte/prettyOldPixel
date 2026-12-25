@@ -1,0 +1,50 @@
+{
+  "gameId": "dungeon-hack-ms-dos",
+  "overview": "Dungeon Hack ist ein DOS-Rollenspiel von DreamForge und SSI aus dem Jahr 1993. Eine einzelne Figur erkundet einen zufällig erzeugten Dungeon, kämpft gegen Monster und sucht ein Artefakt. Vor dem Start lassen sich Eigenschaften der Umgebung und des Schwierigkeitsgrads einstellen. Das Spiel verbindet eine Ansicht aus der Ichperspektive mit Zufallselementen, die an Rogue und verwandte Spiele erinnern.",
+  "facts": [
+    "Genre: Computer-Rollenspiel und Dungeon-Crawler mit Zufallsgenerierung.",
+    "Beschriebene Fassung: MS-DOS, erschienen 1993.",
+    "Entwickler: DreamForge Intertainment; Publisher: Strategic Simulations, Inc.",
+    "Spielmodus: Einzelspieler mit einer selbst erstellten Figur.",
+    "Grundlage der Figurenerstellung sind Regeln von Advanced Dungeons & Dragons."
+  ],
+  "story": "Eine Abenteurerin oder ein Abenteurer erhält den Auftrag, ein Artefakt aus einem gefährlichen Dungeon zu bergen. Die einleitende Szene erklärt den Anlass der Suche; anschließend rücken die Erkundung der Ebenen und das Überleben in den Vordergrund. Anders als bei einer ausführlich erzählten Rollenspielkampagne entstehen die Einzelheiten der Reise vor allem aus der jeweiligen Zusammenstellung von Räumen, Gegnern und Fundstücken. Die kurze Ausgangsgeschichte setzt das Ziel, während jeder neue Durchlauf eine anders angeordnete Umgebung bieten kann.",
+  "gameplay": "Zu Beginn werden Eigenschaften und Klasse einer einzelnen Figur nach Regeln von Advanced Dungeons & Dragons gewählt. Anschließend lässt sich einstellen, wie der Dungeon aufgebaut und wie anspruchsvoll der Durchlauf sein soll. Die Umgebung wird zufällig erzeugt und aus der Ichperspektive erkundet. Auf mehreren Ebenen suchen Spielende nach Wegen, Schlüsseln und Schaltern, bekämpfen Kreaturen und sammeln Ausrüstung. Gegenstände wie Tränke können bei einem neuen Spiel andere Eigenschaften besitzen. Eine Karte hält erkundete Bereiche fest. Optional lässt sich ein Modus mit endgültigem Tod der Spielfigur wählen; er ist nicht für jede Partie vorgeschrieben. The CRPG Addict vergleicht die Darstellung mit Eye of the Beholder und die zufälligen Elemente mit Rogue und verwandten Spielen. Die Bewertung des Autors unterscheidet dabei zwischen dem Reiz vieler möglicher Durchläufe und seinem Vorbehalt gegenüber wiederholten Wegen.",
+  "strengths": [
+    {
+      "text": "The CRPG Addict sieht in den vielen Charakteroptionen und anpassbaren Zufallsdungeons einen möglichen Reiz für wiederholtes Spielen.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Der Autor empfindet die wiederkehrenden Gänge als ermüdend und sieht wenig erzählerischen Zusammenhang.",
+      "source": 1
+    },
+    {
+      "text": "Die Kombination aus Maus und Ziffernblock beschreibt er ohne externen Nummernblock als unhandlich.",
+      "source": 1
+    }
+  ],
+  "audience": "Dungeon Hack eignet sich für Rollenspielfans, die gerne eine einzelne Figur entwickeln und zufällig erzeugte Verliese erkunden. Wer die Gruppensteuerung und Geschichte von Eye of the Beholder erwartet, sollte den stärker auf wiederholte Dungeon-Durchläufe gerichteten Ansatz beachten. Die einstellbaren Optionen erlauben unterschiedliche Herausforderungen; der dauerhafte Tod kann bewusst zugeschaltet werden.",
+  "sources": [
+    {
+      "title": "Wikipedia: Dungeon Hack, Version vom 29.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Dungeon_Hack&oldid=272600914",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "The CRPG Addict: Dungeon Hack (2024)",
+      "url": "https://crpgaddict.blogspot.com/2024/04/game-510-dungeon-hack-1993.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2024/04/game-510-dungeon-hack-1993.html",
+      "attribution": "The CRPG Addict",
+      "changes": "Spielerfahrung zusammengefasst und übersetzt."
+    }
+  ]
+}

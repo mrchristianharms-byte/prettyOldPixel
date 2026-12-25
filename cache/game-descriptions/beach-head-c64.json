@@ -1,0 +1,51 @@
+{
+  "gameId": "beach-head-c64",
+  "overview": "Beach Head ist ein Actionspiel für den Commodore 64, in dem eine militärische Landung in mehrere unterschiedlich gesteuerte Abschnitte zerlegt wird. Auf dem Weg zu einer Insel wechseln sich die Führung einer Flotte, die Abwehr von Flugzeugen, ein Seegefecht und ein Angriff mit Panzern ab. Die gewählte Route und die Verluste unterwegs wirken sich darauf aus, unter welchen Bedingungen die folgenden Aufgaben angegangen werden.",
+  "facts": [
+    "Genre: Actionspiel mit mehreren Gefechtsabschnitten.",
+    "Beschriebene Fassung: Commodore 64; das Spiel erschien auch für andere Heimcomputer.",
+    "Entwicklung: Bruce Carver für Access Software.",
+    "Erscheinungsjahr: 1983.",
+    "Steuerung der C64-Fassung: Joystick; die einzelnen Spielabschnitte nutzen unterschiedliche Aufgaben und Perspektiven.",
+    "Die hier beschriebene erste Ausgabe ist nicht mit dem Nachfolger Beach Head II gleichzusetzen."
+  ],
+  "story": "Ausgangspunkt ist ein Angriff auf eine Insel unter der Kontrolle eines Diktators. Die eigene Flotte soll einen Zugang zur Küste erreichen und Panzer an Land bringen. Vorher müssen die Schiffe gegnerische Kräfte überwinden. Die Rahmenhandlung dient vor allem dazu, die einzelnen Kampfsituationen miteinander zu verbinden: Was auf See geschieht, beeinflusst die Mittel für den späteren Angriff an Land. Eine ausführliche Erzählung mit Dialogen steht nicht im Vordergrund. Stattdessen führt das Spiel vom Anmarsch über die Abwehr und den Kampf gegen gegnerische Schiffe bis zur Küstenbefestigung. Dort endet der Angriff mit einer weiteren Geschützstellung. Der Ablauf des ersten Spiels unterscheidet sich von den Aufgaben seines späteren Nachfolgers.",
+  "gameplay": "Zu Beginn stehen unterschiedliche Schwierigkeitsgrade und zwei Wege zur Insel zur Auswahl. Die direkte Route führt schneller zur gegnerischen Flotte, während der andere Weg zunächst durch eine gefährliche Passage mit Minen und Torpedos führt. Danach müssen angreifende Flugzeuge mit einem Geschütz abgewehrt werden. Im Seegefecht wird die Reichweite der eigenen Kanone über den Abschusswinkel eingestellt; Rückmeldungen zu Fehlschüssen helfen beim Nachjustieren. Überlebende Schiffe bringen Panzer für den Angriff an Land mit. Dort steuert man die Fahrzeuge durch ein Gebiet mit Hindernissen und feindlichen Stellungen, bevor eine befestigte Stellung angegriffen wird. Die Abschnitte verlangen damit unterschiedliche Eingaben und Reaktionen. Verluste bleiben nicht nur eine Punktfrage, sondern verringern auch die verfügbaren Fahrzeuge für den späteren Teil. Die Route beeinflusst laut C64-Wiki außerdem die Schwierigkeit der folgenden Luft- und Seegefechte. Eine Highscorewertung hält das Ergebnis fest.",
+  "strengths": [
+    {
+      "text": "Der zeitgenössische Rombach-Spieleführer lobt die Darstellung der Flugzeug- und Schiffsbewegungen sowie die Geräusche der Gefechte.",
+      "source": 1
+    },
+    {
+      "text": "C64-Wiki-Mitwirkender Flodder hebt die unterschiedlichen Spielsituationen und die Grafik im Verhältnis zum Erscheinungsjahr hervor.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "C64-Wiki-Mitwirkender FXXS kritisiert, dass ein Panzer im Strandabschnitt mit eingeblendeten Punktezahlen kollidieren kann.",
+      "source": 0
+    }
+  ],
+  "audience": "Die C64-Fassung richtet sich an Interessierte an frühen Actionspielen mit militärischem Szenario, die mehrere kurze Gefechtsarten in einem Spiel kennenlernen möchten. Die Wahl des Schwierigkeitsgrads und der Route erlaubt unterschiedliche Ausgangsbedingungen. Für den Fortschritt sind sowohl schnelle Reaktionen als auch der Umgang mit der Geschützreichweite gefragt. Die im C64-Wiki dokumentierte Kollisionsbesonderheit kann dabei zusätzlich stören. Das Spiel setzt auf Gefechte statt auf eine ausführlich erzählte Handlung.",
+  "sources": [
+    {
+      "title": "C64-Wiki: Beach-Head, abgerufen am 24.12.2026",
+      "url": "https://www.c64-wiki.de/wiki/Beach-Head",
+      "language": "Deutsch",
+      "license": "GNU Free Documentation License 1.2 oder später",
+      "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen",
+      "attribution": "Mitwirkende des C64-Wiki; einzelne Einschätzungen von Flodder und FXXS",
+      "changes": "C64-Fassung und Spielabschnitte zum Faktenabgleich geprüft; Einschätzungen zugeordnet und eigenständig zusammengefasst, keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "Oswald Reim und Martin Scholer: Beach-Head, Rombachs C64-Spieleführer, 1984, S. 33–34",
+      "url": "https://www.c64-wiki.de/wiki/Beach-Head/Rombach",
+      "language": "Deutsch",
+      "license": "Keine freie Lizenz für den Buchauszug festgestellt",
+      "licenseUrl": "https://www.c64-wiki.de/wiki/Beach-Head/Rombach",
+      "attribution": "Oswald Reim und Martin Scholer / Rombach; Buchauszug im C64-Wiki",
+      "changes": "Zeitgenössischen C64-Buchauszug zum Tatsachenabgleich genutzt und eine Einschätzung zugeordnet zusammengefasst; keine Buchpassagen übernommen."
+    }
+  ]
+}

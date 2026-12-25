@@ -1,0 +1,63 @@
+{
+  "gameId": "buzz-aldrin-s-race-into-space",
+  "overview": "Buzz Aldrin's Race into Space macht den historischen Wettlauf zum Mond zu einem rundenbasierten Strategiespiel, in dem ein ganzes Raumfahrtprogramm geleitet wird. Auf amerikanischer oder sowjetischer Seite werden Forschung und Technik finanziert, Besatzungen vorbereitet und Missionen geplant. Der besondere Spannungsbogen entsteht aus dem Abwägen zwischen schnellem Fortschritt und der Sicherheit von Technik und Mannschaft, während die Gegenseite dasselbe Ziel verfolgt.",
+  "facts": [
+    "Genre: Rundenstrategie und Managementsimulation zur Raumfahrt.",
+    "Beschriebene Plattform: MS-DOS; daneben existieren unterschiedliche Ausgaben des Spiels.",
+    "Publisher: Interplay; Designer Fritz Bronner entwickelte zuvor das Brettspiel Liftoff.",
+    "Spielmodi: Laut Compute können beide Seiten von Menschen oder vom Computer gesteuert werden.",
+    "Eine Runde entspricht in der von Compute beschriebenen Fassung einem halben Jahr."
+  ],
+  "story": "Das Spiel beginnt 1957 und versetzt die Leitung eines Raumfahrtprogramms in die Anfangszeit des Wettlaufs zwischen den USA und der Sowjetunion. Ziel ist eine bemannte Mondlandung mit sicherer Rückkehr vor der Konkurrenz. Historische Meilensteine bilden den Rahmen, doch die einzelnen Programme und ihre Ergebnisse hängen von den Entscheidungen der Spielenden ab. Satelliten, Erprobungsflüge und bemannte Missionen stehen auf dem Weg zum Mond. Der politische Wettbewerb gibt dabei den zeitlichen Druck vor: Erfolge bringen Ansehen und Unterstützung, während Fehlschläge das Programm zurückwerfen können. Die Simulation erzählt keine feste alternative Geschichte, sondern lässt den Verlauf des Wettstreits aus Planung, Risiko und Missionsergebnissen entstehen.",
+  "gameplay": "Von einem Raumfahrtzentrum aus werden Ausrüstung beschafft, Forschung finanziert und Starts vorbereitet. Für bemannte Flüge wählt man Astronauten oder Kosmonauten aus, bildet sie in verschiedenen Fähigkeiten aus und stellt Besatzungen zusammen. Compute beschreibt unterschiedliche Schwierigkeitsgrade und zwei Ausgangsmodelle: eines mit historisch unterschiedlichen Voraussetzungen und eines mit gleichen Startbedingungen. Missionen bauen auf technischen Fortschritten und erreichten Meilensteinen auf. Erfolge wirken sich auf das Ansehen und die Finanzierung des Programms aus. Wer zu früh startet oder an der Sicherheit spart, geht höhere Risiken ein; umgekehrt kostet gründliche Vorbereitung Zeit und Geld. Während eines Starts wird das Ergebnis beobachtet, unmittelbar gesteuert wird die Mission laut dem Test nicht. Der zeitgenössische Bericht lobt die Verbindung aus Planung und Spannung, kritisiert aber auch die begrenzte Grafikauflösung und die Musik. Disketten- und spätere CD-Fassung unterscheiden sich insbesondere bei Animationen und zusätzlichen Mehrspieleroptionen.",
+  "strengths": [
+    {
+      "text": "Scott A. May lobt in Compute die Verknüpfung historischer Raumfahrt mit strategischen Entscheidungen und beschreibt den Ablauf der Missionen als spannend.",
+      "source": 0
+    },
+    {
+      "text": "May hebt die umfangreichen Begleitbücher und die Gestaltung der Informationsansichten hervor.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "May bemängelt die fehlende höhere Grafikauflösung und beurteilt die Musik zurückhaltend.",
+      "source": 0
+    },
+    {
+      "text": "Denny Atkin kritisiert bei der Diskettenfassung die Animation und den hohen Schwierigkeitsgrad; seine Beobachtungen zur verbesserten CD-Ausgabe gelten nicht automatisch für die Diskette.",
+      "source": 1
+    }
+  ],
+  "audience": "Das Spiel eignet sich für Menschen, die sich für Raumfahrtgeschichte und langfristige Strategie interessieren und lieber Programme planen als Raumschiffe selbst steuern. Die Wahl verschiedener Einstellungen erlaubt unterschiedliche strategische Ausgangsbedingungen. Denny Atkin beschreibt die Diskettenfassung als sehr schwierig; die später besprochene CD-Fassung entschärft laut seinem Bericht den Zufall auf einer Anfängerstufe. Wer eine bestimmte Ausgabe spielt, sollte diese Unterschiede berücksichtigen.",
+  "sources": [
+    {
+      "title": "Scott A. May: Buzz Aldrin's Race into Space, Compute!, Oktober 1993, S. 88",
+      "url": "https://www.atarimagazines.com/compute/issue157/88_Buzz_Aldrins_Race_i.php",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.atarimagazines.com/compute/issue157/88_Buzz_Aldrins_Race_i.php",
+      "attribution": "Scott A. May / Compute!",
+      "changes": "Zeitgenössischen Test gelesen; Sachangaben und zugeordnete Einschätzungen eigenständig auf Deutsch zusammengefasst."
+    },
+    {
+      "title": "Denny Atkin: Three from Interplay, Compute!, Ausgabe 161",
+      "url": "https://www.atarimagazines.com/compute/issue161/96_Three_from_Interplay.php",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.atarimagazines.com/compute/issue161/96_Three_from_Interplay.php",
+      "attribution": "Denny Atkin / Compute!",
+      "changes": "Vergleich von Disketten- und CD-Fassung gelesen; fassungsbezogene Einschätzungen eigenständig zusammengefasst."
+    },
+    {
+      "title": "Wikipedia: Buzz Aldrin’s Race into Space, Version vom 22.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Buzz_Aldrin%E2%80%99s_Race_into_Space&oldid=272370346",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spiel und DOS-Plattform abgeglichen; strittiges Erscheinungsjahr nicht übernommen."
+    }
+  ]
+}

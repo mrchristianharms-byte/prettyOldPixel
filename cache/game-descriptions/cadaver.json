@@ -1,0 +1,54 @@
+{
+  "gameId": "cadaver",
+  "overview": "Cadaver ist ein isometrisches Action- und Rätselabenteuer der Bitmap Brothers. Als Zwerg Karadoc erkundet man Schloss Wulf, untersucht Gegenstände und sucht einen Weg durch gefährliche Räume. Der Reiz liegt im Zusammenspiel aus Erkundung, Inventarrätseln und einer ungewöhnlichen Perspektive. Die folgende Beschreibung bezieht sich auf die Amiga-Fassung: In der Videoreihe wird zunächst auf dem Amiga gespielt und später auch die PC-Version gezeigt.",
+  "facts": [
+    "Genre: isometrisches Action- und Rätselabenteuer mit Erkundung, Gegenständen und Kämpfen.",
+    "Entwickler: The Bitmap Brothers; Publisher der besprochenen Amiga-Fassung: Image Works.",
+    "Erscheinungsjahr der Amiga-Fassung: 1990.",
+    "Weitere Fassungen erschienen für Atari ST und MS-DOS; die Videoreihe zeigt neben Amiga auch die PC-Version.",
+    "Spielzeit und Altersfreigabe sind für die besprochene Fassung nicht verlässlich belegt."
+  ],
+  "story": "Der Zwerg und Söldner Karadoc betritt Schloss Wulf mit zwei Zielen: Er will Schätze erbeuten und den bösen Nekromanten Dianos aufhalten. Hinter dem Eingang warten zahlreiche Räume, verschlossene Wege und gefährliche Kreaturen. Karadocs Vorhaben bildet den Rahmen für die Suche nach Gegenständen und Lösungen; welche Hindernisse ihn im Einzelnen erwarten, soll hier nicht vorweggenommen werden. Statt wichtiger Wendungen steht die Ausgangslage des Abenteuers im Mittelpunkt.",
+  "gameplay": "Die Amiga-Fassung zeigt das Schloss aus einer isometrischen Perspektive. Karadoc läuft und springt durch die Räume, untersucht Fundstücke und nimmt sie in seinen Rucksack auf. Laut Mallo wird der Zwerg mit dem Joystick gesteuert; die Leertaste öffnet das Inventar und hält dabei das Spiel an. Schlüssel, Nahrung und Tränke haben unterschiedliche Funktionen, und die auswählbaren Symbole passen sich dem jeweiligen Gegenstand an. Nicht alles, was sich aufsammeln lässt, muss auch dauerhaft mitgenommen werden. Gegenstände können abgelegt oder bewegt werden, um nach verborgenen Dingen zu suchen. Der Erfahrungsbericht von Super Adventures in Gaming schildert unter anderem verschlossene Türen, Fallen und Tränke mit zunächst unklarer Wirkung. Neben dem Erkunden gibt es Kämpfe gegen Monster, für die Gegenstände geworfen oder Zauber eingesetzt werden können. Mallo beschreibt fünf große Spielabschnitte und betont, dass das Ausprobieren Zeit verlangt. Seine Beobachtungen beziehen sich auf Amiga und werden hier nicht ungeprüft auf die spätere PC-Fassung übertragen.",
+  "strengths": [
+    {
+      "text": "Ray Hardgrit gefällt die eigenständige Grafik trotz der begrenzten Farbpalette. Er lobt außerdem, wie verschiebbare Gegenstände im Raum aufeinander einwirken, und sieht darin für die Entstehungszeit eine kluge Lösung.",
+      "source": 1
+    },
+    {
+      "text": "Mallo findet besonders die offensiven Zaubersprüche im Kampf unterhaltsam, auch wenn ihn die physischen Angriffe weniger überzeugen.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Mallo hält den physischen Kampf für die schwächste Seite und kritisiert das schwierige Treffen der Monster sowie die begrenzte Wurfmunition. Auch die Kosten für das Speichern empfindet er als störend.",
+      "source": 0
+    },
+    {
+      "text": "Ray Hardgrit beschreibt Steuerung und Oberfläche als umständlich und das Zielen im Kampf als mühsam. Die Orientierung zwischen verschlossenen Türen bereitet ihm in seinem Spielbericht ebenfalls Schwierigkeiten.",
+      "source": 1
+    }
+  ],
+  "audience": "Die Amiga-Fassung richtet sich an Menschen, die gern Räume gründlich untersuchen und mit Gegenständen experimentieren. Wer sich auf die vielen Symbole und einen zunächst ungewohnten Umgang mit dem Inventar einlässt, findet ein Abenteuer mit Rätsel- und Actionanteilen. Beide Erfahrungsberichte beschreiben Hürden bei Bedienung und Kampf; schnelle, unkomplizierte Gefechte stehen daher weniger im Vordergrund. Eine verlässliche Spielzeit lässt sich aus den Berichten nicht ableiten.",
+  "sources": [
+    {
+      "title": "Mallo: Cadaver, Amiga, The King of Grabs, 27.04.2026",
+      "url": "https://thekingofgrabs.com/2026/04/27/cadaver-amiga/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://thekingofgrabs.com/2026/04/27/cadaver-amiga/",
+      "attribution": "Mallo / The King of Grabs",
+      "changes": "Amiga-Erfahrungsbericht zu Handlung, Steuerung und Bewertung gelesen; Tatsachen eigenständig formuliert und Einschätzungen zugeordnet, keine Textpassagen oder Bilder übernommen."
+    },
+    {
+      "title": "Ray Hardgrit: Cadaver (Amiga), Super Adventures in Gaming, 01.05.2012",
+      "url": "https://superadventuresingaming.blogspot.com/2012/05/cadaver-amiga.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://superadventuresingaming.blogspot.com/2012/05/cadaver-amiga.html",
+      "attribution": "Ray Hardgrit / Super Adventures in Gaming",
+      "changes": "Amiga-Spielbericht zu Rätseln, Inventar und Bedienung gelesen; Tatsachen eigenständig formuliert und Kritik zugeordnet, keine Textpassagen oder Bilder übernommen."
+    }
+  ]
+}

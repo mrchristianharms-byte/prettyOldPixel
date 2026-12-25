@@ -1,0 +1,64 @@
+{
+  "gameId": "beneath-a-steel-sky",
+  "overview": "Beneath a Steel Sky ist ein Science-Fiction-Adventure von Revolution Software, in dem Robert Foster nach einer Entführung in der überwachten Metropole Union City strandet. Das Point-and-Click-Spiel verbindet Erkundung und Rätsel mit einer dystopischen Gesellschaft und schwarzem Humor. Ein Roboter namens Joey begleitet Foster auf seinem Weg, während er sich in der fremden Stadt zurechtfinden und die Hintergründe seiner Verschleppung verstehen muss.",
+  "facts": [
+    "Genre: Science-Fiction-Adventure mit Point-and-Click-Steuerung.",
+    "Beschriebene Fassung: DOS; das Adventure erschien auch für Amiga.",
+    "Entwickler: Revolution Software.",
+    "Erscheinungsjahr des Spiels: 1994 nach Hardcore Gaming 101 und GOG.",
+    "Die DOS-Ausgabe erschien auf Disketten und CD; laut ScummVM enthält die CD-Fassung Sprachausgabe.",
+    "Die heutige GOG-Ausgabe verwendet ScummVM und ist von den historischen Veröffentlichungen zu unterscheiden."
+  ],
+  "story": "Robert Foster wächst außerhalb der großen Städte in einer als Gap bekannten Wildnis auf. Als Erwachsener wird er gegen seinen Willen nach Union City gebracht. Nach einem Absturz findet er sich dort allein und auf der Flucht wieder. Seine Verbindung zur vertrauten Umgebung ist Joey, dessen Schaltkreis er bei sich trägt. In Union City begegnet Foster einer Gesellschaft mit deutlichen sozialen Gegensätzen und einem ausgedehnten Überwachungssystem. Während er nach einem Ausweg sucht, spricht er mit Beschäftigten, Verantwortlichen und anderen Bewohnern der Stadt. Ihre Begegnungen zeigen sowohl die Bedrohung durch die Verhältnisse als auch die satirische Seite des Alltags. Warum Foster verschleppt wurde, gehört zu den Fragen, denen das Adventure nachgeht.",
+  "gameplay": "Gespielt wird aus einer grafischen Ansicht heraus mit der Maus. Foster untersucht seine Umgebung, spricht mit Figuren und verwendet Gegenstände, um den Weg durch die Stadt zu finden. Linke und rechte Maustaste dienen laut Hardcore Gaming 101 zum Untersuchen beziehungsweise Interagieren. Die Bewohner bewegen sich innerhalb ihrer jeweiligen Umgebung, statt ausschließlich an festen Positionen zu warten. Auch Joey ist mehr als ein Gesprächspartner: Seine Platine kann in verschiedene Robotergehäuse eingesetzt werden, deren Möglichkeiten sich unterscheiden. Hinweise ergeben sich aus Gesprächen und aus der Beobachtung der Umgebung. Später wird auch die Auseinandersetzung mit dem städtischen Computersystem Teil der Aufgaben. Manche Situationen können für Foster tödlich enden; außerdem beschreibt der Rückblick zeitkritische Rätsel. Die CD-Version besitzt Sprachausgabe, während die von ScummVM angebotene Diskettenfassung kleiner ist und dort ohne dieses Merkmal beschrieben wird.",
+  "strengths": [
+    {
+      "text": "Kurt Kalata hebt bei Hardcore Gaming 101 besonders die Verbindung von humorvollen Dialogen und ernster Erzählung hervor.",
+      "source": 0
+    },
+    {
+      "text": "Kalata lobt die Sprachausgabe der CD-Fassung und beschreibt Joey als einprägsamen Begleiter.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Kalata kritisiert zeitabhängige Rätsel, bei denen er die Geschwindigkeitseinstellung stark verringern musste.",
+      "source": 0
+    },
+    {
+      "text": "Einige Figuren und ihre Dialogmöglichkeiten bleiben aus seiner Sicht zu knapp ausgearbeitet.",
+      "source": 0
+    }
+  ],
+  "audience": "Das Adventure eignet sich für Menschen, die gern Gespräche führen, Gegenstände untersuchen und Rätsel in einer Science-Fiction-Welt lösen. Wer düstere Zukunftsbilder mit satirischem Humor mag, findet beides in Union City. Hardcore Gaming 101 beschreibt das Spiel insgesamt als nicht besonders lang oder schwierig, weist aber auf einzelne zeitkritische Aufgaben und tödliche Situationen hin. Regelmäßiges Speichern ist deshalb eine sinnvolle Vorsichtsmaßnahme.",
+  "sources": [
+    {
+      "title": "Kurt Kalata: Beneath a Steel Sky, Hardcore Gaming 101, 14.07.2017",
+      "url": "https://hardcoregaming101.net/beneath-a-steel-sky/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://hardcoregaming101.net/beneath-a-steel-sky/",
+      "attribution": "Kurt Kalata / Hardcore Gaming 101",
+      "changes": "DOS-bezogenen Rückblick zum Faktenabgleich gelesen; einzelne Einschätzungen zugeordnet und eigenständig zusammengefasst, keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "ScummVM: Beneath a Steel Sky als Freeware, 02.08.2003",
+      "url": "https://www.scummvm.org/news/20030802/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz für den Nachrichtentext festgestellt",
+      "licenseUrl": "https://www.scummvm.org/news/20030802/",
+      "attribution": "ender / ScummVM",
+      "changes": "Unterschied zwischen angebotener CD- und Diskettenfassung sowie Revolution Softwares Freigabe als Freeware geprüft; keine Textpassagen übernommen."
+    },
+    {
+      "title": "GOG: Beneath a Steel Sky",
+      "url": "https://www.gog.com/en/game/beneath_a_steel_sky",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/beneath_a_steel_sky",
+      "attribution": "GOG und Revolution Software; Abruf am 24.12.2026",
+      "changes": "Spielidentität, Jahr und aktuelle ScummVM-Ausgabe zum Abgleich herangezogen; keine Produktbeschreibung oder Bilder übernommen."
+    }
+  ]
+}

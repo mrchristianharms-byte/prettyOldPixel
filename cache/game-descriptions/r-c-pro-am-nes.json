@@ -1,0 +1,11 @@
+{
+  "gameId":"r-c-pro-am-nes",
+  "overview":"R.C. Pro-Am ist ein NES-Rennspiel von Rare aus dem Jahr 1987. Vier ferngesteuerte Fahrzeuge fahren um insgesamt 24 Strecken und sammeln Verbesserungen.",
+  "facts":["Genre: RC-Rennspiel.","NES-Fassung von 1987.","Entwickler: Rare.","Einzelspieler.","24 Strecken, Hindernisse und Fahrzeugupgrades."],
+  "story":"Eine erzählerische Handlung fehlt. Ziel ist der Sieg in der Serie.",
+  "gameplay":"Der Spieler steuert eine ferngesteuerte Maschine durch Hinderniskurse. Er muss zu einem Top-drei-Ergebnis kommen und sammelt Waffen oder Verbesserungen.",
+  "strengths":[{"text":"RetroGameMan lobt die scharfe Steuerung, den Fortschritt und den nachhaltigen Arcade-Spirit.","source":0}],
+  "weaknesses":[{"text":"NesCenter und das Retro-Format nennen fehlenden Mehrspielermodus und zunehmende Aggression der Gegner.","source":0}],
+  "audience":"Geeignet für kurze Arcade-Rennspiele mit steigender Schwierigkeit.",
+  "sources":[{"title":"RetroGameMan: RC Pro-AM NES Review","url":"https://retrogameman.com/2018/12/31/nes-review-rc-pro-am/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrogameman.com/2018/12/31/nes-review-rc-pro-am/","attribution":"RetroGameMan","changes":"NES-Fassung und Bewertung zusammengefasst."}]
+}

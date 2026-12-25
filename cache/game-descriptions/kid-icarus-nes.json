@@ -1,0 +1,72 @@
+{
+  "gameId": "kid-icarus-nes",
+  "overview": "Kid Icarus ist ein Action-Plattformspiel, in dem der Engel Pit durch eine von der griechischen Mythologie inspirierte Welt reist. Sprungpassagen, Kämpfe und verzweigte Festungen wechseln sich ab. Die NES-Fassung erschien außerhalb Japans; sie unterscheidet sich technisch von der ursprünglichen japanischen Famicom-Disk-System-Version.",
+  "facts": [
+    "Genre: Action und Plattformspiel mit Erkundung.",
+    "Beschriebene Fassung: Nintendo Entertainment System.",
+    "Entwickler: Nintendo R&D1; Publisher: Nintendo.",
+    "NES-Veröffentlichung: 1987 in Europa und Nordamerika.",
+    "Spielmodus: Einzelspieler."
+  ],
+  "story": "Die Göttin des Lichts Palutena ist in die Gewalt ihrer Gegnerin Medusa geraten. Pit, ein Wächter Palutenas, bricht auf, um ihr zu helfen. Seine Reise führt aus der Unterwelt durch weitere Gebiete bis zu den Festungen, in denen mächtige Gegner warten. Die Figuren und Orte greifen Motive der griechischen Mythologie auf, erzählen aber eine eigene Fantasiegeschichte. Die englischsprachigen Besprechungen der NES-Version konzentrieren sich vor allem auf Pits Weg durch die verschiedenen Spielabschnitte und die Aufgaben, die ihn dort erwarten.",
+  "gameplay": "Pit läuft und springt durch seitlich oder nach oben scrollende Abschnitte und bekämpft Gegner mit Pfeil und Bogen. Herzen dienen als Zahlungsmittel für Verbesserungen, während weitere Gegenstände beim Vorankommen helfen. Zwischen den Lauf- und Sprungpassagen liegen Festungen mit miteinander verbundenen Räumen. Dort gilt es, einen Weg zum jeweiligen Endgegner zu finden. Mit Hämmern können gefangene Helfer befreit werden. Pits Möglichkeiten und seine Lebensenergie entwickeln sich im Verlauf des Spiels weiter. Thomas Whitehead beschreibt insbesondere die frühen vertikalen Abschnitte als anspruchsvoll, während spätere Passagen durch Verbesserungen weniger belastend wirken können. Die amerikanische und die europäische NES-Fassung wurden in den beiden Nintendo-Life-Artikeln jeweils über eine Virtual-Console-Neuveröffentlichung besprochen; deren zusätzliche Komfortfunktionen gehören nicht zur ursprünglichen Modulversion.",
+  "strengths": [
+    {
+      "text": "Thomas Whitehead lobt die Abwechslung zwischen vertikalen und horizontalen Abschnitten sowie den Festungslabyrinthen in der europäischen NES-Fassung.",
+      "source": 1
+    },
+    {
+      "text": "Damien McFerran hebt bei der nordamerikanischen NES-Fassung die Gestaltung, Herausforderung und Steuerung hervor.",
+      "source": 2
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Whitehead kritisiert dagegen ungleichmäßige Trefferabfragen und einen besonders schwierigen Einstieg.",
+      "source": 1
+    },
+    {
+      "text": "Die Wege durch manche Festungen empfand Whitehead als schwer nachvollziehbar; seine Besprechung nennt dafür auch die optionalen Speicherhilfen der Wii-U-Neuveröffentlichung.",
+      "source": 1
+    }
+  ],
+  "audience": "Kid Icarus eignet sich für Fans klassischer zweidimensionaler Actionspiele, die neben Sprungpassagen auch verwinkelte Festungen erkunden möchten. Der Einstieg verlangt Geduld, besonders bei den frühen Aufstiegen. Die beiden Nintendo-Life-Besprechungen setzen unterschiedliche Schwerpunkte: McFerran bewertet Steuerung und Herausforderung ausgesprochen positiv, während Whitehead auf technische Eigenheiten und frustrierende Stellen hinweist.",
+  "sources": [
+    {
+      "title": "Kid Icarus, Nintendo Life: Spieleintrag",
+      "url": "https://www.nintendolife.com/games/nes/kid_icarus",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nintendolife.com/games/nes/kid_icarus",
+      "attribution": "Nintendo Life",
+      "changes": "Veröffentlichungsangaben abgeglichen."
+    },
+    {
+      "title": "Thomas Whitehead: Kid Icarus Review, Nintendo Life, 29.07.2013",
+      "url": "https://www.nintendolife.com/reviews/wiiu-eshop/kid_icarus_nes",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nintendolife.com/reviews/wiiu-eshop/kid_icarus_nes",
+      "attribution": "Thomas Whitehead / Nintendo Life",
+      "changes": "Tatsachen abgeglichen; Einschätzungen zugeordnet."
+    },
+    {
+      "title": "Damien McFerran: Kid Icarus Review, Nintendo Life, 13.02.2007",
+      "url": "https://www.nintendolife.com/reviews/vc/kid_icarus_nes",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nintendolife.com/reviews/vc/kid_icarus_nes",
+      "attribution": "Damien McFerran / Nintendo Life",
+      "changes": "Tatsachen abgeglichen; Einschätzung zugeordnet."
+    },
+    {
+      "title": "Kid Icarus, Wikipedia, Version 273011662",
+      "url": "https://de.wikipedia.org/w/index.php?title=Kid_Icarus_%28Computerspiel%29&oldid=273011662",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende",
+      "changes": "Fassungen abgeglichen."
+    }
+  ]
+}

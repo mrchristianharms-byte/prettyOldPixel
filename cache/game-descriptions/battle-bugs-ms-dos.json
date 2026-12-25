@@ -1,0 +1,25 @@
+{
+  "gameId": "battle-bugs-ms-dos",
+  "overview": "Battle Bugs ist ein Taktikspiel für MS-DOS, in dem verschiedene Insekten um Lebensmittel kämpfen und Speisereste zum Schauplatz der Auseinandersetzung werden. Das Spiel verbindet unterschiedliche Einheiten und Geländeformen mit einer Kampagne aus einzelnen Gefechten: Befehle lassen sich bei angehaltener Zeit vergeben, bevor das Geschehen weiterläuft und die eigenen Käfer gegen die gegnerische Truppe antreten; neben dem Computer kann auch ein zweiter Mensch mitspielen.",
+  "facts": [
+    "Genre: Echtzeitstrategie mit taktischen Gefechten.",
+    "Beschriebene Plattform: MS-DOS.",
+    "Entwickler: Epyx; ursprünglicher Publisher: Sierra On-Line.",
+    "Erscheinungsjahr der PC-Fassung: 1994.",
+    "Spielmodi: allein gegen den Computer oder zu zweit an einem Rechner."
+  ],
+  "story": "Zwei Gruppen von Insekten streiten um Nahrung. Die Schauplätze bestehen aus Alltagsgegenständen, Speiseresten und verschütteten Getränken, die für die kleinen Kämpfer zum Gelände werden. Eine einzelne Schlacht ist jeweils an eine Aufgabe gebunden: Es gilt, Nahrung für die eigene Seite zu sichern oder die gegnerische Gruppe zu besiegen. Die Kämpfe bilden den Rahmen der Kampagne; eine umfangreiche Geschichte um einzelne Figuren steht dabei nicht im Vordergrund.",
+  "gameplay": "Für jedes Gefecht erhält man eine Gruppe unterschiedlicher Insekten. Ihre Fähigkeiten unterscheiden sich: Manche können beispielsweise Bomben werfen, andere sich durch die Luft bewegen oder springen. Das Gelände und die Position der Einheiten spielen deshalb für die Planung eine Rolle. Im angehaltenen Spiel lassen sich Bewegungs- und andere Befehle geben; anschließend läuft die Zeit und die Truppen führen ihre Aufgaben aus. Ein erneutes Anhalten erlaubt weitere Eingriffe. Ziel kann es sein, Nahrungsstücke zu erobern oder die gegnerischen Käfer auszuschalten. Die Kampagne führt durch mehrere einzelne Schlachten. Neben dem Spiel gegen den Computer gibt es eine Variante für zwei Personen am selben Rechner.",
+  "audience": "Battle Bugs richtet sich an Interessierte an taktischen Gefechten, die verschiedene Einheiten und ihre Fähigkeiten einsetzen möchten. Die Möglichkeit, das Geschehen für Befehle anzuhalten, gibt Zeit zur Planung; zugleich kämpfen die Einheiten anschließend in Echtzeit. Der ungewöhnliche Insektenschauplatz unterscheidet das Spiel von militärischen Strategiespielen. Eine belastbare Spielzeit oder Altersfreigabe der konkreten DOS-Ausgabe wird hier nicht angegeben.",
+  "sources": [
+    {
+      "title": "Battle Bugs – deutschsprachige Wikipedia, Version vom 21. November 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Battle_Bugs&oldid=272360134",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Spielinformationen zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

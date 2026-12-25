@@ -1,0 +1,50 @@
+{
+  "gameId": "civilization-ms-dos",
+  "overview": "Sid Meier's Civilization ist ein rundenbasiertes Strategiespiel, in dem aus einer ersten Siedlung über viele Epochen ein größeres Gemeinwesen entsteht. Städtebau, Forschung, Diplomatie und militärische Auseinandersetzungen greifen ineinander. Die DOS-Fassung von MicroProse erschien 1991 und begründete eine langlebige Spielereihe. Jede Partie stellt die Frage, wie begrenzte Ressourcen zwischen Wachstum, technischen Fortschritten und der Begegnung mit anderen Zivilisationen aufgeteilt werden.",
+  "facts": [
+    "Genre: rundenbasierte Aufbaustrategie und Globalstrategie.",
+    "Beschriebene Originalfassung: MS-DOS; später folgten unter anderem Amiga- und Macintosh-Umsetzungen.",
+    "Entwickler und Publisher: MicroProse; Spieldesign: Sid Meier und Bruce Shelley.",
+    "Veröffentlichung der DOS-Fassung: 1991.",
+    "Spielmodus: Einzelspieler; die spätere Mehrspielerfassung CivNet ist ein separates Produkt."
+  ],
+  "story": "Eine Partie beginnt im Jahr 4000 vor Christus mit einer Siedlereinheit und einem zunächst weitgehend unbekannten Gebiet. Aus der ersten Stadt entwickelt sich Schritt für Schritt ein Reich, das auf andere Zivilisationen trifft und sich über Jahrtausende verändert. Dabei gibt es keine fest vorgegebene persönliche Handlung: Die Geschichte einer Partie entsteht aus Gründungen, Entdeckungen, Verhandlungen und Konflikten. Reale Namen und historische Errungenschaften dienen als Rahmen, doch ihre Abfolge kann von der tatsächlichen Geschichte abweichen.",
+  "gameplay": "In jeder Runde werden Einheiten bewegt und Aufgaben für die Städte festgelegt. Siedler gründen neue Städte und erschließen das Umland; andere Einheiten erkunden die Karte oder verteidigen das eigene Gebiet. Städte produzieren Gebäude und weitere Einheiten, während ihre Umgebung Nahrung und andere Ressourcen bereitstellt. Forschung schaltet nach und nach neue Möglichkeiten frei: Wer eine bestimmte Entwicklung verfolgt, erhält Zugriff auf passende Einheiten, Gebäude oder Regierungsformen. Begegnungen mit anderen Zivilisationen können zu Verhandlungen, Wissensaustausch oder Krieg führen. Weltwunder benötigen viel Bauzeit, können aber wichtige Vorteile bringen und nur einmal errichtet werden. Zu Beginn lassen sich unter anderem Weltkarte und Schwierigkeitsgrad wählen. Für den Sieg gibt es unterschiedliche Wege: Man kann rivalisierende Zivilisationen militärisch ausschalten oder ein Raumschiff bauen, das Alpha Centauri erreicht. Wachstum, Verteidigung und Forschung konkurrieren dabei laufend um die verfügbaren Mittel; frühe Entscheidungen wirken sich auf spätere Möglichkeiten aus.",
+  "strengths": [
+    {
+      "text": "Die Redaktion von 4NERDS hebt hervor, dass Städte, Forschung, Diplomatie und militärische Planung ineinandergreifen und immer neue Entscheidungen erzeugen.",
+      "source": 1
+    },
+    {
+      "text": "4NERDS sieht in veränderlichen Karten und verschiedenen strategischen Wegen einen hohen Wiederspielwert.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "4NERDS merkt an, dass die ältere Benutzeroberfläche und der langsamere Zugang zu Informationen aus heutiger Sicht gewöhnungsbedürftig wirken können.",
+      "source": 1
+    }
+  ],
+  "audience": "Civilization richtet sich an Fans langfristiger, rundenbasierter Planung, die Städte entwickeln und unterschiedliche Wege zum Erfolg ausprobieren möchten. Da jede Runde mehrere Entscheidungen zu Forschung, Produktion und Sicherheit mit sich bringen kann, ist Geduld hilfreicher als schnelle Reaktion. Die wählbare Schwierigkeit und unterschiedliche Karten erlauben verschiedene Ausgangslagen. Wer eine moderne Oberfläche erwartet, sollte das Alter der DOS-Fassung berücksichtigen.",
+  "sources": [
+    {
+      "title": "Wikipedia: Civilization, Version vom 21.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Civilization_%28Computerspiel%29&oldid=272360789",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst und neu formuliert."
+    },
+    {
+      "title": "4NERDS: Sid Meier's Civilization (1991)",
+      "url": "https://4nerds-gaming.com/game-civilization-1991/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://4nerds-gaming.com/game-civilization-1991/",
+      "attribution": "4NERDS Gaming",
+      "changes": "Tatsachen eigenständig formuliert; Einschätzungen zusammengefasst."
+    }
+  ]
+}

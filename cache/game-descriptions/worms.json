@@ -1,0 +1,11 @@
+{
+  "gameId":"worms",
+  "overview":"Worms ist ein 1995 erschienenes rundenbasiertes Artillerie-Spiel für Amiga und MS-DOS. Jeder Spieler führt ein Team aus Würmern mit über die Zeit begrenzten Waffen.",
+  "facts":["Genre: Rundenbasierte Artillerie.","Amiga-/MS-DOS-Fassung 1995.","Entwickler: Team17; Publisher: Ocean.","Einzel- und Mehrspieler.","Waffen, Bungee, Ninja Rope und Teamwechsel."],
+  "story":"Keine erzählerische Handlung. Ziel ist die Vernichtung aller gegnerischen Würmer.",
+  "gameplay":"Während eines Zuges wird ein Wurm, Position und Waffe gewählt. Waffen besitzen verschiedene Flugbahnen und Explosionen.",
+  "strengths":[{"text":"Die Retroconsole-Seite lobt Humor, Waffenvielfalt und Anpassung der DOS-Grafik.","source":0},{"text":"Die Wikipedia-Fassung beschreibt das turnbasierte Team-Design als Kernprinzip.","source":1}],
+  "weaknesses":[{"text":"Die Amiga-Version hat laut Retroconsole weniger Farben und keine CD-/Musik-Funktion.","source":0}],
+  "audience":"Geeignet für Mehrspielerpartien und Fans kurviger Artillerie-Waffen.",
+  "sources":[{"title":"Retroconsole: Worms Review","url":"https://retroconsole.veebsait.ee/worms-1995-amiga-cd32-and-ms-dos-review-comparison-and-cheats/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retroconsole.veebsait.ee/worms-1995-amiga-cd32-and-ms-dos-review-comparison-and-cheats/","attribution":"Retroconsole.xyz","changes":"Amiga/DOS-Fassung, Waffen und Kritik verglichen."},{"title":"German Wikipedia: Worms","url":"https://de.wikipedia.org/wiki/Worms_(Computerspiel,_1995)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

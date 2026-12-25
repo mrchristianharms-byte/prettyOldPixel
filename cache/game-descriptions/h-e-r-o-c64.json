@@ -1,0 +1,26 @@
+{
+  "gameId": "h-e-r-o-c64",
+  "overview": "H.E.R.O. ist ein Geschicklichkeits- und Actionspiel, in dem eingeschlossene Bergleute aus einem gefährlichen Höhlensystem gerettet werden. Die C64-Fassung verbindet das Fliegen mit einem kleinen Hubschrauberrucksack mit Hindernissen, Gegnern und begrenztem Dynamit. Jeder erfolgreiche Rettungseinsatz führt in einen weiteren Abschnitt.",
+  "facts": [
+    "Genre: Arcade-Action und Geschicklichkeit.",
+    "Beschriebene Fassung: Commodore 64, 1984.",
+    "Originaldesign: John van Ryzin; C64-Umsetzung: The Softworks.",
+    "Publisher: Activision.",
+    "Einzelspieler; Steuerung mit dem Joystick."
+  ],
+  "story": "Nach vulkanischen Ereignissen sind Bergleute tief unter Tage eingeschlossen. Roderick Hero steigt in die Schächte hinab, um sie zu erreichen und in Sicherheit zu bringen. Die einzelnen Rettungen bilden den Rahmen für eine Reihe von Höhlensystemen. Auf dem Weg liegen versperrte Passagen, gefährliche Tiere und weitere Hindernisse. Eine umfangreiche fortlaufende Handlung steht nicht im Vordergrund: Entscheidend ist, den jeweils eingeschlossenen Bergarbeiter zu finden und den Einsatz zu überstehen. Mit den späteren Abschnitten werden die Wege verzweigter und die Gefahren vielfältiger.",
+  "gameplay": "Hero bewegt sich zu Fuß und kann mit seinem Rucksackhubschrauber durch Schächte fliegen. Ein Laser hilft gegen Gegner und kann Hindernisse beseitigen; Dynamit sprengt versperrte Wege schneller, muss aber mit Abstand gezündet werden. Die Vorräte sind begrenzt. Berührungen mit Gefahren kosten ein Leben, und auch die verfügbare Energie begrenzt die Zeit für die Rettung. Die Höhlen bestehen aus einzelnen Bildschirmen, zwischen denen beim Verlassen eines Raums gewechselt wird. In späteren Abschnitten werden enge Durchgänge, Tiere und weitere Hindernisse wichtiger. Nach einer Rettung werden unter anderem die verbleibende Energie und der erreichte Punktestand berücksichtigt. Die C64-Fassung besitzt zwanzig reguläre Level; danach werden laut C64-Wiki spätere Abschnitte im Pro-Modus erneut gespielt.",
+  "strengths": [
+    {"text": "Cheeky Commodore Gamer hebt die Verbindung aus Geschicklichkeit, Planung und begrenzten Hilfsmitteln hervor.", "source": 0},
+    {"text": "C64-Wiki-Nutzer Rockford lobt den leicht verständlichen Einstieg und die Herausforderung beim Meistern der späteren Abschnitte.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "C64-Wiki-Nutzer Blubarju hätte sich eine umfangreichere Tonbegleitung gewünscht.", "source": 1},
+    {"text": "Die späteren Höhlen sind nach den Nutzerkommentaren anspruchsvoll; Rockford unterscheidet ausdrücklich zwischen einfachem Einstieg und schwierigem Meistern.", "source": 1}
+  ],
+  "audience": "Die C64-Fassung richtet sich an Fans früher Arcade-Spiele, die genaue Bewegung und kurze Rettungseinsätze mögen. Der grundlegende Auftrag ist leicht verständlich, doch Flugkontrolle, begrenztes Dynamit und die späteren Höhlen verlangen Übung. Wer vor allem eine lange Geschichte oder eine umfangreiche musikalische Begleitung sucht, findet diese hier nicht im Vordergrund.",
+  "sources": [
+    {"title": "Cheeky Commodore Gamer: H.E.R.O.", "url": "https://www.cheekycommodoregamer.co.uk/games/hero/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.cheekycommodoregamer.co.uk/games/hero/", "attribution": "Cheeky Commodore Gamer", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "C64-Wiki: H.E.R.O.", "url": "https://www.c64-wiki.de/wiki/H.E.R.O.", "language": "Deutsch", "license": "GNU FDL 1.2 oder später", "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen", "attribution": "C64-Wiki-Mitwirkende; Kommentare von Rockford und Blubarju", "changes": "Tatsachen und Einschätzungen zusammengefasst."}
+  ]
+}

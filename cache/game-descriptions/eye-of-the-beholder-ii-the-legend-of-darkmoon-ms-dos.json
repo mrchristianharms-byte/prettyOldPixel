@@ -1,0 +1,51 @@
+{
+  "gameId": "eye-of-the-beholder-ii-the-legend-of-darkmoon-ms-dos",
+  "overview": "Eye of the Beholder II: The Legend of Darkmoon führt eine Abenteurergruppe zu einem geheimnisvollen Kloster. Das Rollenspiel von Westwood und SSI erschien 1991 für DOS und setzt die Erkundung aus der Ichperspektive und die Echtzeitkämpfe des Vorgängers fort. Eine neue Gruppe kann erstellt oder eine vorhandene Gruppe aus dem ersten Spiel übernommen werden.",
+  "facts": [
+    "Genre: Computer-Rollenspiel und Dungeon-Crawler.",
+    "Beschriebene Fassung: MS-DOS, veröffentlicht 1991.",
+    "Entwickler: Westwood Associates; Publisher: Strategic Simulations, Inc.",
+    "Spielmodus: Einzelspieler mit einer Gruppe mehrerer Figuren.",
+    "Regelgrundlage: Advanced Dungeons & Dragons.",
+    "Spielstände des ersten Teils können zum Übernehmen einer Gruppe dienen."
+  ],
+  "story": "Nach den Ereignissen des ersten Abenteuers erhalten die Helden einen neuen Auftrag von dem Magier Khelben Arunsun. Er bittet sie, ungewöhnliche Vorgänge rund um das Kloster Darkmoon zu untersuchen, nachdem eine ausgesandte Informantin nicht zurückgekehrt ist. Die Gruppe beginnt ihre Suche in der Nähe des Klosters und muss herausfinden, was hinter den verschlossenen Zugängen vor sich geht. Das Abenteuer spielt erneut in den Vergessenen Reichen und verbindet die Untersuchung des Schauplatzes mit Begegnungen und Gefahren. Wesentliche spätere Enthüllungen bleiben dabei offen.",
+  "gameplay": "Die Spielenden erstellen eine vierköpfige Gruppe oder importieren Figuren aus dem Vorgänger. Aus der Ichperspektive erkunden sie den Wald und die Anlage um Darkmoon, öffnen Wege und verwalten Ausrüstung und Zauber ihrer Gruppe. Gegner bewegen sich und Kämpfe finden in Echtzeit statt. Gespräche, Rätsel und gefundene Gegenstände ergänzen die Erkundung. Gegenüber dem ersten Spiel bietet die Fortsetzung laut Wikipedia mehrere Speicherplätze und zusätzliche Zwischensequenzen. Die Gruppe muss mit ihren Fähigkeiten und Vorräten haushalten, während sie neue Bereiche erreicht. The CRPG Addict beschreibt in seiner DOS-Besprechung Begegnungen, denen sich schwerer ausweichen lässt als im ersten Teil. Dadurch können Gruppenaufstellung und das Überleben mehrerer Figuren bei Kämpfen besonders wichtig werden.",
+  "strengths": [
+    {
+      "text": "The CRPG Addict gefällt das Erkunden und Kartieren der einzelnen Bereiche; wiederkehrende Begegnungen sorgen für Spannung.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Der Autor hält die Verbindung von Echtzeitkämpfen und Dungeons-&-Dragons-Regeln nicht in allen Punkten für gelungen.",
+      "source": 1
+    },
+    {
+      "text": "Er sieht gegenüber dem ersten Teil nur begrenzte Veränderungen und beurteilt die Charakterentwicklung als weniger vielseitig als in stärker auf Fähigkeiten ausgerichteten Rollenspielen.",
+      "source": 1
+    }
+  ],
+  "audience": "The Legend of Darkmoon eignet sich für Fans des ersten Eye of the Beholder und für Menschen, die Gruppenrollenspiele mit Erkundung und Echtzeitkämpfen suchen. Eine vorhandene Gruppe lässt sich übernehmen, der Einstieg ist aber auch mit neuen Figuren möglich. The CRPG Addict schätzt seinen DOS-Durchlauf als mittelschwer bis schwer ein und verweist auf mehrere kaum vermeidbare Gegner.",
+  "sources": [
+    {
+      "title": "Wikipedia: Eye of the Beholder 2, Version vom 07.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Eye_of_the_Beholder_2%3A_Legende_von_Darkmoon&oldid=265003813",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Handlung und Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "The CRPG Addict: Eye of the Beholder II, Summary and Rating (2018)",
+      "url": "https://crpgaddict.blogspot.com/2018/02/eye-of-beholder-ii-summary-and-rating.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2018/02/eye-of-beholder-ii-summary-and-rating.html",
+      "attribution": "The CRPG Addict",
+      "changes": "DOS-Spielerfahrung zusammengefasst und übersetzt."
+    }
+  ]
+}

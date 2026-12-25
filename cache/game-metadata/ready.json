@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-15T09:13:54.900Z",
-  "catalogueHash": "2d269ae4839b68f01b63b3ea0c20d2db400bde7d80f3e0672b317ac80bfb9cb1",
+  "generatedAt": "2026-12-25T18:29:27.958Z",
+  "catalogueHash": "9af91113fa774eb58c9a696773227a8493d10d382a6b80bc9638d3d4e78cd37b",
   "decisionsHash": "2d3889ff9169dcc2c8ba978e7935af15702b09bbc2f218b5d74c10cef57f8709",
   "selectionPolicyHash": "c1ab79becbb5258efa667bffbe96df2a3433d2c7f67ba579a9757f37f098a3d4",
   "companyNamesHash": "5cebc68a6e6ea36186db794bed937fbd4efeb1d72f76ead91f9d3f0febede3c7",
@@ -14,12 +14,14 @@
     {
       "gameId": "wizardry-proving-grounds-of-the-mad-overlord",
       "title": "Wizardry: Proving Grounds of the Mad Overlord",
-      "platforms": [],
+      "platforms": [
+        "MS-DOS"
+      ],
       "selection": {
         "platforms": [
-          "C64"
+          "MS-DOS"
         ],
-        "platformBasis": "dos-amiga-c64-nes-snes-priority",
+        "platformBasis": "catalogue",
         "consideredIds": [
           1209
         ],
@@ -27,7 +29,7 @@
         "reason": "unique-title-and-platform",
         "mobyid": 1209,
         "matchingReleaseIds": [
-          39703
+          129898
         ],
         "identityBasis": "dump-title-and-platform"
       },
@@ -44,15 +46,15 @@
         },
         "scope": {
           "platforms": [
-            "C64"
+            "MS-DOS"
           ],
-          "platformBasis": "dos-amiga-c64-nes-snes-priority"
+          "platformBasis": "catalogue"
         },
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1209/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -60,17 +62,18 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1987,
+        "releaseYear": 1984,
         "genres": [
           "Role-playing (RPG)"
         ],
         "releases": [
           {
-            "sourceReleaseId": 39703,
-            "platform": "Commodore 64",
-            "year": 1987,
-            "developer": "Sir-tech Software, Inc.",
+            "sourceReleaseId": 129898,
+            "platform": "PC Booter",
+            "year": 1984,
+            "developer": "Andrew Greenberg, Inc., Robert Woodhead, Inc.",
             "publisher": "Sir-tech Software, Inc.",
+            "sourceDeveloper": "Andrew Greenberg, Inc., \n          Robert Woodhead, Inc.",
             "countries": "United States",
             "publisherLabel": null
           }
@@ -121,8 +124,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1651/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -224,8 +227,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/691/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -301,8 +304,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/7390/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -384,8 +387,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/699/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -515,8 +518,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/12175/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -598,8 +601,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/823/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -716,8 +719,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/49906/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -785,8 +788,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/26235/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -874,8 +877,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/681/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1052,8 +1055,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1558/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1223,8 +1226,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1812/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1335,8 +1338,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2510/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1408,8 +1411,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1743/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1509,8 +1512,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3420/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1625,8 +1628,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2336/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1727,8 +1730,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/7501/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1806,8 +1809,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2637/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1882,8 +1885,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10260/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -1966,8 +1969,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1419/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2089,8 +2092,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1068/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2200,8 +2203,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/6257/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2273,8 +2276,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1418/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2394,8 +2397,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5108/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2520,8 +2523,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10573/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2637,8 +2640,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/512/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2773,8 +2776,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/11270/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2854,8 +2857,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/688/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -2965,8 +2968,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/181/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3006,6 +3009,7 @@
       "gameId": "worms",
       "title": "Worms",
       "platforms": [
+        "Amiga",
         "MS-DOS"
       ],
       "selection": {
@@ -3013,6 +3017,7 @@
         "reason": "reviewed-dump-decision",
         "mobyid": 340,
         "platforms": [
+          "Amiga",
           "MS-DOS"
         ],
         "platformBasis": "catalogue",
@@ -3021,6 +3026,8 @@
         ],
         "identityBasis": "reviewed-dump-decision",
         "matchingReleaseIds": [
+          10218,
+          56382,
           2441,
           104871,
           104872,
@@ -3042,6 +3049,7 @@
         },
         "scope": {
           "platforms": [
+            "Amiga",
             "MS-DOS"
           ],
           "platformBasis": "catalogue"
@@ -3049,8 +3057,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/340/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3058,11 +3066,29 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1995,
+        "releaseYear": null,
         "genres": [
           "Strategie"
         ],
         "releases": [
+          {
+            "sourceReleaseId": 10218,
+            "platform": "Amiga",
+            "year": 1995,
+            "developer": "Team17 Software Limited",
+            "publisher": "Ocean Software Ltd.",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 56382,
+            "platform": "Amiga",
+            "year": 1995,
+            "developer": "Team17 Software Limited",
+            "publisher": "Team17 Software Limited",
+            "countries": "France,  Germany,  Italy,  United Kingdom",
+            "publisherLabel": null
+          },
           {
             "sourceReleaseId": 2441,
             "platform": "DOS",
@@ -3169,8 +3195,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3433/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3286,8 +3312,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1169/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3379,8 +3405,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3066/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3488,8 +3514,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3244/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3562,8 +3588,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/598/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3699,8 +3725,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2071/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3863,8 +3889,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1993/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -3988,8 +4014,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1256/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4153,8 +4179,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10072/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4351,8 +4377,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/636/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4514,8 +4540,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/7470/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4610,8 +4636,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/891/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4779,8 +4805,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1655/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4862,8 +4888,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/23891/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -4940,8 +4966,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5786/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5032,8 +5058,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/521/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5210,8 +5236,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2906/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5280,8 +5306,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5078/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5384,8 +5410,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/835/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5464,8 +5490,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/4934/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5563,8 +5589,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/585/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5733,8 +5759,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/401/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5835,8 +5861,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5084/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -5984,8 +6010,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6101,8 +6127,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/29107/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6156,7 +6182,15 @@
         "reason": "unique-title-and-platform",
         "mobyid": 214,
         "matchingReleaseIds": [
-          110053
+          110053,
+          17088,
+          56505,
+          77275,
+          110071,
+          110072,
+          152043,
+          4909,
+          110052
         ],
         "identityBasis": "dump-title-and-platform"
       },
@@ -6180,8 +6214,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/214/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6189,7 +6223,7 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1994,
+        "releaseYear": 1987,
         "genres": [
           "Action",
           "Strategie"
@@ -6202,6 +6236,93 @@
             "developer": "MicroProse",
             "publisher": "U.S. Gold Ltd.",
             "sourceDeveloper": "MPS Labs",
+            "countries": "France,  Germany,  Italy,  United Kingdom",
+            "publisherLabel": "Kixx XL"
+          },
+          {
+            "sourceReleaseId": 17088,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 56505,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "Germany",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 77275,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "United Kingdom",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 110071,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": null,
+            "publisher": null,
+            "sourceDeveloper": "",
+            "sourcePublisher": "",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 110072,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "France",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 152043,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 4909,
+            "platform": "PC Booter",
+            "year": 1988,
+            "developer": "MicroProse",
+            "publisher": "MicroProse",
+            "sourceDeveloper": "MicroProse Software, Inc.",
+            "sourcePublisher": "MicroProse Software, Inc.",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 110052,
+            "platform": "PC Booter",
+            "year": 1990,
+            "developer": "MicroProse",
+            "publisher": "U.S. Gold Ltd.",
+            "sourceDeveloper": "MicroProse Software, Inc.",
             "countries": "France,  Germany,  Italy,  United Kingdom",
             "publisherLabel": "Kixx XL"
           }
@@ -6251,8 +6372,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/11293/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6330,8 +6451,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/11726/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6418,8 +6539,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1537/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6500,8 +6621,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/610/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6586,8 +6707,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2123/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6699,8 +6820,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10070/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6803,8 +6924,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1038/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -6958,8 +7079,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5241/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7050,8 +7171,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/200/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7151,8 +7272,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/482/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7240,8 +7361,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/70876/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7311,8 +7432,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/307/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7402,8 +7523,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1365/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7492,8 +7613,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/13708/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7562,8 +7683,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/14618/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7646,8 +7767,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/495/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7783,8 +7904,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/490/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7901,8 +8022,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/7879/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -7958,10 +8079,12 @@
       "gameId": "whale-s-voyage-ms-dos",
       "title": "Whale's Voyage",
       "platforms": [
+        "Amiga",
         "MS-DOS"
       ],
       "selection": {
         "platforms": [
+          "Amiga",
           "MS-DOS"
         ],
         "platformBasis": "catalogue",
@@ -7972,6 +8095,9 @@
         "reason": "unique-title-and-platform",
         "mobyid": 10545,
         "matchingReleaseIds": [
+          23434,
+          43092,
+          227678,
           20512,
           177223,
           302466,
@@ -7992,6 +8118,7 @@
         },
         "scope": {
           "platforms": [
+            "Amiga",
             "MS-DOS"
           ],
           "platformBasis": "catalogue"
@@ -7999,8 +8126,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10545/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8008,11 +8135,38 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1993,
+        "releaseYear": null,
         "genres": [
           "Role-playing (RPG)"
         ],
         "releases": [
+          {
+            "sourceReleaseId": 23434,
+            "platform": "Amiga",
+            "year": 1993,
+            "developer": "neo Software Produktions GmbH",
+            "publisher": "neo Software Produktions GmbH",
+            "countries": "Germany",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 43092,
+            "platform": "Amiga",
+            "year": 1993,
+            "developer": "neo Software Produktions GmbH",
+            "publisher": "Flair Software Ltd.",
+            "countries": "France,  Italy,  United Kingdom",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 227678,
+            "platform": "Amiga",
+            "year": 1993,
+            "developer": "neo Software Produktions GmbH",
+            "publisher": "Flair Software Ltd.",
+            "countries": "Poland",
+            "publisherLabel": null
+          },
           {
             "sourceReleaseId": 20512,
             "platform": "DOS",
@@ -8097,8 +8251,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10921/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8181,8 +8335,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1171/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8293,8 +8447,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/9272/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8386,8 +8540,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5505/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8532,8 +8686,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/56113/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8602,8 +8756,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/992/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8686,8 +8840,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/543/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8834,8 +8988,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/51858/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -8920,8 +9074,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/394/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9095,8 +9249,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/745/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9236,8 +9390,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/17105/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9316,8 +9470,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/14566/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9390,8 +9544,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/511/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9494,8 +9648,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1929/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9583,8 +9737,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10090/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9682,8 +9836,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/28/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9774,8 +9928,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/386/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -9976,8 +10130,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/8606/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10079,8 +10233,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/7299/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10204,8 +10358,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/361/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10302,8 +10456,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5481/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10407,8 +10561,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/2165/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10512,8 +10666,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1876/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10663,8 +10817,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/308/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10779,8 +10933,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/862/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -10889,8 +11043,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1499/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11024,8 +11178,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/53055/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11094,8 +11248,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1595/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11183,8 +11337,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/425/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11340,8 +11494,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/8276/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11452,8 +11606,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/19932/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11499,12 +11653,16 @@
     {
       "gameId": "cadaver",
       "title": "Cadaver",
-      "platforms": [],
+      "platforms": [
+        "Amiga",
+        "MS-DOS"
+      ],
       "selection": {
         "platforms": [
+          "Amiga",
           "MS-DOS"
         ],
-        "platformBasis": "dos-amiga-c64-nes-snes-priority",
+        "platformBasis": "catalogue",
         "consideredIds": [
           1980
         ],
@@ -11512,6 +11670,8 @@
         "reason": "unique-title-and-platform",
         "mobyid": 1980,
         "matchingReleaseIds": [
+          10039,
+          262337,
           1746,
           74277
         ],
@@ -11530,15 +11690,16 @@
         },
         "scope": {
           "platforms": [
+            "Amiga",
             "MS-DOS"
           ],
-          "platformBasis": "dos-amiga-c64-nes-snes-priority"
+          "platformBasis": "catalogue"
         },
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1980/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11546,11 +11707,29 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1991,
+        "releaseYear": null,
         "genres": [
           "Action"
         ],
         "releases": [
+          {
+            "sourceReleaseId": 10039,
+            "platform": "Amiga",
+            "year": 1990,
+            "developer": "Bitmap Brothers, The",
+            "publisher": "Image Works",
+            "countries": "United Kingdom",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 262337,
+            "platform": "Amiga",
+            "year": 1994,
+            "developer": "Bitmap Brothers, The",
+            "publisher": "U.S. Gold Ltd.",
+            "countries": "United Kingdom",
+            "publisherLabel": "Kixx XL"
+          },
           {
             "sourceReleaseId": 1746,
             "platform": "DOS",
@@ -11618,8 +11797,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/23779/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11708,8 +11887,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/9241/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11805,8 +11984,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/952/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -11987,8 +12166,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/687/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12067,8 +12246,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/24845/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12139,8 +12318,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/179/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12208,12 +12387,14 @@
     {
       "gameId": "zork-i",
       "title": "Zork I",
-      "platforms": [],
+      "platforms": [
+        "MS-DOS"
+      ],
       "selection": {
         "platforms": [
           "MS-DOS"
         ],
-        "platformBasis": "dos-amiga-c64-nes-snes-priority",
+        "platformBasis": "catalogue",
         "consideredIds": [
           50
         ],
@@ -12225,7 +12406,9 @@
           172009,
           172011,
           172012,
-          172010
+          172010,
+          3272,
+          129905
         ],
         "identityBasis": "dump-title-and-platform"
       },
@@ -12244,13 +12427,13 @@
           "platforms": [
             "MS-DOS"
           ],
-          "platformBasis": "dos-amiga-c64-nes-snes-priority"
+          "platformBasis": "catalogue"
         },
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/50/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12258,7 +12441,7 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1984,
+        "releaseYear": 1982,
         "genres": [
           "Adventure"
         ],
@@ -12311,6 +12494,24 @@
             "publisher": "Mastertronic Ltd.",
             "countries": "United Kingdom",
             "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 3272,
+            "platform": "PC Booter",
+            "year": 1982,
+            "developer": "Infocom, Inc.",
+            "publisher": "Infocom, Inc.",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 129905,
+            "platform": "PC Booter",
+            "year": 1984,
+            "developer": "Infocom, Inc.",
+            "publisher": "Infocom, Inc.",
+            "countries": "United States",
+            "publisherLabel": null
           }
         ]
       }
@@ -12361,8 +12562,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/241/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12496,8 +12697,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/21773/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12564,8 +12765,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1071/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12633,8 +12834,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/8623/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12708,8 +12909,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/675/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12846,8 +13047,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/13022/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -12964,8 +13165,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/27730/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13056,8 +13257,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/8085/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13108,7 +13309,7 @@
       "platforms": [],
       "selection": {
         "platforms": [
-          "Amiga"
+          "MS-DOS"
         ],
         "platformBasis": "dos-amiga-c64-nes-snes-priority",
         "consideredIds": [
@@ -13118,8 +13319,9 @@
         "reason": "unique-title-and-platform",
         "mobyid": 466,
         "matchingReleaseIds": [
-          18733,
-          179635
+          18731,
+          152023,
+          152024
         ],
         "identityBasis": "dump-title-and-platform"
       },
@@ -13136,15 +13338,15 @@
         },
         "scope": {
           "platforms": [
-            "Amiga"
+            "MS-DOS"
           ],
           "platformBasis": "dos-amiga-c64-nes-snes-priority"
         },
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/466/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13152,28 +13354,37 @@
           "companyIdentities": "reviewed-display-aliases",
           "credits": "not-available"
         },
-        "releaseYear": 1986,
+        "releaseYear": 1987,
         "genres": [
           "Action",
           "Puzzle"
         ],
         "releases": [
           {
-            "sourceReleaseId": 18733,
-            "platform": "Amiga",
-            "year": 1986,
+            "sourceReleaseId": 18731,
+            "platform": "PC Booter",
+            "year": 1987,
             "developer": "Atari, Inc.",
             "publisher": "Electronic Arts, Inc.",
             "countries": "United States",
             "publisherLabel": null
           },
           {
-            "sourceReleaseId": 179635,
-            "platform": "Amiga",
-            "year": 1986,
+            "sourceReleaseId": 152023,
+            "platform": "PC Booter",
+            "year": 1987,
             "developer": "Atari, Inc.",
             "publisher": "Electronic Arts, Inc.",
-            "countries": "United Kingdom",
+            "countries": "United States",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 152024,
+            "platform": "PC Booter",
+            "year": 1987,
+            "developer": "Atari, Inc.",
+            "publisher": "Electronic Arts, Inc.",
+            "countries": "United States",
             "publisherLabel": null
           }
         ]
@@ -13225,8 +13436,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/765/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13333,8 +13544,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/6166/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13425,8 +13636,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/519/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13541,8 +13752,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/4037/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13676,8 +13887,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/11980/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13766,8 +13977,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/258/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13883,8 +14094,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/4223/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13940,12 +14151,14 @@
     {
       "gameId": "winter-games",
       "title": "Winter Games",
-      "platforms": [],
+      "platforms": [
+        "C64"
+      ],
       "selection": {
         "platforms": [
-          "MS-DOS"
+          "C64"
         ],
-        "platformBasis": "dos-amiga-c64-nes-snes-priority",
+        "platformBasis": "catalogue",
         "consideredIds": [
           1215
         ],
@@ -13953,7 +14166,12 @@
         "reason": "unique-title-and-platform",
         "mobyid": 1215,
         "matchingReleaseIds": [
-          487786
+          14376,
+          71256,
+          192228,
+          209259,
+          192232,
+          192229
         ],
         "identityBasis": "dump-title-and-platform"
       },
@@ -13970,15 +14188,15 @@
         },
         "scope": {
           "platforms": [
-            "MS-DOS"
+            "C64"
           ],
-          "platformBasis": "dos-amiga-c64-nes-snes-priority"
+          "platformBasis": "catalogue"
         },
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1215/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -13992,13 +14210,60 @@
         ],
         "releases": [
           {
-            "sourceReleaseId": 487786,
-            "platform": "DOS",
+            "sourceReleaseId": 14376,
+            "platform": "Commodore 64",
+            "year": 1985,
+            "developer": "Action Graphics, Inc.",
+            "publisher": "Rushware GmbH",
+            "countries": "Germany",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 71256,
+            "platform": "Commodore 64",
             "year": 1985,
             "developer": "Action Graphics, Inc.",
             "publisher": "Epyx, Inc.",
-            "countries": "United States",
+            "countries": "United States,  Canada",
             "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 192228,
+            "platform": "Commodore 64",
+            "year": 1985,
+            "developer": "Action Graphics, Inc.",
+            "publisher": "U.S. Gold Ltd.",
+            "countries": "United Kingdom",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 209259,
+            "platform": "Commodore 64",
+            "year": 1985,
+            "developer": null,
+            "publisher": null,
+            "sourceDeveloper": "",
+            "sourcePublisher": "",
+            "countries": "United Kingdom",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 192232,
+            "platform": "Commodore 64",
+            "year": 1987,
+            "developer": "Action Graphics, Inc.",
+            "publisher": "Erbe Software, S.A.",
+            "countries": "Spain",
+            "publisherLabel": null
+          },
+          {
+            "sourceReleaseId": 192229,
+            "platform": "Commodore 64",
+            "year": 1989,
+            "developer": "Action Graphics, Inc.",
+            "publisher": "U.S. Gold Ltd.",
+            "countries": "Germany,  Italy,  United Kingdom",
+            "publisherLabel": "Kixx"
           }
         ]
       }
@@ -14048,8 +14313,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/613/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14144,8 +14409,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/848/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14223,8 +14488,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10123/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14314,8 +14579,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1488/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14395,8 +14660,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1681/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14478,8 +14743,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/4226/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14570,8 +14835,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/697/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14676,8 +14941,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/11591/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14784,8 +15049,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/39651/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14866,8 +15131,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1511/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -14969,8 +15234,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/6943/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15071,8 +15336,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/8786/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15139,8 +15404,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/3146/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15216,8 +15481,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5091/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15360,8 +15625,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1737/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15475,8 +15740,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/690/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15581,8 +15846,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/166/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15667,8 +15932,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/5949/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15817,8 +16082,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/112651/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z",
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z",
           "companySource": {
             "url": "https://store.steampowered.com/app/342560/Airships_Conquer_the_Skies/",
             "label": "Steam",
@@ -15892,8 +16157,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/48091/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -15973,8 +16238,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10773/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16052,8 +16317,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/1503/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16120,8 +16385,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/32135/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16192,8 +16457,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/10150/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16296,8 +16561,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/19278/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16368,8 +16633,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/787/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16466,8 +16731,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/31581/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16544,8 +16809,8 @@
         "evidence": {
           "sourceUrl": "https://www.mobygames.com/game/143640/",
           "dumpHash": "5403b49b7e1449e762f418e8d1edb9bcc6713383cf2e135335aacb58ce4c6e62",
-          "reportHash": "6b0a82e8a4589063bcc69ad8e3acfaaf3441afca11304d9e879ab68a30d51d7a",
-          "importedAt": "2026-12-15T09:13:50.606Z"
+          "reportHash": "a3e511c1be014965b059714954ff516b6408f4604189eee66817296d8b712d62",
+          "importedAt": "2026-12-25T18:29:27.693Z"
         },
         "quality": {
           "basis": "single-source",
@@ -16572,5 +16837,5 @@
       }
     }
   ],
-  "contentHash": "e58cb24faca7b03c6e6589892b9c9aee9463289ed0ace806362355bcf7876c43"
+  "contentHash": "a6692bac2ad929864b7a5f43b968360c9c3d95c46c9b3df0675bec839ab085cb"
 }

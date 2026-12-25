@@ -1,0 +1,11 @@
+{
+  "gameId":"stonekeep-ms-dos",
+  "overview":"Stonekeep ist ein 1995 erschienenes First-Person-Rollenspiel für DOS. Der Spieler erkundet ein unterirdisches Reich, löst Rätsel und kämpft in Echtzeit gegen Monster.",
+  "facts":["Genre: First-Person-Rollenspiel.","DOS-Fassung 1995.","Entwickler und Publisher: Interplay.","Einzelspieler.","Kacheln, Echtzeitkampf, Zauber und FMV."],
+  "story":"Der Held Drake kehrt in die zerstörte Welt zurück und erkundet die Tiefen von Stonekeep. Geister, Götter und fremde Wesen fordern den Aufbau einer Rettungsmission.",
+  "gameplay":"Die Bewegungen sind schnell und auf Kacheln basierend. Zauber werden über Wandrunen gewählt, Kämpfe laufen in Echtzeit. Quests führen über Tunnel und Gegenstandsmechanik.",
+  "strengths":[{"text":"The King of Grabs lobt die schnelle Steuerung, Echtzeitkämpfe und überraschenden Rätsel.","source":0},{"text":"Super Adventures nennt die Vielfalt der Umgebungen und das Design positiv.","source":1}],
+  "weaknesses":[{"text":"Die FMV-/SGI-Grafik wirkt heute altmodisch und kann für ungewöhnliche Charaktere sorgen.","source":0},{"text":"Teile der Geschichte und Rätsel wirken trite oder simpel.","source":0}],
+  "audience":"Geeignet für RPG-Fans, die Kachelbewegung und frühe Dungeon-Erkundung bevorzugen.",
+  "sources":[{"title":"The King of Grabs: Stonekeep PC","url":"https://thekingofgrabs.com/2019/08/30/stonekeep-pc/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://thekingofgrabs.com/2019/08/30/stonekeep-pc/","attribution":"Mallo / The King of Grabs","changes":"DOS-Fassung, Grafik und Kritik zusammengefasst."},{"title":"Super Adventures in Gaming: Stonekeep","url":"https://superadventuresingaming.blogspot.com/2021/11/stonekeep-ms-dos.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://superadventuresingaming.blogspot.com/2021/11/stonekeep-ms-dos.html","attribution":"Super Adventures in Gaming","changes":"Gegend, Mechanik und Spielerfahrung geprüft."},{"title":"German Wikipedia: Stonekeep","url":"https://de.wikipedia.org/wiki/Stonekeep","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId": "master-of-magic-ms-dos",
+  "overview": "Master of Magic ist ein 1994 erschienenes Fantasy-4X-Spiel für DOS von Simtex und MicroProse. Der Spieler wählt einen Zauberer, baut Reiche auf, erforscht Magie und führt Armeen gegen rivalisierende Welten.",
+  "facts": ["Genre: Fantasy-4X-Strategie.", "MS-DOS-Fassung von 1994.", "Entwickler: Simtex; Publisher: MicroProse.", "Einzelspieler.", "Rundenbasierte Erkundung, Städtebau und Zauberkampf."],
+  "story": "Der Sieg über andere Zauberer kann durch Eroberung ihrer Türme oder einen mächtigen Zauberspruch erreicht werden. Arcanus und Myrror bilden zwei miteinander verbundene Fantasiewelten.",
+  "gameplay": "Der Spieler verwaltet Städte, erforscht fünf Magieschulen plus Arcane, erhebt Truppen und beschwört Kreaturen. Strategische Übersicht und taktische Schlachten wechseln sich ab. Retrofreaks Review nennt tiefes Gameplay, aber auch Fehler, schlechte KI und steten Mikroverwaltungsaufwand.",
+  "strengths": [{"text":"RetroFreaks nennt die Mischung aus Fantasy, Stadtverwaltung und Magiesystem besonders tief und abwechslungsreich.", "source": 0}],
+  "weaknesses": [{"text":"Die offizielle Version enthielt laut RetroFreaks Fehler und eine schwache KI, die erst teilweise gepatcht wurden.", "source": 0},{"text":"Die Verwaltung vieler Städte und Armeen kann chaotisch werden.", "source": 0}],
+  "audience": "Das Spiel richtet sich an strategisch erfahrene DOS-Spielerinnen und Spieler, die Fantasy, Magie und umfassendes 4X-Management wünschen.",
+  "sources": [{"title":"RetroFreaks: Master of Magic review","url":"https://retrofreakreviews.com/2017/05/21/master-of-magic-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrofreakreviews.com/2017/05/21/master-of-magic-review/","attribution":"RetroFreaks","changes":"DOS-Fassung, Spielmechanik und Kritik zusammengefasst."},{"title":"German Wikipedia: Master of Magic","url":"https://de.wikipedia.org/wiki/Master_of_Magic","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachen zur DOS-Ausgabe kontrolliert."}]
+}

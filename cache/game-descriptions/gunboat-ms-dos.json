@@ -1,0 +1,25 @@
+{
+  "gameId": "gunboat-ms-dos",
+  "overview": "Gunboat ist eine Flusspatrouillensimulation von Accolade aus dem Jahr 1990. Der Spieler führt ein PBR-Boot in Einsätzen in Vietnam, Kolumbien und der Panama-Zone. Mehrere Besatzungsstationen und verschiedene Waffen verbinden das Lenken des Bootes mit dem Abwehrkampf.",
+  "facts": [
+    "Genre: Action-Simulation.",
+    "Beschriebene Fassung: MS-DOS, 1990.",
+    "Entwickler und Publisher: Accolade.",
+    "Einzelspieler.",
+    "Mehr als zwanzig Einsätze in drei Einsatzgebieten."
+  ],
+  "story": "Der Spieler beginnt als Bootskommandant in Vietnam und steigt später in Einsätze gegen kartellnahe Kräfte in Kolumbien und die Panama-Kanalzone auf. Die Kampagne bildet eine Karriere durch wechselnde Konfliktbereiche. Eine ausführliche Handlungsentwicklung steht nicht im Vordergrund.",
+  "gameplay": "Das Boot besitzt eine Reihe von Waffenstationen am Bug, Heck und mittschiffs. Der Spieler kann Lenker, Geschützbediener und Beobachter wechseln. Steuerung, Karten und Licht suchen Ziele im Flussverlauf, während Feinde, Brücken und Minen Hindernisse darstellen. Bosnan nennt über zwanzig Einsätze und drei Einsatzgebiete.",
+  "strengths": [
+    {"text":"Die heutige Steam-Produktseite nennt die Kombination aus Lenken und mehreren Waffenstationen als besonderes System.", "source": 1},
+    {"text":"Bosnan lobt die simulierte Besatzung und den Wechsel zwischen unterschiedlichen Aufgaben.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text":"Ein unabhängiger zeitgenössischer DOS-Test fehlt in den bisher gelesenen Quellen; eine Bewertung der damaligen Steuerung bleibt unbestätigt.", "source": 0}
+  ],
+  "audience": "Gunboat richtet sich an Fans von historischen Action-Simulationen und Flussschlachten. Wer das wechselnde Arbeiten an mehreren Besatzungsstationen mag, findet ein früh ausgearbeitetes System.",
+  "sources": [
+    {"title":"Bosnan: Gunboat","url":"https://www.bosnan.net/games/gunboat-1990","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.bosnan.net/games/gunboat-1990","attribution":"Bosnan","changes":"DOS-Fassung und Spielablauf zusammengefasst."},
+    {"title":"Steam: Gunboat","url":"https://store.steampowered.com/app/1357490/Gunboat/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://store.steampowered.com/legal/","attribution":"Ziggurat / Steam","changes":"Neuauflage und Verfügbarkeit ausgewertet."}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"strike-commander-ms-dos",
+  "overview":"Strike Commander ist eine 1993 erschienene DOS-Flugsimulation von Origin. Der Spieler führt einen Söldnerverband in einer futuristischen Konfliktwelt und verbindet Missionsanweisungen mit narrativem Fortschritt.",
+  "facts":["Genre: Cinematic Flugsimulation.","DOS-Fassung 1993.","Entwickler und Publisher: Origin Systems.","Einzelspieler.","F-16-Einsatz, Missionen, Dialoge und Kampagnen."],
+  "story":"Der Spieler tritt einem Söldnergeschwader bei und übernimmt Aufträge für mehrere Auftraggeber. Die Handlung entwickelt sich durch Missionsergebnisse und Filmsequenzen.",
+  "gameplay":"Strike Commander kombiniert Flugsteuerung, Zielsysteme und Missionsfilm. Der Spieler verwaltet Flugzeuge, Ausrüstung und Narrative.",
+  "strengths":[{"text":"FlightSimBooks lobt die spektakuläre Grafik und den filmischen Missionsfluss.","source":0},{"text":"Die Waffensysteme und Radaranzeigen sind in der Übersicht detailliert.","source":0}],
+  "weaknesses":[{"text":"Die Quelle kritisiert hohe Hardwareanforderungen, schlechte Dokumentation und fehlende Multiplayer-/Replayfunktion.","source":0}],
+  "audience":"Geeignet für Spieler, die filmische Kampagnen mit 1990er-Flugsimulationen wollen.",
+  "sources":[{"title":"FlightSimBooks / PC Pilot: Reality Check","url":"https://www.flightsimbooks.com/pcpilot/page56.php","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.flightsimbooks.com/pcpilot/page56.php","attribution":"PC Pilot / FlightSimBooks","changes":"DOS-Fassung, Hardwarebedarf und Kritik zusammengefasst."},{"title":"German Wikipedia: Strike Commander","url":"https://de.wikipedia.org/wiki/Strike_Commander","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

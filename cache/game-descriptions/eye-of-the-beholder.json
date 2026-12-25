@@ -1,0 +1,54 @@
+{
+  "gameId": "eye-of-the-beholder",
+  "overview": "Eye of the Beholder ist ein Rollenspiel von Westwood und SSI aus dem Jahr 1991. Eine selbst zusammengestellte Gruppe erkundet die unterirdischen Bereiche der Fantasy-Stadt Tiefwasser und begegnet dort Monstern, Rätseln und möglichen Verbündeten. Das Abenteuer verbindet die Regeln von Advanced Dungeons & Dragons mit Erkundung und Kämpfen aus der Ichperspektive. Die besprochene Spielerfahrung bezieht sich auf DOS.",
+  "facts": [
+    "Genre: Computer-Rollenspiel und Dungeon-Crawler.",
+    "Entwickler: Westwood Associates; Publisher: Strategic Simulations, Inc.",
+    "Erscheinungsjahr: 1991; frühe Fassungen erschienen für DOS und Amiga.",
+    "Spielmodus: Einzelspieler mit einer Gruppe von zunächst bis zu vier Figuren.",
+    "Regelgrundlage: Advanced Dungeons & Dragons; Schauplatz sind die Vergessenen Reiche."
+  ],
+  "story": "Die Fürsten von Tiefwasser entsenden eine Gruppe, um eine Bedrohung aus den unterirdischen Gängen der Stadt zu untersuchen. Kurz nach dem Betreten der Kanalisation wird der Rückweg versperrt. Die Abenteurer müssen weiter vordringen und herausfinden, was sich unter der Stadt abspielt. Unterwegs begegnen ihnen verschiedene Bewohner der Tiefe, deren Interessen nicht unbedingt übereinstimmen. Die Ausgangslage verbindet die Suche nach der Ursache der Gefahr mit dem Wunsch, einen Weg zurückzufinden. Weitere Einzelheiten erschließen sich erst bei der Erkundung.",
+  "gameplay": "Zu Beginn werden bis zu vier Figuren erstellt. Für sie lassen sich unter anderem Volk, Klasse und Eigenschaften festlegen; später können weitere Begleiter zur Gruppe stoßen. Gesteuert wird die Gemeinschaft aus der Ichperspektive durch ein mehrstöckiges Labyrinth. Gegenstände werden gefunden, untersucht und auf die Gruppenmitglieder verteilt. Kämpfe laufen in Echtzeit ab und erfordern den Einsatz von Waffen und Zaubern. Türen, Schalter und Rätsel versperren oder öffnen Wege zwischen den Ebenen. Eine einsehbare automatische Karte gehört laut Wikipedia nicht zur beschriebenen ursprünglichen Spielweise; wer die Übersicht behalten möchte, muss sich selbst Notizen oder Karten anlegen. The CRPG Addict beschreibt für seinen DOS-Durchlauf besonders das systematische Kartieren und Erkunden als Teil des Reizes. Seine Einschätzung unterscheidet das Spiel zugleich von späteren Umsetzungen.",
+  "strengths": [
+    {
+      "text": "The CRPG Addict gefiel es, die Ebenen systematisch zu kartieren und ihre Geheimnisse Schritt für Schritt aufzudecken.",
+      "source": 1
+    },
+    {
+      "text": "Er begrüßt außerdem Begegnungen mit Figuren, die sich der Gruppe anschließen können.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Der Autor findet viele Rätsel eher leicht und einzelne versteckte Sonderaufgaben schwer nachvollziehbar.",
+      "source": 1
+    },
+    {
+      "text": "Im Vergleich zu Dungeon Master beurteilt er Charakterentwicklung und Kämpfe kritischer.",
+      "source": 1
+    }
+  ],
+  "audience": "Das Spiel richtet sich an Fans klassischer Gruppenrollenspiele, die Gänge erkunden, Karten anfertigen und Kämpfe in Echtzeit bestreiten möchten. The CRPG Addict vergleicht es mit Dungeon Master und sieht trotz seiner Kritik einen lohnenden Dungeon-Crawl. Geduld beim Orientieren und Verwalten der Gruppe ist hilfreich. Die Rezension behandelt die DOS-Fassung und ist nicht automatisch ein Urteil über spätere Konsolenfassungen.",
+  "sources": [
+    {
+      "title": "Wikipedia: Eye of the Beholder, Version vom 14.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Eye_of_the_Beholder_%28Computerspiel%29&oldid=272146848",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Handlung und Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "The CRPG Addict: Eye of the Beholder, Final Rating (2015)",
+      "url": "https://crpgaddict.blogspot.com/2015/06/eye-of-beholder-final-rating.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2015/06/eye-of-beholder-final-rating.html",
+      "attribution": "The CRPG Addict",
+      "changes": "DOS-Spielerfahrung zusammengefasst und übersetzt."
+    }
+  ]
+}

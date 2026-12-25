@@ -1,0 +1,59 @@
+{
+  "gameId": "duck-tales-nes",
+  "overview": "DuckTales ist ein Plattformspiel von Capcom für das NES, in dem Dagobert Duck auf Schatzsuche geht. Sein Gehstock dient sowohl zum Springen als auch zum Umgang mit Gegnern und Hindernissen. Fünf zunächst frei wählbare Gebiete führen durch unterschiedliche Umgebungen; Figuren aus der Zeichentrickserie begleiten die Reise. Diese Beschreibung behandelt das NES-Spiel, nicht die spätere Neuauflage.",
+  "facts": [
+    "Genre: seitlich dargestelltes Action- und Plattformspiel.",
+    "Beschriebene Fassung: Nintendo Entertainment System.",
+    "Entwickler und Publisher: Capcom.",
+    "Die nordamerikanische NES-Fassung erschien 1989.",
+    "Spielmodus: Einzelspieler; fünf Schauplätze können zunächst in beliebiger Reihenfolge besucht werden.",
+    "Eine spätere Game-Boy-Fassung und das Remake werden hier nicht bewertet."
+  ],
+  "story": "Dagobert Duck sucht fünf wertvolle Schätze und reist dafür an weit voneinander entfernte Orte. Unterwegs begegnen ihm bekannte Figuren aus der Zeichentrickserie, darunter Angehörige seiner Familie und Gegenspieler. Jeder Schauplatz bietet eigene Hindernisse und einen größeren Gegner, bevor der zugehörige Schatz erreicht werden kann. Die Schatzsuche verbindet die einzelnen Gebiete, während zusätzliche Geldstücke und versteckte Fundorte zum Erkunden einladen. Die Geschichte bleibt dabei ein leichter Rahmen für das Plattformspiel und seine Begegnungen, statt eine ausführliche lineare Handlung zu erzählen.",
+  "gameplay": "Die fünf Gebiete können zu Beginn in beliebiger Reihenfolge gewählt werden. Dagobert springt über Abgründe und Gegner und benutzt seinen Gehstock auf unterschiedliche Weise: Er kann Gegenstände wegschlagen oder auf dem Stock hüpfen, um höher zu gelangen und Gegner von oben zu treffen. Auch gefährliche Bodenstellen lassen sich so überwinden. Die Gebiete unterscheiden sich in ihrem Aufbau und ihren Hindernissen. Im Schnee des Himalaya funktioniert das Hüpfen beispielsweise anders als auf festem Boden; in Transsilvanien führen Spiegel an andere Stellen. Die Wege enthalten Abzweigungen und verborgene Schätze, sodass nicht jede Entdeckung für das unmittelbare Ziel nötig ist. Am Ende eines Gebiets wartet ein Gegner. Nintendo Life beschreibt mehrere Schwierigkeitsstufen und weist darauf hin, dass die besprochene NES-Fassung keinen Speicherstand bietet.",
+  "strengths": [
+    {
+      "text": "Bryan Griffin lobt bei Nintendo Life die abwechslungsreichen Schauplätze und die Verbindung des Stocksprungs mit der Spielfigur.",
+      "source": 0
+    },
+    {
+      "text": "Roberto Rodriguez hebt bei Retro Game Reviews die freie Reihenfolge und die verwinkelten, zur Erkundung einladenden Abschnitte hervor.",
+      "source": 1
+    },
+    {
+      "text": "Die beiden NES-Besprechungen schätzen außerdem die Gestaltung; Griffin hebt besonders die Musik der einzelnen Gebiete hervor.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Griffin findet die Bosskämpfe vergleichsweise leicht und das Spiel insgesamt kurz.",
+      "source": 0
+    },
+    {
+      "text": "Auch Rodriguez beschreibt das Abenteuer als nicht besonders lang, beurteilt die Bosskämpfe aber positiver als Griffin.",
+      "source": 1
+    }
+  ],
+  "audience": "DuckTales passt zu Fans der Zeichentrickserie und zu Menschen, die NES-Plattformspiele mit erkundbaren Wegen mögen. Die frei wählbaren Schauplätze erlauben unterschiedliche Reihenfolgen, während der Stocksprung eine besondere Bewegungstechnik verlangt. Nintendo Life beschreibt selbst die leichteste Einstellung nicht als völlig anspruchslos, hält die Bosskämpfe aber für einfach; Retro Game Reviews empfindet diese Kämpfe dagegen als interessant und angemessen herausfordernd.",
+  "sources": [
+    {
+      "title": "Bryan Griffin: DuckTales Review, Nintendo Life (2010)",
+      "url": "https://www.nintendolife.com/reviews/nes/ducktales",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nintendolife.com/reviews/nes/ducktales",
+      "attribution": "Bryan Griffin / Nintendo Life",
+      "changes": "NES-Test zusammengefasst und übersetzt."
+    },
+    {
+      "title": "Roberto Rodriguez: DuckTales, Retro Game Reviews (2017)",
+      "url": "https://www.retrogamesreview.co.uk/2017/01/ducktales-nes-review.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.retrogamesreview.co.uk/2017/01/ducktales-nes-review.html",
+      "attribution": "Roberto Rodriguez / Retro Game Reviews",
+      "changes": "NES-Test zusammengefasst und übersetzt."
+    }
+  ]
+}

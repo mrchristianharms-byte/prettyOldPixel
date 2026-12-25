@@ -5,7 +5,7 @@ export function normalizeDumpTitle(value) {
 
 const platformNames = {
   C64: ["commodore 64", "commodore 64 128", "c64"],
-  "MS-DOS": ["dos", "ms dos"],
+  "MS-DOS": ["dos", "ms dos", "pc booter"],
   Amiga: ["amiga"],
   NES: ["nes", "nintendo entertainment system", "famicom", "nes nintendo entertainment system"],
   SNES: ["snes", "super nintendo", "super nintendo entertainment system", "super famicom", "snes super nintendo entertainment system"],

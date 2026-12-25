@@ -1,0 +1,64 @@
+{
+  "gameId": "defender-of-the-crown-amiga",
+  "overview": "Defender of the Crown kombiniert auf dem Amiga eine strategische Karte Englands mit Ritterturnieren und weiteren Actionsequenzen. In der Rolle eines sächsischen Adeligen baut man eine Streitmacht auf und versucht, konkurrierende Herrscher zu besiegen und die Kontrolle über das Land zu gewinnen. Cinemawares Spiel von 1986 orientiert sich sichtbar an romantischen Ritterfilmen; die frühe Amiga-Fassung unterscheidet sich in Einzelheiten von späteren Umsetzungen.",
+  "facts": [
+    "Genre: rundenbasierte Strategie mit Actioneinlagen.",
+    "Beschriebene Fassung: das 1986 erschienene Amiga-Original.",
+    "Entwickler: Cinemaware / Master Designer Software; Vertrieb unter anderem durch Mindscape und Mirrorsoft.",
+    "Spielmodus: Einzelspieler gegen computergesteuerte Herrscher.",
+    "Spätere Versionen für andere Systeme ergänzten oder veränderten einzelne Funktionen.",
+    "Eine laufende Partie kann in der ursprünglichen Amiga-Version nicht gespeichert werden."
+  ],
+  "story": "Nach dem Tod König Richards ist England in der Spielhandlung umkämpft. Ein sächsischer Herrscher soll seine Stellung gegen normannische und andere sächsische Adelige behaupten und das Land unter seiner Führung vereinen. Ritterturniere, Burgen und eine mögliche Rettungsaktion gehören zu diesem Abenteuer. Das Szenario folgt dabei vor allem den Konventionen romantischer Rittergeschichten und Filme; es ist keine verlässliche Nacherzählung der englischen Geschichte. Welche Gebiete zuerst angegriffen werden und wie sich die Machtverhältnisse entwickeln, hängt vom Verlauf der jeweiligen Partie ab.",
+  "gameplay": "Zu Beginn wird eine von mehreren sächsischen Figuren gewählt. Jede verfügt über eigene Fähigkeiten, und zunächst steht nur ein begrenztes Gebiet zur Verfügung. Auf einer Englandkarte werden Truppen aufgestellt und benachbarte Provinzen angegriffen. Einnahmen aus besetzten Gebieten und erbeutetes Geld helfen beim Ausbau der eigenen Streitmacht. Neben dem strategischen Vorgehen gibt es Ritterturniere, bei denen Land gewonnen oder verloren werden kann. Bei nächtlichen Überfällen und einer möglichen Rettung wechselt das Spiel zu einem unmittelbar gesteuerten Schwertkampf. Auch Belagerungen ergänzen die Entscheidungen auf der Karte. Die computergesteuerten Herrscher verfolgen ihre eigenen Interessen, sodass sich die Grenzen während einer Partie verschieben. Die Amiga-Fassung besitzt laut Jimmy Maher keine Speicherfunktion für laufende Partien. Seine Besprechung unterscheidet ausdrücklich zwischen dem ursprünglichen Amiga-Spiel und späteren Portierungen, die Spielmechaniken überarbeiteten oder ergänzten.",
+  "strengths": [
+    {
+      "text": "Mallo hebt die Gestaltung der Amiga-Fassung hervor und schätzt den Wechsel zwischen Gebietskontrolle und Ritterturnieren.",
+      "source": 1
+    },
+    {
+      "text": "Jimmy Maher sieht in der Verbindung von Bildern und filmisch geprägtem Szenario eine Stärke des Amiga-Originals, auch wenn er das Spielsystem kritisch beurteilt.",
+      "source": 2
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Maher empfindet die Steuerung der Actioneinlagen als schwer durchschaubar und den strategischen Teil als sehr leicht.",
+      "source": 2
+    },
+    {
+      "text": "Eine laufende Partie lässt sich nach Mahers Beschreibung in der Amiga-Fassung nicht speichern.",
+      "source": 2
+    }
+  ],
+  "audience": "Defender of the Crown eignet sich für Interessierte an frühen Amiga-Spielen, mittelalterlich inszenierten Abenteuern und einer überschaubaren Verbindung von Strategie und Action. Wer vor allem komplexe taktische Systeme sucht, sollte Mahers Kritik am leicht zu gewinnenden Strategieteil berücksichtigen. Auch der direkte Umgang mit Turnier und Schwertkampf gehört zu einer Partie. Die fehlende Speicherfunktion ist für deren Planung ebenfalls relevant; spätere Portierungen können sich anders spielen.",
+  "sources": [
+    {
+      "title": "Wikipedia: Defender of the Crown, Version vom 02.10.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Defender_of_the_Crown&oldid=270978417",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst und neu formuliert."
+    },
+    {
+      "title": "Mallo: Defender of the Crown, Amiga (2018)",
+      "url": "https://thekingofgrabs.com/2018/09/04/defender-of-the-crown-amiga/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://thekingofgrabs.com/2018/09/04/defender-of-the-crown-amiga/",
+      "attribution": "Mallo / The King of Grabs",
+      "changes": "Tatsachen und Einschätzungen zusammengefasst."
+    },
+    {
+      "title": "Jimmy Maher: Defender of the Crown (2015)",
+      "url": "https://www.filfre.net/2015/04/defender-of-the-crown/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.filfre.net/2015/04/defender-of-the-crown/",
+      "attribution": "Jimmy Maher / The Digital Antiquarian",
+      "changes": "Einordnung und Einschätzungen zusammengefasst."
+    }
+  ]
+}

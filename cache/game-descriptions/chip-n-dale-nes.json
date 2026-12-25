@@ -1,0 +1,54 @@
+{
+  "gameId": "chip-n-dale-nes",
+  "overview": "Chip 'n Dale: Rescue Rangers ist ein Jump-and-Run von Capcom für das NES. Die beiden Streifenhörnchen erkunden eine Welt aus ihrer kleinen Perspektive, überwinden Hindernisse und setzen herumliegende Gegenstände gegen Gegner ein. Das Abenteuer kann allein oder zu zweit gemeinsam gespielt werden. Unterschiedliche Schauplätze und die Möglichkeit, Kisten sowohl als Deckung als auch als Wurfgeschosse zu nutzen, prägen den Spielverlauf.",
+  "facts": [
+    "Genre: seitlich dargestelltes Action- und Geschicklichkeitsspiel.",
+    "Plattform der beschriebenen Originalfassung: Nintendo Entertainment System.",
+    "Entwickler und Publisher: Capcom; Veröffentlichung 1990.",
+    "Spielmodi: allein oder zu zweit gleichzeitig im Koop-Modus.",
+    "Die beiden Spielfiguren besitzen laut dem NES-Test von nexgam keine Unterschiede bei Stärke, Beweglichkeit und Geschwindigkeit."
+  ],
+  "story": "Chip und Dale machen sich auf den Weg, um ihre entführte Freundin Gadget zu retten und Fat Cat aufzuhalten. Auf Deutsch sind die Figuren auch als die Ritter des Rechts, Trixi und Al Katzone bekannt. Die Suche führt die beiden durch verschiedene Bereiche ihrer Umgebung. Gadget kann den Helden Hinweise übermitteln, während sie nach ihr suchen. Das Spiel nutzt die Figuren und den Rahmen der Zeichentrickserie für eine Folge von Plattformabschnitten statt für eine ausführliche Handlung.",
+  "gameplay": "Die Figuren laufen und springen durch zweidimensionale Abschnitte mit unterschiedlichen Höhen, Gegnern und Hindernissen. Statt selbst ein Geschoss mitzuführen, heben sie Kisten und andere Gegenstände auf und werfen sie auf Feinde. Unter einer Kiste können sie sich auch verstecken und schützen. Der Weg führt unter anderem durch eine Spielhalle, ein Restaurant und eine Spielzeugfabrik. An manchen Stellen beeinflussen Gegenstände auch die Umgebung: Schalter oder Wasserhähne werden zu Hindernissen, mit denen man umgehen muss. Einige Abschnitte stehen früh zur Auswahl; nicht jeder Weg muss in derselben Reihenfolge gegangen werden. Nach vielen Leveln wartet ein größerer Gegner. Zwischen einzelnen Abschnitten können in kurzen Bonusspielen zusätzliche Leben gewonnen werden. Im gemeinsamen Spiel sind beide Figuren gleichzeitig unterwegs. Dabei müssen die Beteiligten aufeinander achten, denn sie können sich gegenseitig aufheben und werfen. Die Mechanik eröffnet gemeinsame Aktionen, kann bei unvorsichtigem Einsatz aber auch zu Missgeschicken führen.",
+  "strengths": [
+    {
+      "text": "Roberto Rodriguez lobt die präzise Steuerung und die abwechslungsreichen Schauplätze. Den gemeinsamen Modus beschreibt er als unterhaltsam, wenn auch gelegentlich unübersichtlich.",
+      "source": 0
+    },
+    {
+      "text": "Nexgam hebt die farbenfrohe Gestaltung und die Wahl zwischen Levelabschnitten hervor; Dominic und Andrej gefallen besonders die Möglichkeiten zu zweit.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Rodriguez hält das Abenteuer für kurz und wenig schwierig; die Endgegner empfindet er als einfach und wiederholungsreich.",
+      "source": 0
+    },
+    {
+      "text": "Nexgam nennt Spriteflackern bei vielen Gegnern und das fehlende Passwortsystem. Dominic weist darauf hin, dass mangelnde Absprache im Koop-Modus frustrieren kann.",
+      "source": 1
+    }
+  ],
+  "audience": "Das Spiel eignet sich für Fans klassischer NES-Plattformspiele und besonders für zwei Personen, die gemeinsam durch die Abschnitte springen möchten. Die einfachen Grundaktionen machen den Einstieg überschaubar. Wer vor allem lange und sehr anspruchsvolle Spiele sucht, sollte berücksichtigen, dass Roberto Rodriguez das Abenteuer als kurz und vergleichsweise leicht einschätzt. Die Koop-Mechanik verlangt zudem etwas gegenseitige Rücksicht.",
+  "sources": [
+    {
+      "title": "Roberto Rodriguez: Chip 'n' Dale Rescue Rangers, NES Review (2015)",
+      "url": "https://www.retrogamesreview.co.uk/2015/05/chip-n-dale-rescue-rangers-nes-review.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.retrogamesreview.co.uk/2015/05/chip-n-dale-rescue-rangers-nes-review.html",
+      "attribution": "Roberto Rodriguez / Retro Game Reviews",
+      "changes": "Tatsachen eigenständig formuliert; Einschätzungen zusammengefasst."
+    },
+    {
+      "title": "nexgam: Chip 'n Dale: Rescue Rangers im Test",
+      "url": "https://www.nexgam.de/nes/chip-n-dale-rescue-rangers-nes",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nexgam.de/nes/chip-n-dale-rescue-rangers-nes",
+      "attribution": "Dominic und Andrej / nexgam",
+      "changes": "Tatsachen eigenständig formuliert; Einschätzungen zusammengefasst."
+    }
+  ]
+}

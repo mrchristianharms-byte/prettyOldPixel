@@ -29,6 +29,7 @@ test("festgelegte Plattform bleibt erhalten einschließlich NES und aller Mehrfa
   const candidates = [candidate(1, ["DOS"]), candidate(2, ["Amiga"]), candidate(3, ["NES"])];
   assert.equal(select(game(["Amiga"]), candidates).mobyid, 2);
   assert.equal(select(game(["NES"]), candidates).mobyid, 3);
+  assert.equal(select(game(["MS-DOS"]), [candidate(1, ["PC Booter"])]).mobyid, 1);
   assert.equal(select(game(["C64"]), candidates).reason, "no-matching-platform");
   assert.equal(select(game(["Amiga", "MS-DOS"]), candidates).reason, "no-matching-platform");
 });

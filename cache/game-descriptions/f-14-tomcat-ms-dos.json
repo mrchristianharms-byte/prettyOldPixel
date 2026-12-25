@@ -1,0 +1,25 @@
+{
+  "gameId": "f-14-tomcat-ms-dos",
+  "overview": "F-14 Tomcat ist eine Dynamix-Flugsimulation für MS-DOS aus dem Jahr 1990. Sie verbindet Trainingsmissionen, Einsätze auf Flugzeugträgern und Luftkämpfe gegen mehrere MiG-Typen. Neben Cockpitflug und Waffenführung stehen Ausbildungsstufen, Rangfortschritt und Medaillen im Mittelpunkt.",
+  "facts": [
+    "Genre: Kampf-Flugsimulation.",
+    "Beschriebene Fassung: IBM PC MS-DOS, 1990.",
+    "Entwickler: Dynamix; Publisher: Activision.",
+    "Einzelspieler.",
+    "Joystick, Maus oder Tastatur; EGA und VGA."
+  ],
+  "story": "Der Spieler übernimmt die Rolle eines Navy-Piloten und durchläuft Grund- und Luftkampfausbildung an bekannten Trainingsstätten. Danach folgen Einsätze als Teil einer Staffel von Flugzeugträgern. Die Missionen führen gegen andere Flugzeuge und lassen den Piloten mit zunehmendem Dienstgrad in höhere Ränge aufsteigen. Eine dramatische Einzelerzählung steht nicht im Vordergrund. Ziel ist die Beherrschung von Flug, Waffen und taktischem Verhalten.",
+  "gameplay": "Die Simulation startet mit grundlegenden Flugmanövern und geht zu Luftkampfübungen über. Danach stehen Einsätze gegen verschiedene MiG-Typen sowie Einsätze mit anderen US-Flugzeugen zur Verfügung. Das Cockpit enthält Navigations-, Waffen- und Gefährdungsanzeigen. Lilura1 nennt eine Reihe von Flugmanövern und die Nutzung von Kanone, Phönix-, Sidewinder- und AMRAAM-Raketen. Die Steuerung unterstützt Tastatur, Maus oder Joystick. Für damalige Systeme wurden Soundkarten und unterschiedliche Grafikmodi unterstützt.",
+  "strengths": [
+    {"text": "Lilura1 lobt den umfangreichen Ausbildungs- und Rangverlauf sowie die Kombination aus Manövern und unterschiedlichen Waffen.", "source": 1},
+    {"text": "Die veröffentlichten Systemangaben bieten mehrere Grafik- und Soundausstattungen für unterschiedliche DOS-Rechner.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "Ein unabhängiger zeitgenössischer DOS-Test fehlt weiterhin; technische Einschätzungen dürfen daher nicht als breite Konsensmeinung ausgegeben werden.", "source": 1}
+  ],
+  "audience": "F-14 Tomcat richtet sich an Fans von detailorientierten Flugsimulationen, die Flugausbildung und Luftkämpfe in einer Marineumgebung suchen. Die Eingaben und der Umfang von Cockpit und Waffen erfordern Geduld. Ein klassischer Arcade-Autopilot ersetzt die Lernkurve nicht.",
+  "sources": [
+    {"title":"Lilura1: F-14 Tomcat, IBM PC MS-DOS","url":"https://lilura1.blogspot.com/2022/02/F-14-Tomcat-IBM-PC-MS-DOS-Dynamix-Activision-1990.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://lilura1.blogspot.com/2022/02/F-14-Tomcat-IBM-PC-MS-DOS-Dynamix-Activision-1990.html","attribution":"Lilura1","changes":"DOS-Fassung und Spielablauf zusammengefasst."},
+    {"title":"Dynamix-Fandom: F-14 Tomcat","url":"https://dynamix.fandom.com/wiki/F-14_Tomcat","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://dynamix.fandom.com/wiki/F-14_Tomcat","attribution":"Dynamix-Fandom-Mitwirkende","changes":"Nur als ergänzende Kontextquelle geprüft; keine Fremdtextübernahme."}
+  ]
+}

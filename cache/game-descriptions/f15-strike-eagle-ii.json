@@ -1,0 +1,34 @@
+{
+  "gameId": "f15-strike-eagle-ii",
+  "overview": "F-15 Strike Eagle II ist eine Kampfflugsimulation von MicroProse und der zweite Teil der Reihe. Einzelne Einsätze führen in unterschiedliche Regionen; im Cockpit müssen Luft- und Bodenziele angegriffen und die Rückkehr zur Basis bewältigt werden. Die hier beschriebene DOS-Fassung erschien 1989. Andere Umsetzungen und die später veröffentlichte Zusatzdiskette sind davon zu unterscheiden.",
+  "facts": [
+    "Genre: Kampfflugsimulation.",
+    "Beschriebene Fassung: das 1989 erschienene MS-DOS-Grundspiel.",
+    "Entwickler: MPS Labs; Publisher: MicroProse.",
+    "Weitere Umsetzungen erschienen unter anderem für den Amiga.",
+    "Eine nachträgliche Erweiterung ergänzte zusätzliche Szenarien; sie gehört nicht zum hier beschriebenen Grundspiel."
+  ],
+  "story": "Eine fortlaufende Figurenhandlung steht nicht im Vordergrund. Stattdessen bilden einzelne Kampfeinsätze in verschiedenen Regionen den Rahmen. Die Szenarien greifen historische Konflikte und Schauplätze auf, setzen diese aber im Rahmen eines Spiels mit dem namensgebenden Flugzeug um. Ein Auftrag legt Ziele fest, die während des Fluges angegriffen werden sollen. Die Rückkehr zur Basis gehört ebenfalls zum Ablauf. Das Spiel ist der zweite eigenständige Teil der Reihe; sein Nachfolger verwendet ein anderes Kampagnenkonzept.",
+  "gameplay": "Vor dem Einsatz wird ein Szenario gewählt. Das Grundspiel bietet vier Regionen, darunter Libyen, Vietnam und den Persischen Golf. Im Flug treffen die Spielenden auf gegnerische Flugzeuge und Flugabwehr und setzen eigene Waffen gegen Ziele in der Luft und am Boden ein. Zu einem Einsatz gehören ein Haupt- und ein Nebenziel sowie der Rückflug. Der Schwierigkeitsgrad beeinflusst die Bedingungen des Auftrags. Im Einsteigermodus beginnt der Flug laut Richard Sheffields Handbuch bereits in der Luft; in anderen Modi müssen Start und Landung selbst bewältigt werden. Eine Auswertung berücksichtigt den Verlauf der Mission. Auch versehentlich getroffene befreundete Einheiten wirken sich auf die Punktzahl aus. Die Landschaften enthalten neben Küsten und Bergen weitere Orientierungspunkte. Eine später veröffentlichte Zusatzdiskette ergänzt weitere Gebiete, die nicht zum ursprünglichen Grundspiel gehören.",
+  "audience": "F-15 Strike Eagle II richtet sich an Interessierte an klassischen Kampfflugsimulationen, die verschiedene Einsatzgebiete und Angriffe auf Luft- und Bodenziele ausprobieren möchten. Die einzelnen Aufträge verbinden das unmittelbare Fliegen mit der Orientierung und der Rückkehr zur Basis. Wer die im Kanal ebenfalls gezeigte Amiga-Version sucht, sollte die Aussagen dieser Beschreibung nicht ungeprüft als fassungsspezifischen Test dieser Umsetzung verstehen.",
+  "sources": [
+    {
+      "title": "Wikipedia: F-15 Strike Eagle, Version vom 11.10.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=F-15_Strike_Eagle&oldid=271233549",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Angaben zum zweiten Teil zusammengefasst."
+    },
+    {
+      "title": "Richard G. Sheffield: The Official F-15 Strike Eagle Handbook",
+      "url": "https://www.flightsimbooks.com/f15strikeeagle/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.flightsimbooks.com/f15strikeeagle/title_page.php",
+      "attribution": "Richard G. Sheffield / COMPUTE! Books",
+      "changes": "Spielablauf anhand von Teil IV abgeglichen."
+    }
+  ]
+}

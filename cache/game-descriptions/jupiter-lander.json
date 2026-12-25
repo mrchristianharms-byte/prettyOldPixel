@@ -1,0 +1,25 @@
+{
+  "gameId": "jupiter-lander",
+  "overview": "Jupiter Lander ist ein frühes Geschicklichkeitsspiel, bei dem eine Raumfähre sicher auf einer felsigen Oberfläche landen soll. Die hier beschriebene C64-Fassung konzentriert sich auf eine einzelne Aufgabe: Schub, Geschwindigkeit und verbleibenden Treibstoff so abzustimmen, dass das Fahrzeug einen der Landeplätze erreicht.",
+  "facts": [
+    "Genre: Arcade- und Landespiel.",
+    "Beschriebene Fassung: Commodore 64, 1982.",
+    "Entwickler: HAL Laboratory; Publisher: Commodore.",
+    "Einzelspieler; Steuerung per Tastatur oder Joystick.",
+    "Weitere Fassungen erschienen unter anderem für den VC 20."
+  ],
+  "story": "Eine ausführliche Geschichte steht nicht im Vordergrund. Die Ausgangslage ist ein Landeanflug auf eine als Jupiter dargestellte Oberfläche. Zwischen felsigen Hindernissen liegen drei Plattformen, die als Ziel dienen. Der Spieler versucht, die Fähre dort kontrolliert aufzusetzen und möglichst viele Punkte zu erzielen. Die Szenerie bildet den Rahmen für wiederholte Landemanöver; Figuren, Dialoge oder eine erzählte Kampagne sind für das Spielprinzip nicht erforderlich. Die Angaben in diesem Text beziehen sich auf die C64-Fassung, die auch im Tutorial der zugeordneten Videoreihe ausdrücklich genannt wird.",
+  "gameplay": "Die Fähre sinkt unter dem Einfluss der Schwerkraft. Durch gezielten Schub lässt sich der Fall abbremsen, während seitliche Bewegungen beim Anflug auf eine Plattform helfen. Dabei muss der Treibstoff im Blick bleiben: Jeder Schub verbraucht Vorräte. Eine erfolgreiche Landung bringt Punkte und füllt den Tank wieder auf. Die drei Landeplätze unterscheiden sich in ihrer Schwierigkeit und ihrer Punkteausbeute. Wer zu schnell aufsetzt oder das Gelände berührt, verliert das Fahrzeug. Der Spielablauf wiederholt sich mit weiteren Landeversuchen; ein hoher Punktestand ist das zentrale Ziel. Tastatur und Joystick bieten jeweils eine Möglichkeit, seitlich zu steuern und den Schub auszulösen. Im Vergleich zu umfangreichen Weltraumspielen liegt die Herausforderung nicht in Erkundung oder Kämpfen, sondern in der präzisen Ausführung eines kurzen Manövers.",
+  "strengths": [
+    {"text": "Cheeky Commodore Gamer hebt das Zusammenspiel aus Schwerkraft, Schub und begrenztem Treibstoff als Herausforderung der C64-Fassung hervor.", "source": 0},
+    {"text": "C64-Wiki-Nutzer Worf schätzt die grafische Umsetzung und die Ansteuerung verschiedener Landeplätze im Vergleich zu früheren Landespielen.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "C64-Wiki-Nutzer Rockford empfindet den unveränderten Bildschirm und die Wiederholung der Landungen als eintönig.", "source": 1}
+  ],
+  "audience": "Jupiter Lander richtet sich an Interessierte an frühen Arcade- und Highscore-Spielen, die ein einfach verständliches Ziel mit präziser Steuerung verbinden möchten. Der Einstieg benötigt wenig Vorwissen, sichere Landungen erfordern jedoch Übung. Wer eine längere Handlung oder regelmäßig neue Umgebungen erwartet, findet hier bewusst einen sehr begrenzten Spielrahmen.",
+  "sources": [
+    {"title": "Cheeky Commodore Gamer: Jupiter Lander", "url": "https://www.cheekycommodoregamer.co.uk/games/jupiter-lander/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.cheekycommodoregamer.co.uk/games/jupiter-lander/", "attribution": "Cheeky Commodore Gamer", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "C64-Wiki: Jupiter Lander", "url": "https://www.c64-wiki.de/wiki/Jupiter_Lander", "language": "Deutsch", "license": "GNU FDL 1.2 oder später", "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen", "attribution": "C64-Wiki-Mitwirkende; Kommentare von Worf und Rockford", "changes": "Tatsachen und Einschätzungen zusammengefasst."}
+  ]
+}

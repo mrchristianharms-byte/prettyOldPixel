@@ -1,0 +1,49 @@
+{
+  "gameId": "burntime-ms-dos",
+  "overview": "Burntime verbindet Strategie und Überlebenskampf in einer verwüsteten Zukunft, in der einzelne Siedlungen über eine unwirtliche Landschaft verstreut liegen. Statt sich allein auf Gefechte zu konzentrieren, gilt es, Wasser und Nahrung zu sichern, Mitstreiter zu gewinnen und Orte gegen eine rivalisierende Partei zu behaupten. Der Reiz liegt in der Verbindung aus knappen Vorräten, Erkundung und dem schrittweisen Aufbau eines eigenen Einflussbereichs.",
+  "facts": [
+    "Genre: Strategie mit Überlebens- und Rollenspielelementen.",
+    "Plattformen: MS-DOS und Amiga; diese Seite behandelt den Katalogeintrag für MS-DOS.",
+    "Entwickler: Max Design; Erscheinungsjahr laut den beiden Quellen: 1993.",
+    "Der Erfahrungsbericht nennt eine Partie gegen einen Menschen oder einen computergesteuerten Gegner."
+  ],
+  "story": "Die Handlung setzt nach dem Zusammenbruch einer Zivilisation ein. In der unwirtlichen Umgebung sind sichere Orte und Vorräte entscheidend für das Überleben. Die Spielfigur reist zwischen Siedlungen, begegnet anderen Überlebenden und versucht, gegenüber einer konkurrierenden Macht die Oberhand zu gewinnen. Der Erfahrungsbericht von The CRPG Addict beschreibt eine Welt, in der selbst einfache Dinge wie Nahrung, sauberes Wasser und medizinische Hilfe wertvoll sind. Nicht jeder Ort bietet dieselben Möglichkeiten: Die verfügbaren Menschen und Vorräte beeinflussen, was eine Gruppe dort vorfindet. Eine fest erzählte Abfolge wichtiger Wendungen steht in den gelesenen Beschreibungen nicht im Mittelpunkt. Stattdessen entsteht der Verlauf aus den Entscheidungen über Reisen, Gefolgsleute und die Versorgung der besetzten Orte.",
+  "gameplay": "Auf einer Übersichtskarte werden Ziele für die nächste Reise gewählt. In den Orten kann die Spielfigur Gebäude erkunden, Gegenstände finden und mit Bewohnern sprechen. Manche Personen lassen sich als Begleiter gewinnen oder zur Sicherung eines Ortes zurücklassen. Ärzte, Techniker und Kämpfer erfüllen dabei unterschiedliche Aufgaben. Der Erfahrungsbericht schildert außerdem Handel und die Suche nach Bestandteilen für nützliche Vorrichtungen. Währenddessen müssen die Vorräte der Gruppe im Blick bleiben; eine unvorbereitete Reise kann Nahrung und Wasser kosten. Der Bericht beschreibt auch verseuchte Orte, die ohne geeigneten Schutz gefährlich sind. Feindliche Wesen und konkurrierende Kräfte stellen zusätzliche Hindernisse dar. Der Bericht beschreibt eine mausbasierte Bedienung und direkte Kämpfe durch Anklicken beweglicher Gegner. Er nennt DOS und Amiga, grenzt seine eigene gespielte Fassung aber nicht ausdrücklich ein; seine Detailbeobachtungen werden deshalb nicht als ausschließlich für DOS belegt ausgegeben.",
+  "strengths": [
+    {
+      "text": "The CRPG Addict hebt die Einbindung verschiedener Bewohner und die knappe Wirtschaft positiv hervor.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Im Erfahrungsbericht wird die mausbasierte Bedienung als umständlich kritisiert, insbesondere beim Wechsel zwischen Aktionen und beim Kampf gegen bewegliche Gegner.",
+      "source": 1
+    },
+    {
+      "text": "Der Autor empfand die Partie insgesamt als wenig motivierend und brach sie nach mehreren Stunden ab.",
+      "source": 1
+    }
+  ],
+  "audience": "Burntime richtet sich an Interessierte an älteren Strategiespielen, die eine düstere Überlebenswelt und die Verwaltung knapper Ressourcen reizvoll finden. Wer lieber unmittelbar kämpft, sollte bedenken, dass Reisen, Versorgung und das Gewinnen von Helfern viel Raum einnehmen. Der Erfahrungsbericht bezeichnet den Schwierigkeitsgrad als mittel, kritisiert aber die Bedienung deutlich; diese Einschätzung stammt aus einer nicht ausdrücklich nach Plattform eingegrenzten gespielten Partie.",
+  "sources": [
+    {
+      "title": "Wikipedia: Burntime, Version vom 20.12.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Burntime&oldid=273224848",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip und Katalogzuordnung geprüft; keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "The CRPG Addict: Game 438: Burntime, 25.10.2021",
+      "url": "https://crpgaddict.blogspot.com/2021/10/game-438-burntime-1993.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2021/10/game-438-burntime-1993.html",
+      "attribution": "The CRPG Addict",
+      "changes": "Selbst gespielten Erfahrungsbericht zum Spiel und zur Einordnung von DOS und Amiga gelesen; Tatsachen und zugeordnete Einschätzungen eigenständig deutsch formuliert. Die gespielte Plattform wird nicht ausdrücklich genannt."
+    }
+  ]
+}

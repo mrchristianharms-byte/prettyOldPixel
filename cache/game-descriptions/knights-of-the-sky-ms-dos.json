@@ -1,0 +1,25 @@
+{
+  "gameId": "knights-of-the-sky-ms-dos",
+  "overview": "Knights of the Sky ist eine First World-War-Flugsimulation von MicroProse. Der Spieler übernimmt einen Jagdflieger und jagt berühmte Gegner in einer Kampagne aus mehreren Missionsarten. Mehr als zwanzig Flugzeugtypen, Karten, Aufklärungsziele und Luftduelle prägen den Ablauf.",
+  "facts": [
+    "Genre: Erste-Weltkrieg-Flugsimulation.",
+    "Beschriebene Fassung: MS-DOS.",
+    "Publisher: MicroProse.",
+    "Veröffentlichungsjahr: 1990 laut GOG und DOS Game Club.",
+    "Mehrere Flugzeugtypen und Missionsarten."
+  ],
+  "story": "Die Kampagne versetzt den Spieler in die fliegerische Jagd nach bekannten deutschen Piloten. Nachrichten und Karten liefern Hinweise auf die Orte und Absichten des Gegners. Der Spieler führt Jagdflüge, Bodenangriffe und Bombenmissionen aus. Eine feste einzelne Romanhandlung fehlt; der Fortschritt ergibt sich aus Missionen und der Jagd nach Gegnern.",
+  "gameplay": "Der Spieler wählt Flugzeuge und missioniert in verschiedenen Rollen. Karten und realistische Geländeelemente unterstützen die Navigation. Die Missionen umfassen darunter Aufklärung, das Angreifen von Ballons, Bodenunterstützung und Luftduelle. Das Cockpit und die Flugsteuerung bilden eine für damalige PCs komplexe Simulation. DOS Game Club lobt die Ausrichtung auf MicroProses Flugspieltradition und nennt das Jahr 1990.",
+  "strengths": [
+    {"text":"DOS Game Club beschreibt das Spiel als gelungene MicroProse-Simulation mit umfangreichem Missions- und Luftkampfumfang.", "source": 1},
+    {"text":"GOG nennt Zwanzig Flugzeugtypen und Missionsarten als besonders abwechslungsreiche Spielinhalte.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text":"Die früheren Quellen nennen eine anspruchsvolle Kontrolle und eine lange Lernkurve; eine detaillierte zeitgenössische DOS-Wertung bleibt teilweise offen.", "source": 1}
+  ],
+  "audience": "Knights of the Sky richtet sich an Interessierte an historischen Flugsimulationen mit taktischer Missionenplanung. Die komplexen Flugeigenschaften und die lange Kampagne fordern Geduld. Gelegenheitsspieler sollten einen Einstieg in die Steuerung wählen.",
+  "sources": [
+    {"title":"GOG: Knights of the Sky","url":"https://www.gog.com/en/game/knights_of_the_sky","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.gog.com/en/game/knights_of_the_sky","attribution":"GOG","changes":"Spielumfang und Jahr zum Abgleich ausgewertet."},
+    {"title":"DOS Game Club: Knights of the Sky","url":"https://www.dosgameclub.com/knights-of-the-sky/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.dosgameclub.com/knights-of-the-sky/","attribution":"DOS Game Club","changes":"DOS-Fassung und eigene Podcast-Einschätzung ausgewertet."}
+  ]
+}

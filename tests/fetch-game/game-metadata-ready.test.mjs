@@ -17,7 +17,11 @@ test("freigegebene Originalspiele und beschreibungsbelegte Plattformen bleiben e
     ["f15-strike-eagle-ii", 1737, ["MS-DOS"]],
     ["labyrinth", 12175, ["C64"]],
     ["rogue", 1743, ["MS-DOS"]],
-    ["worms", 340, ["MS-DOS"]],
+    ["worms", 340, ["Amiga", "MS-DOS"]],
+    ["whale-s-voyage-ms-dos", 10545, ["Amiga", "MS-DOS"]],
+    ["winter-games", 1215, ["C64"]],
+    ["wizardry-proving-grounds-of-the-mad-overlord", 1209, ["MS-DOS"]],
+    ["zork-i", 50, ["MS-DOS"]],
     ["elite-plus-ms-dos", 3433, ["MS-DOS"]],
     ["bedlam-ms-dos", 3244, ["MS-DOS"]],
     ["strike-commander-ms-dos", 1365, ["MS-DOS"]],
@@ -40,6 +44,7 @@ test("vollständige Dump-Titel lösen die bestätigten Spiele mit plattformgebun
   const report = JSON.parse(await readFile(new URL("../../cache/game-metadata/local-dump/report.json", import.meta.url), "utf8"));
   for (const [id, mobyid, platforms] of [
     ["b-s-s-jane-seymour", 3066, ["MS-DOS", "Amiga"]],
+    ["cadaver", 1980, ["Amiga", "MS-DOS"]],
     ["chip-n-dale-nes", 10070, ["NES"]],
     ["darkwing-duck-nes", 8623, ["NES"]],
     ["dogfight-air-duel-ms-dos", 4226, ["MS-DOS"]],

@@ -1,0 +1,27 @@
+{
+  "gameId": "k240-amiga",
+  "overview": "K240 ist ein Amiga-Strategiespiel, das Kolonien auf Asteroiden verwaltet und gegen sechs außerirdische Mächte verteidigt. Die Wirtschaft benötigt Energie, Luft, Nahrung und Wasser ebenso wie Rohstoffe. Während sich das Management auf den langen Aufbau konzentriert, verlangt die Verteidigung taktische Entscheidungen, deren Steuerung stark eingeschränkt sein kann.",
+  "facts": [
+    "Genre: Echtzeit- und Koloniemanagement.",
+    "Beschriebene Fassung: Amiga, 1994.",
+    "Publisher: Gremlin Graphics.",
+    "Einzelspieler.",
+    "Asteroidenbau, Forschung, Handel und Schiffbau."
+  ],
+  "story": "Der Spieler verwaltet eine menschliche Kolonie im Jahr 2380 im Asteroidensektor K240. Das Gebäudegebiet des Anfangsasteroiden wird zum Ausgangspunkt einer größeren Wirtschaftsoperation. Sechs außerirdische Fraktionen kontrollieren benachbarte Gebiete oder greifen an. Das Ziel ist die Sicherung von Rohstoffen und die Verteidigung gegen konkurrierende Mächte. Eine feste Romanhandlung ist nicht vorhanden.",
+  "gameplay": "Auf Asteroiden werden Gebäude für Energie, Wasser, Nahrung und Produktion errichtet. Bergwerke fördern begrenzte Lagerstätten, die später erschöpft sein können. Mit neuen Schiffen, Sensoren und Verteidigungsanlagen lassen sich fremde Schiffe abwehren oder Kolonien angreifen. Die Tactical Mode-Funktion verbirgt Gebäude, bietet aber nur begrenzte Kontrolle über einzelne Schiffe. K240 kann durch Radioimpulse und Angriffe schnell vom Aufbau in die Krisenbewältigung wechseln.",
+  "strengths": [
+    {"text":"Tetracorp hebt den einzigartigen Aufbau um begrenzte Asteroiden, Verteilung knapper Ressourcen und überraschende Angriffe hervor.", "source": 0},
+    {"text":"Critical Moves lobt die größere Managementtiefe und die professionelle Balancierung des Kolonieaufbaus.", "source": 2}
+  ],
+  "weaknesses": [
+    {"text":"Tetracorp kritisiert die eingeschränkte taktische Steuerung, schwer zu bedienende Menüs und unklare Raumpunkte.", "source": 0},
+    {"text":"EmuNova nennt veraltete Grafiken und eine nur teilweise ausgereifte Fahrzeuganpassung.", "source": 1}
+  ],
+  "audience": "K240 spricht erfahrene Amiga-Strategie- und Managementspieler an, die Aufbau, Rohstoffe und taktische Angriffe kombinieren möchten. Die Bedienung und die mangelnde taktische Präzision verlangen Geduld.",
+  "sources": [
+    {"title":"Exploring K240: Design analysis","url":"https://tetracorp.github.io/k240/fun/design-analysis.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://tetracorp.github.io/k240/fun/design-analysis.html","attribution":"Exploring K240 / Tetracorp","changes":"Amiga-Mechanik und Stärken zusammengefasst."},
+    {"title":"EmuNova: Test du jeu K240","url":"https://emunova.net/amiga/games/k240/reviews/human-ktulu/","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://emunova.net/amiga/games/k240/reviews/human-ktulu/","attribution":"Human Ktulu / EmuNova","changes":"Eigene Amiga-Einschätzung zusammengefasst."},
+    {"title":"Critical Moves: K240","url":"https://criticalmovespodcast.com/k240/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://criticalmovespodcast.com/k240/","attribution":"Al / Critical Moves","changes":"Rückblickende Amiga-Analyse zusammengefasst."}
+  ]
+}

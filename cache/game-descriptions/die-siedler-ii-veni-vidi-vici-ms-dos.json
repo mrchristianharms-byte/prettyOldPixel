@@ -1,0 +1,35 @@
+{
+  "gameId": "die-siedler-ii-veni-vidi-vici-ms-dos",
+  "overview": "Die Siedler II: Veni, Vidi, Vici verbindet den Aufbau verzweigter Wirtschaftskreisläufe mit der Erkundung und Eroberung einer Karte. Eine gestrandete römische Besatzung errichtet Siedlungen, um ihren Weg fortzusetzen. Das DOS-Spiel von Blue Byte erschien 1996; es baut auf dem ersten Teil auf und stellt erneut die Versorgung zahlreicher Betriebe und den Transport von Waren in den Mittelpunkt.",
+  "facts": [
+    "Genre: Aufbau- und Echtzeitstrategie.",
+    "Beschriebene Fassung: MS-DOS-Grundspiel von 1996.",
+    "Entwickler und Publisher: Blue Byte.",
+    "Spielmodi: Einzelspieler und Mehrspieler am geteilten Bildschirm.",
+    "Die spätere Gold Edition enthält zusätzlich zur ursprünglichen Fassung eine Missions-CD.",
+    "Die Kampagne handelt von einer römischen Schiffsbesatzung."
+  ],
+  "story": "Ein römisches Schiff unter Kapitän Octavius strandet nach einem Sturm an einer unbekannten Küste. Die Besatzung muss die Umgebung nutzen, um eine neue Siedlung aufzubauen und weiterzukommen. Tagebucheinträge des Kapitäns begleiten die Kampagne und verbinden ihre einzelnen Missionen. Mit jeder neuen Gegend ergeben sich andere Bedingungen für die Versorgung und Ausdehnung der Siedlung. Die Handlung liefert damit einen Rahmen für den Aufbau, ohne die wirtschaftlichen Entscheidungen abzunehmen. Wo Häuser stehen, welche Betriebe zuerst arbeiten und wann eine Grenze erweitert wird, bestimmt der Verlauf der jeweiligen Karte.",
+  "gameplay": "Vom Hauptquartier aus werden Gebäude errichtet und mit Wegen verbunden. Auf diesen Strecken bringen Träger benötigte Materialien zu den Betrieben und transportieren fertige Waren weiter. Holz, Nahrung und andere Güter stehen am Anfang von Produktionsketten, die schließlich auch Werkzeuge und Waffen liefern. Neue Gebäude benötigen geeignete Plätze und Versorgung; Engpässe können sich deshalb auf mehrere Bereiche der Siedlung auswirken. Militärische Gebäude erweitern das eigene Gebiet und ermöglichen Auseinandersetzungen mit benachbarten Siedlungen. In der Kampagne führt der Weg zum nächsten Abschnitt über ein Portal, das zunächst erreicht werden muss. Die Karten verlangen dafür schrittweisen Ausbau und die Erkundung der Umgebung. Die später veröffentlichte Gold Edition ergänzt das Grundspiel um Inhalte der Missions-CD; deren zusätzlicher Umfang wird hier nicht als Bestandteil der ursprünglichen Ausgabe vorausgesetzt.",
+  "audience": "Die Siedler II eignet sich für Fans von Aufbau- und Wirtschaftsspielen, die eine Siedlung über längere Zeit entwickeln und den Weg ihrer Waren im Blick behalten möchten. Wie im Vorgänger sind Ressourcen, Bauplätze und die Verbindung der Betriebe entscheidend. Die Kampagne bietet dazu ein erkennbares Reiseziel und einzelne Aufgaben; Kämpfe und die Ausdehnung des Gebiets gehören ebenfalls zum Spiel.",
+  "sources": [
+    {
+      "title": "Wikipedia: Die Siedler II, Version vom 06.10.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Die_Siedler_II_%E2%80%93_Veni%2C_Vidi%2C_Vici&oldid=271088314",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Handlung und Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "GOG: The Settlers 2: Gold Edition",
+      "url": "https://www.gog.com/en/game/the_settlers_2_gold_edition",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/the_settlers_2_gold_edition",
+      "attribution": "GOG / Ubisoft",
+      "changes": "Grundprinzip und spätere Ausgabe abgeglichen."
+    }
+  ]
+}

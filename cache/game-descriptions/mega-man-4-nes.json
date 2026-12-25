@@ -1,0 +1,11 @@
+{
+  "gameId": "mega-man-4-nes",
+  "overview": "Mega Man 4 ist ein NES-Actionspiel von 1991 mit acht wählbaren Robot-Master-Stufen. Die neue aufladbare Mega-Buster-Energy veränderte die Waffenbalance. Die zweite Festung und neue Hilfsgegenstände erweiterten die Handlung.",
+  "facts": ["Genre: 2D-Actionplattformspiel.", "NES-Fassung von 1991.", "Entwickler und Publisher: Capcom.", "Einzelspieler.", "Mega Buster, Eddie und Flip-Top."],
+  "story": "Dr. Cossack scheint hinter einer neuen Roboterbedrohung zu stehen. Wie in der Serie stellt sich später Dr. Wily als eigentliche Bedrohung heraus.",
+  "gameplay": "Mega Man kann Standardstrahlen aufladen und Bosswaffen einsetzen. Hidden Items und die zweite Festung erweitern die Länge.",
+  "strengths": [{"text":"IGN lobt die solide Basis, die Mega-Buster-Funktion und die zweite Festung.", "source": 0},{"text":"Hogan Reviews nennt Level- und Waffenvielfalt als tragende Elemente.", "source": 1}],
+  "weaknesses": [{"text":"IGN kritisiert schwache Bosswaffen und eine unausgewogene Spielbalance.", "source": 0},{"text":"Musik und Leveldesign werden teilweise als schwächer als in Vorgängern beschrieben.", "source": 1}],
+  "audience": "Mega Man 4 eignet sich für Fans der NES-Serie, die mit einer etwas anderen Waffenbalance zurechtkommen.",
+  "sources": [{"title":"Lucas M. Thomas: Mega Man 4 Review","url":"https://www.ign.com/articles/2010/04/23/mega-man-4-review","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.ign.com/articles/2010/04/23/mega-man-4-review","attribution":"Lucas M. Thomas / IGN","changes":"NES-Fassung und Bewertung zusammengefasst."},{"title":"Hogan Reviews: Mega Man 4 NES Review","url":"https://hoganreviews.co.uk/2018/09/22/mega-man-4-nes-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://hoganreviews.co.uk/2018/09/22/mega-man-4-nes-review/","attribution":"Hogan Reviews","changes":"Eigene Rückschau auf NES-Fassung zusammengefasst."}]
+}

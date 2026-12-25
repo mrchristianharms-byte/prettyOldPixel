@@ -1,0 +1,60 @@
+{
+  "gameId": "1942-the-pacific-air-war-gold-ms-dos",
+  "overview": "1942: The Pacific Air War verbindet eine Flugsimulation mit Luft- und Seegefechten im Pazifik des Zweiten Weltkriegs. Neben einzelnen Einsätzen gibt es länger angelegte Karrieren und einen strategischen Spielmodus. Die Gold-Ausgabe vereint das Grundspiel mit der Scenario-Erweiterung und ergänzt unter anderem weitere Flugzeuge.",
+  "facts": [
+    "Genre des Grundspiels: Flugsimulation.",
+    "Plattform des Grundspiels: MS-DOS.",
+    "Entwicklung und Veröffentlichung des Grundspiels: MicroProse.",
+    "Erscheinungsjahr des Grundspiels: 1994; Gold-Ausgabe später.",
+    "Spielmodi: Einzelspieler; Mehrspieler über Modem oder Verbindungskabel."
+  ],
+  "story": "Der historische Rahmen ist der Pazifikkrieg zwischen den Vereinigten Staaten und Japan. Statt einer Handlung um eine erfundene Hauptfigur stehen militärische Einsätze aus Sicht der jeweiligen Seite im Vordergrund. Das Grundspiel behandelt laut Wikipedia den Zeitraum von 1942 bis 1945; die Scenario-Erweiterung ergänzt unter anderem Schauplätze auf den Philippinen und in Neuguinea.",
+  "gameplay": "Spieler wählen einzelne Missionen oder eine Pilotenkarriere und fliegen für die amerikanische oder japanische Seite. Zu den Aufgaben gehören Luftkämpfe, Geleitschutz sowie Angriffe auf Boden- und Seeziele. Im strategischen Modus lassen sich Flotten und Luftstützpunkte auf einer Karte verwalten; während eines Gefechts kann man in ein Cockpit wechseln. Schwierigkeits- und Realismuseinstellungen passen die Anforderungen an. Die Scenario-Erweiterung bringt zusätzliche Flugzeuge und Einsätze für amerikanische und japanische Armeeflieger. Abgeschlossene Missionen lassen sich mit einem Werkzeug aus verschiedenen Perspektiven betrachten und bearbeiten.",
+  "strengths": [
+    { "text": "Dedoimedo lobt die Auswahl an Flugzeugen und Karrierewegen sowie die Unterschiede im Flugverhalten.", "source": 1 },
+    { "text": "Die vielfältigen Realismuseinstellungen und die wiederholbaren Karrieren tragen nach Dedoimedos Einschätzung zum langfristigen Spielreiz bei.", "source": 1 }
+  ],
+  "weaknesses": [
+    { "text": "Dedoimedo berichtet von einzelnen fehlerhaften Missionen, etwa ungünstigen Startbedingungen oder einer fehlenden Karte.", "source": 1 },
+    { "text": "Beim Spielen über DOSBox hatte der Autor technische Schwierigkeiten und fand entfernte Flugzeuge auf der niedrig aufgelösten Darstellung teils schwer zu erkennen.", "source": 1 }
+  ],
+  "audience": "Die Gold-Ausgabe eignet sich für Interessierte an historischen Flugsimulationen, die zwischen Cockpit und strategischer Perspektive wechseln möchten. Wer wie bei Aces of the Pacific verschiedene Flugzeuge und längere Karrieren sucht, findet hier vergleichbare Themen; einstellbarer Realismus erleichtert den Einstieg, ersetzt aber nicht die Beschäftigung mit der Steuerung.",
+  "sources": [
+    {
+      "title": "1942: The Pacific Air War – englischsprachige Wikipedia, Version vom 19. September 2025",
+      "url": "https://en.wikipedia.org/wiki/1942:_The_Pacific_Air_War?oldid=1312268518",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia contributors; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Ins Deutsche übertragen, zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    },
+    {
+      "title": "Dedoimedo: Revisiting old classics – 1942: The Pacific Air War",
+      "url": "https://www.dedoimedo.com/games/1942-paw-dos-simulator.html",
+      "language": "Englisch",
+      "license": "CC BY-NC-ND 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "attribution": "Igor Ljubuncic, Dedoimedo, 12. Juni 2026",
+      "changes": "Für Fakten und zugeordnete Rezensionseinschätzungen ausgewertet; keine Textübernahme."
+    },
+    {
+      "title": "DOS Days: 1942: The Pacific Air War",
+      "url": "https://dosdays.co.uk/topics/Games/game_1942paw.php",
+      "language": "Englisch",
+      "license": "Urheberrechtlich geschützt",
+      "licenseUrl": "https://dosdays.co.uk/topics/Games/game_1942paw.php",
+      "attribution": "DOS Days",
+      "changes": "Gold-Ausgabe und Spielmerkmale als Fakten abgeglichen; keine Textübernahme."
+    },
+    {
+      "title": "Squakenet: 1942: The Pacific Air War",
+      "url": "https://www.squakenet.com/game/1942-the-pacific-air-war/",
+      "language": "Englisch",
+      "license": "Urheberrechtlich geschützt",
+      "licenseUrl": "https://www.squakenet.com/game/1942-the-pacific-air-war/",
+      "attribution": "Squakenet",
+      "changes": "Spielmodi des Grundspiels abgeglichen; die besprochene Fassung ist nicht eindeutig als Gold ausgewiesen. Keine Textübernahme."
+    }
+  ]
+}

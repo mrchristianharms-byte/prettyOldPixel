@@ -1,0 +1,63 @@
+{
+  "gameId": "hyperspace-delivery-service",
+  "overview": "Hyperspace Delivery Service verbindet eine Reise durch den Weltraum mit Handel, Ressourcenverwaltung und kurzen Actioneinlagen. Als Kapitän eines Frachters soll man eine Lieferung ans Ziel bringen und dabei Mannschaft, Vorräte und Schiff durch unvorhergesehene Zwischenfälle steuern. Die Mischung aus Wirtschaftsentscheidungen und Kämpfen ist im Stil älterer PC-Spiele gestaltet.",
+  "facts": [
+    "Genre: Weltraum-Abenteuer mit Strategie-, Handels- und Actionelementen.",
+    "Beschriebene Fassung: Windows-PC; Steam führt auch macOS und Linux.",
+    "Entwickler und Publisher: Zotnip.",
+    "Veröffentlichung der Steam-Fassung: 5. Juni 2019.",
+    "Spielmodus: Einzelspieler; ein zusätzlicher harter Modus arbeitet mit dauerhaftem Scheitern."
+  ],
+  "story": "Ein Lieferauftrag führt die Besatzung zum entfernten Planeten Miridian V. Der Weg dorthin besteht aus mehreren Etappen und verlangt mehr als die Bedienung des Raumschiffs: Die Crew muss unterwegs versorgt und die Fracht rechtzeitig abgeliefert werden. Begegnungen mit anderen Schiffen und Gefahren im All können die Planung verändern. Neben dem eigentlichen Auftrag bieten sich weitere Arbeiten und Handelsmöglichkeiten an. Die Reise und die Entscheidungen der Mannschaft stehen im Vordergrund; eine ausführliche Handlung wird dafür nicht vorausgesetzt.",
+  "gameplay": "Vor jedem Sprung muss ausreichend Treibstoff, Nahrung und Sauerstoff vorhanden sein. Geld wird unter anderem für Nachschub und Reparaturen benötigt; Handel und zusätzliche Aufträge können dabei helfen. Die Route führt von Station zu Station, wobei Zeit und Ressourcen gegeneinander abgewogen werden. Zufallsereignisse stellen die Crew vor Entscheidungen, deren Folgen unterschiedlich ausfallen können. Einzelne Besatzungsmitglieder besitzen Fähigkeiten, die bei solchen Situationen oder auf Außeneinsätzen eine Rolle spielen. Neben der Verwaltung gibt es Abschnitte aus der Ego-Perspektive, etwa gegen Roboter, sowie direkt gesteuerte Gefechte mit dem Schiff. Rock Paper Shotgun beschreibt die Verbindung von Planung, Routine und unvorhergesehenen Ereignissen anhand eines frühen eigenen Spieleindrucks. Wer ein höheres Risiko bevorzugt, kann den Modus mit dauerhaftem Scheitern wählen.",
+  "strengths": [
+    {
+      "text": "WorthPlaying hebt hervor, dass Handelspreise und zusätzliche Aufträge den Entscheidungen über die knappen Vorräte zusätzliche Tiefe geben.",
+      "source": 1
+    },
+    {
+      "text": "Dominic Tarason findet bei Rock Paper Shotgun die Verbindung von Planung, Routine und überraschenden Ereignissen interessant; sein Artikel beruht allerdings auf einem kurzen Spieleindruck.",
+      "source": 2
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "WorthPlaying sieht die Auswahl zufälliger Ereignisse und damit den längerfristigen Umfang begrenzt; Reiseziele und erzählerischer Rahmen bleiben demnach gleich.",
+      "source": 1
+    },
+    {
+      "text": "Wer ein durchgehend actionreiches Weltraumabenteuer erwartet, bekommt laut WorthPlaying stattdessen vor allem Ressourcenverwaltung und Handel.",
+      "source": 1
+    }
+  ],
+  "audience": "Das Spiel richtet sich an Menschen, die gerne Vorräte verwalten, Handelsentscheidungen treffen und eine Mannschaft durch wechselnde Situationen bringen. WorthPlaying vergleicht den Rahmen mit The Oregon Trail, betont aber die stärkere Rolle des Handels. Die Actioneinlagen sorgen für Abwechslung, stehen jedoch nicht dauerhaft im Mittelpunkt. Der zusätzliche Modus mit dauerhaftem Scheitern bietet sich für erfahrene Spielerinnen und Spieler an, die höhere Risiken suchen.",
+  "sources": [
+    {
+      "title": "Zotnip: Hyperspace Delivery Service, Steam",
+      "url": "https://store.steampowered.com/app/876320/Hyperspace_Delivery_Service/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://store.steampowered.com/app/876320/Hyperspace_Delivery_Service/",
+      "attribution": "Zotnip / Steam",
+      "changes": "Tatsachen abgeglichen."
+    },
+    {
+      "title": "WorthPlaying: PC Review, 02.10.2019",
+      "url": "https://worthplaying.com/article/2019/10/2/reviews/116375-pc-review-hyperspace-delivery-service/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://worthplaying.com/article/2019/10/2/reviews/116375-pc-review-hyperspace-delivery-service/",
+      "attribution": "WorthPlaying",
+      "changes": "Tatsachen abgeglichen; Einschätzungen zugeordnet."
+    },
+    {
+      "title": "Dominic Tarason: Hyperspace Delivery Service, Rock Paper Shotgun, 05.06.2019",
+      "url": "https://www.rockpapershotgun.com/dos-era-space-hybrid-hyperspace-delivery-service-is-out-now",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.rockpapershotgun.com/dos-era-space-hybrid-hyperspace-delivery-service-is-out-now",
+      "attribution": "Dominic Tarason / Rock Paper Shotgun",
+      "changes": "Tatsachen abgeglichen; Spieleindruck zugeordnet."
+    }
+  ]
+}

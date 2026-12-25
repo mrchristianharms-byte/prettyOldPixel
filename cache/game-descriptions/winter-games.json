@@ -1,0 +1,11 @@
+{
+  "gameId":"winter-games",
+  "overview":"Winter Games ist eine C64-Sporteserie von Epyx aus dem Jahr 1985/1986. Der Spieler nimmt an Wintersportdisziplinen teil.",
+  "facts":["Genre: Sportwettkampf.","C64-Fassung 1985/1986.","Einzel- und Mehrspielermodi.","Biathlon, Eiskunstlauf, Skifliegen, Bob und weitere."],
+  "story":"Keine erzählte Handlung. Ziel ist eine globale Medaillenwertung.",
+  "gameplay":"Timing, Tastendruck und Joystickrhythmus entscheiden über Geschwindigkeit und Sprung.",
+  "strengths":[{"text":"Nintendo Life lobt die große Auswahl und die Mehrspielerdynamik.","source":0},{"text":"Retro-Gamer nennt Disziplinenvielfalt und Sportadrenalin als Stärken.","source":1}],
+  "weaknesses":[{"text":"Nintendo Life kritisiert die schwächeren Eis-Programme und begrenzte Mehrspielermodi.","source":0}],
+  "audience":"Geeignet für C64-Sportfans und lokale Wettkämpfe.",
+  "sources":[{"title":"Nintendo Life: Winter Games Review","url":"https://www.nintendolife.com/reviews/2009/02/winter_games_virtual_console","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.nintendolife.com/reviews/2009/02/winter_games_virtual_console","attribution":"Mat Allen / Nintendo Life","changes":"C64-Sportmodus und Kritik zusammengefasst."},{"title":"C64-Wiki: Winter Games","url":"https://www.c64-wiki.de/wiki/Winter_Games","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Disziplinen und Fassung kontrolliert."}]
+}

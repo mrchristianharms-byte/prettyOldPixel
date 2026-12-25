@@ -1,0 +1,11 @@
+{
+  "gameId":"the-goonies-c64",
+  "overview":"The Goonies für C64 ist ein 1985 erschienenes zweispielerfähiges Action-Adventure. In acht Bildschirmen müssen zwei Goonies zusammenarbeiten, Räume lösen und die Fratellis ablenken.",
+  "facts":["Genre: Action-Puzzle.","C64-Fassung von 1985.","Entwickler: Datasoft.","Einzel- oder Zweispielermodus.","Acht Bildschirme und kooperative Rätsel."],
+  "story":"Das Spiel greift die Rahmenhandlung des Kinofilms auf. Die Goonies müssen Hindernisse überwinden und aus dem Haus entkommen.",
+  "gameplay":"Ein Spieler wechselt im Einzelspielermodus zwischen zwei Figuren. Im Koop steuern beide gleichzeitig. Geld-, Stuhl-, Wasserkühler- und Trappenmechaniken erfordern bestimmte Reihenfolgen.",
+  "strengths":[{"text":"The King of Grabs lobt die Bildschirmerätsel und die Kooperationsmöglichkeiten.","source":0},{"text":"Hardcore Gaming 101 nennt die Teammechanik als frühes Puzzle-Koop-Konzept.","source":1}],
+  "weaknesses":[{"text":"Beide Quellen nennen die Steuerung schwierig und das Spiel bei Toten unvergänglich.","source":0},{"text":"Grafik und Ton sind technisch einfach.","source":0}],
+  "audience":"Geeignet für C64-Fans, die kurze Puzzle-Action mit Teamwechsel suchen.",
+  "sources":[{"title":"The King of Grabs: The Goonies C64","url":"https://thekingofgrabs.com/2021/09/26/the-goonies-commodore-64/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://thekingofgrabs.com/2021/09/26/the-goonies-commodore-64/","attribution":"Mallo / The King of Grabs","changes":"C64-Fassung, Rätsel und Kritik zusammengefasst."},{"title":"Hardcore Gaming 101: The Goonies US/EU Computer","url":"https://hardcoregaming101.net/the-goonies-us-eu-computer/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://hardcoregaming101.net/the-goonies-us-eu-computer/","attribution":"Kurt Kalata / Hardcore Gaming 101","changes":"C64-/Computermechanik und Plattformvergleich zusammengefasst."},{"title":"C64-Wiki: The Goonies","url":"https://www.c64-wiki.de/wiki/The_Goonies","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Tatsachen zur C64-Fassung kontrolliert."}]
+}

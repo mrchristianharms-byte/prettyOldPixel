@@ -1,0 +1,44 @@
+{
+  "gameId": "battle-isle-2-ms-dos",
+  "overview": "Battle Isle 2 ist ein rundenbasiertes Strategiespiel von Blue Byte, das in Nordamerika als Battle Isle 2200 angekündigt wurde. Auf dem Planeten Chromos führt man Einheiten über Karten mit sechseckigen Feldern und versucht, die Ziele einzelner Missionen zu erreichen. Dabei zählen nicht nur Angriffe: Aufklärung, Versorgung und der Einsatz verschiedener Land-, Luft- und Seeeinheiten wirken sich ebenfalls auf die Planung aus.",
+  "facts": [
+    "Genre: rundenbasierte Strategie auf einer Karte mit Hexfeldern.",
+    "Beschriebene Plattform: MS-DOS; der zeitgenössische Test behandelt die Diskettenversion 1.0.",
+    "Entwickler und europäischer Publisher: Blue Byte.",
+    "Nordamerikanischer Titel: Battle Isle 2200; als dortiger Publisher wurde Accolade angekündigt.",
+    "Erscheinungsjahr: 1994.",
+    "Spielmodi: Kampagne gegen den Computer und einzelne Karten, auch mit mehreren Personen an einem Rechner."
+  ],
+  "story": "Schauplatz ist der fiktive Planet Chromos, auf dem ein Krieg gegen Titan Net geführt wird. Die Kampagne verbindet mehrere Missionen mit unterschiedlichen Zielen. Zwischensequenzen und Meldungen während der Einsätze liefern Hintergrund und Informationen zur jeweiligen Lage. Im Mittelpunkt stehen dabei die Entscheidungen auf dem Schlachtfeld: Welche Truppen stehen zur Verfügung und wie lässt sich das nächste Ziel erreichen?",
+  "gameplay": "Die Parteien erteilen ihre Befehle abwechselnd. Während des eigenen Zuges lassen sich Einheiten bewegen und, je nach ihren Eigenschaften, für Angriffe oder andere Aufgaben einsetzen. Manche Fahrzeuge eignen sich etwa zur Aufklärung oder zum Transport, andere tragen schwere Waffen. Fabriken, Häfen und Flugplätze ermöglichen den Bau weiterer Einheiten; für beschädigte Truppen stehen Reparaturmöglichkeiten bereit. Treibstoff und Munition müssen nachgefüllt werden, damit die Verbände beweglich und einsatzfähig bleiben. Aufklärung begrenzt, was man von der Karte und den gegnerischen Stellungen sehen kann. Auch das Wetter beeinflusst laut dem zeitgenössischen Test Bewegung, Kampf und Sicht. Neben der Kampagne gegen den Computer gibt es einzelne Karten mit einstellbaren Bündnissen. Mehrere Menschen können in der getesteten Diskettenfassung abwechselnd am selben Rechner spielen; eine Netzwerkfunktion beschreibt der Test für diese Fassung nicht.",
+  "audience": "Das Spiel richtet sich an Interessierte an rundenbasierter Militärstrategie, die ihre Züge planen und unterschiedliche Einheiten zusammen einsetzen möchten. Neben Gefechten gehören Logistik und das Erkunden der Karte zu den Aufgaben. Die Diskettenfassung bietet laut Test mehrere Schwierigkeitsstufen und eine Kampagne gegen den Computer. Eine verlässlich belegte Spielzeit oder Altersfreigabe für diese Ausgabe wird hier nicht angegeben.",
+  "sources": [
+    {
+      "title": "Martin Deppe: Hall of Fame: Battle Isle 2, GameStar, 8. April 2012",
+      "url": "https://www.gamestar.de/artikel/hall-of-fame-battle-isle-2-rundentaktik-made-im-ruhrpott,2566551.html",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gamestar.de/artikel/hall-of-fame-battle-isle-2-rundentaktik-made-im-ruhrpott,2566551.html",
+      "attribution": "Martin Deppe / GameStar",
+      "changes": "Rückblick zum Abgleich einzelner Tatsachen genutzt; keine Textpassagen oder Wertungen übernommen."
+    },
+    {
+      "title": "Richard Abbott: Battle Isle 2, Game Bytes Nr. 20, 1994",
+      "url": "https://www.ibiblio.org/GameBytes/issue20/greviews/bi2.html",
+      "language": "Englisch",
+      "license": "Alle Rechte vorbehalten",
+      "licenseUrl": "https://www.ibiblio.org/GameBytes/issue20/greviews/bi2.html",
+      "attribution": "Richard Abbott / Game Bytes Magazine",
+      "changes": "Zeitgenössischen Test der PC-Diskettenversion 1.0 zum Fakten- und Titelabgleich geprüft; keine Bewertungen oder Textpassagen übernommen."
+    },
+    {
+      "title": "DSE76: Battle Isle : la série, Seite 2, Grospixels, 24. September 2015",
+      "url": "https://grospixels.com/site/bisle2.php",
+      "language": "Französisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://grospixels.com/site/bisle2.php",
+      "attribution": "DSE76 / Grospixels; Autorenname und Datum auf der ersten Seite des Dossiers",
+      "changes": "Französischen Rückblick zur PC-Fassung zum Tatsachenabgleich genutzt; keine Textpassagen oder Wertungen übernommen."
+    }
+  ]
+}

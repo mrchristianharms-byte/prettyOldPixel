@@ -1,0 +1,50 @@
+{
+  "gameId": "aces-of-the-deep-ms-dos",
+  "overview": "Aces of the Deep ist eine U-Boot-Simulation über Einsätze im Atlantik während des Zweiten Weltkriegs. Als Kommandant eines deutschen U-Boots plant man Patrouillen, bedient die Stationen des Bootes und begegnet Handelsschiffen und ihren bewaffneten Begleitern.",
+  "facts": [
+    "Genre: historische U-Boot- und Marinesimulation.",
+    "Plattform der hier beschriebenen Ausgabe: MS-DOS.",
+    "Entwickler: Dynamix; Publisher: Sierra.",
+    "Erscheinungsjahr: 1994.",
+    "Spielmodus: Einzelspieler.",
+    "USK: ab 16 Jahren laut Wikipedia."
+  ],
+  "story": "Die Simulation ist in der Atlantikschlacht des Zweiten Weltkriegs angesiedelt und schildert die Einsätze aus der Perspektive eines deutschen U-Boot-Kommandanten. Die Einsatzgebiete erstrecken sich unter anderem von der Nordsee bis zum Golf von Mexiko. Eine fortlaufende persönliche Geschichte steht nicht im Mittelpunkt. Im Karrieremodus führen mehrere Patrouillen durch verschiedene Kriegsphasen, in denen sich Technik und Abwehrmaßnahmen der Gegner verändern.",
+  "gameplay": "Neben einzelnen Missionen bietet Aces of the Deep eine Karriere mit wiederholten Patrouillen. Von der Kommandozentrale aus erreicht man verschiedene Stationen des Bootes, darunter Brücke, Periskop und Torpedoraum; Standardmanöver lassen sich auch über ein Menü befehlen. Schiffe können mit Torpedos oder dem Deckgeschütz angegriffen werden. Gefährlich werden insbesondere bewaffnete Geleite und Luftunterstützung, denen das U-Boot ausweichen muss. Im Verlauf der Karriere verändern neue Ausrüstung und gegnerische Verfahren die Bedingungen. Die spätere Windows-Neuauflage Command: Aces of the Deep ist von der DOS-Fassung zu unterscheiden.",
+  "strengths": [
+    { "text": "Die ASM hob laut Wikipedia die stimmige Atmosphäre durch Grafik und Handlung hervor.", "source": 0 }
+  ],
+  "weaknesses": [
+    { "text": "Die ASM sah laut Wikipedia einen möglichen Zielkonflikt zwischen historischer Simulation und unmittelbarer Action.", "source": 0 }
+  ],
+  "audience": "Das Spiel richtet sich an Interessierte an historischen Marinesimulationen, die mehrere Stationen eines U-Boots bedienen und länger angelegte Patrouillen spielen möchten. Wer schnelle, ununterbrochene Action sucht, sollte den Schwerpunkt auf Simulation und Karriere beachten.",
+  "sources": [
+    {
+      "title": "Aces of the Deep – deutschsprachige Wikipedia, Version vom 15. November 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Aces_of_the_Deep&oldid=272174671",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    },
+    {
+      "title": "Aces of the Deep – englischsprachige Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?title=Aces_of_the_Deep&oldid=1344486474",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Erscheinungsjahr abgeglichen."
+    },
+    {
+      "title": "Aces of the Deep – französischsprachige Wikipedia",
+      "url": "https://fr.wikipedia.org/w/index.php?title=Aces_of_the_Deep&oldid=241183467",
+      "language": "Französisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Erscheinungsjahr abgeglichen."
+    }
+  ]
+}

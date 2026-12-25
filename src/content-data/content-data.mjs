@@ -14,6 +14,7 @@ import { extractVideoDetails } from "./site-video-details.mjs";
 import { extractBlaetterabendVideos } from "../extra-data/generate-blaetterabend.mjs";
 import { magazineGuests } from "./site-magazine-guests.mjs";
 import { loadGameDiscussions } from "./site-game-discussions.mjs";
+import { loadGameDescriptions } from "./game-descriptions.mjs";
 import { attachMagazineLogo, loadMagazineLogos } from "../fetch-magazine/kultmags-logos.mjs";
 import { addAmrLinks, loadAmrCatalog } from "../fetch-magazine/fetch-amr.mjs";
 import { addPcgamesdatabaseLinks, loadPcgamesdatabaseCatalog } from "../fetch-magazine/fetch-pcgamesdatabase.mjs";
@@ -634,6 +635,8 @@ export async function loadContentData(cacheDirectory, options) {
   const amr = await loadAmrCatalog({ cacheDir: path.join(cacheDirectory, "amr"), cachedOnly: true, optional: true });
   if (Array.isArray(magazines.videos)) addAmrLinks(magazines.videos, amr);
   const model = normalizeSources({ videos, playlists, magazines }, options);
+  await loadGameDescriptions(model, undefined, (options?.games ?? gameDefinitions).map((game) => game.id),
+    path.join(cacheDirectory, "game-descriptions"));
   let metadata;
   try {
     metadata = await loadReadyGameMetadata({ cacheDir: path.join(cacheDirectory, "game-metadata") });

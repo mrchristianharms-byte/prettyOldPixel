@@ -1,0 +1,27 @@
+{
+  "gameId": "hacker-c64",
+  "overview": "Hacker ist ein 1985 erschienenes grafisches Abenteuer für den C64. Die Mission beginnt mit einem geheimnisvollen Login und führt in ein ferngesteuertes Robotfahrzeug. Ohne Anleitung muss der Spieler die Systeme, Städte und Agenten durch Ausprobieren erschließen. Eine Mischung aus Text, Karte und Tunnelansicht prägt das rätselhafte Spiel.",
+  "facts": [
+    "Genre: Grafik-Adventure und Rätselspiel.",
+    "Beschriebene Fassung: Commodore 64.",
+    "Entwickler: Steve Cartwright.",
+    "Publisher: Activision.",
+    "Einzelspieler; Tastatur und Joystick."
+  ],
+  "story": "Der Spieler dringt in das Netzwerk der Firma Magma ein und erhält Kontrolle über eine ferngesteuerte Einheit. Die Firma behauptet, ein wichtiger Bericht sei gestohlen und in zehn Teilen über Agenten weltweit verteilt. Das Ziel besteht darin, diese Teile zu beschaffen und vor dem Zugriff anderer Stellen zu sichern. Die eigentliche Darstellung beginnt ohne erläuternde Spielanleitung, wodurch Rätsel, Tunnelsystem und Mission nach und nach offenbart werden.",
+  "gameplay": "Nach dem Login startet ein Systemtest, gefolgt von einer Karte, auf der ein fernbedientes Fahrzeug navigiert wird. An verschiedenen Orten trifft der Spieler auf Agenten und tauscht Gegenstände oder Bargeld gegen Dokumentteile. Das Tunnelsystem ist labyrinthartig. Die Roboterfunktion verschlechtert sich, wenn Teile des Geräts ausfallen. Die Mission verlangt Karten, Experimente und genaue Zeitplanung. Sashanan beschreibt bei GameFAQs die anfängliche Mystik als eigentlichen Reiz; Hacker war ursprünglich bewusst fast ohne Anleitung verkauft.",
+  "strengths": [
+    {"text":"Sashanan hebt bei GameFAQs die konsequente Mystik und die langsame Enthüllung der Mission als Besonderheit hervor.", "source": 2},
+    {"text":"Die C64-Wiki und zeitgenössische Wertungen nennen die ungewöhnliche Kombination aus Login, Karte und Robotersteuerung als originelle Idee.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text":"Sashanan kritisiert die sehr einfache Bewegung und die hohe Geduld, die eine fast perfekte Lösung erfordert.", "source": 2},
+    {"text":"Die fehlende Anleitung macht das Spiel laut C64-Rückblicken schwer zugänglich und erschwert erste Fortschritte.", "source": 0}
+  ],
+  "audience": "Hacker ist für Menschen geeignet, die Rätsel durch Ausprobieren und Kartenerstellung lösen möchten. Wer klare Tutorials oder häufige Fortschrittsinformationen erwartet, wird mit der absichtlich verschlüsselten Einführung Probleme haben.",
+  "sources": [
+    {"title":"C64-Wiki: Hacker","url":"https://www.c64-wiki.de/wiki/Hacker","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Spielablauf zusammengefasst."},
+    {"title":"Cheeky Commodore Gamer: Hacker","url":"https://www.cheekycommodoregamer.co.uk/games/hacker/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.cheekycommodoregamer.co.uk/games/hacker/","attribution":"Cheeky Commodore Gamer","changes":"C64-Fassung und technische Fakten ausgewertet."},
+    {"title":"Sashanan: Hacker – Review","url":"https://gamefaqs.gamespot.com/c64/564155-hacker/reviews/128266","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://gamefaqs.gamespot.com/c64/564155-hacker/reviews/128266","attribution":"Sashanan / GameFAQs","changes":"Eigene Spielbewertung sinngemäß zusammengefasst."}
+  ]
+}

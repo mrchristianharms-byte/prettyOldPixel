@@ -1,0 +1,11 @@
+{
+  "gameId":"tau-ceti",
+  "overview":"Tau Ceti ist ein 1986 erschienener C64-/Atari-800-Action-Shooter mit Weltraum- und Planetendomänen. Der Spieler verteidigt eine Kolonie gegen feindliche Maschinen und erkundet Missionen auf dem fernen Planeten.",
+  "facts":["Genre: 3D-Shooter und Weltraumstrategie.","C64- und MS-DOS-nahe Fassung.","Einzelspieler.","Erste-Person-3D oder pseudo-3D-Angriffe."],
+  "story":"Die Kolonie Tau Ceti wird von feindlichen Robotern bedroht. Der Spieler führt Verteidigungsmissionen aus.",
+  "gameplay":"Das Spiel kombiniert Fahr-/Flugsteuerung mit Radar und Waffeneinsatz.",
+  "strengths":[{"text":"64'er und C64-Wiki nennen Grafik, Atmosphäre und Polygone als positive Merkmale der C64-Fassung.","source":0},{"text":"The King of Grabs lobt die 3D-Landschaft und den technischen Aufbau.","source":1}],
+  "weaknesses":[{"text":"Die 3D-Steuerung kann für neue Spieler schwierig sein.","source":1}],
+  "audience":"Für Retro-Actionfans, die frühe Weltraum-3D-Action suchen.",
+  "sources":[{"title":"64'er Magazin: Tau Ceti","url":"https://www.64er-magazin.de/8609/tau-ceti.html","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.64er-magazin.de/8609/tau-ceti.html","attribution":"64'er Magazin","changes":"C64-Test und Mechanik zusammengefasst."},{"title":"The King of Grabs: Tau Ceti C64","url":"https://thekingofgrabs.com/2020/04/07/tau-ceti-commodore-64/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://thekingofgrabs.com/2020/04/07/tau-ceti-commodore-64/","attribution":"Mallo / The King of Grabs","changes":"C64-Fassung und Grafikkritik zusammengefasst."},{"title":"C64-Wiki: Tau Ceti","url":"https://www.c64-wiki.de/wiki/Tau_Ceti","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

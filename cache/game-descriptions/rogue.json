@@ -1,0 +1,11 @@
+{
+  "gameId":"rogue",
+  "overview":"Rogue ist der ursprüngliche prozedural generierte Dungeon-Roguelike für frühe Computer und DOS-Systeme. Der Spieler erkundet zufällige Ebenen, bekämpft Monster und sucht die Amulet of Yendor.",
+  "facts":["Genre: Roguelike und Dungeon-Adventure.","MS-DOS-Fassung verfügbar.","1980er-/1990er-Umsetzungen.","Einzelspieler.","Prozedurale Dungeons und permanenter Tod."],
+  "story":"Der Spieler steigt in zufällig erzeugte Dungeons hinab und sucht das Amulet of Yendor. Eine ausgearbeitete Erzählhandlung fehlt.",
+  "gameplay":"Bewegung, Suche, Kampf, Inventar und Magie erfolgen rundenbasiert. Der Tod löscht den Fortschritt.",
+  "strengths":[{"text":"DOSGamesArchive und Wikipedia beschreiben die prozeduralen Dungeons, den permanenten Tod und den Einfluss auf viele spätere Genres.","source":1}],
+  "weaknesses":[{"text":"Die ASCII-Oberfläche und hohe Sterblichkeit wirken für moderne Spielerinnen und Spieler schwierig.","source":1}],
+  "audience":"Geeignet für Roguelike-Fans und Retro-Nutzerinnen, die zufällige Dungeons und permanenten Tod akzeptieren.",
+  "sources":[{"title":"German Wikipedia: Rogue","url":"https://de.wikipedia.org/wiki/Rogue_(Computerspiel)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Originalspiel und Genre kontrolliert."},{"title":"DOS Games: Rogue","url":"https://dosgames.com/game/rogue/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://dosgames.com/game/rogue/","attribution":"DOSGames","changes":"DOS-Variante und Plattformdaten kontrolliert."}]
+}

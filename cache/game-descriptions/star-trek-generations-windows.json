@@ -1,0 +1,11 @@
+{
+  "gameId":"star-trek-generations-windows",
+  "overview":"Star Trek: Generations ist ein Windows-Adventurous/Actionspiel, das die Filmgeschichte nutzt und Captain Picard mit Soren konfrontiert. Die Windows-Fassung kombiniert Weltraumkämpfe, Puzzles und Erlebnisse auf verschiedenen Ebenen.",
+  "facts":["Genre: Action-Adventure und Weltraumkampf.","Windows-Fassung.","Einzelspieler.","Filmuniversum mit Picard und Kirk."],
+  "story":"Der Spieler erlebt Missionen rund um Soren und die Nexus-Zerstörung. Neben räumlicher Erkundung stehen Dialoge und Kampfhandlungen im Vordergrund.",
+  "gameplay":"Das Spiel kombiniert First-Person-Action, Raumfahrt und Missionserkundung. Das spätere Narrative führt Picard zu Kirk und zur finalen Konfrontation.",
+  "strengths":[{"text":"Gamesphere kündigt das Spiel als epischen Querschnitt von Kampf, Filmgeschichte und Adventure an.","source":0}],
+  "weaknesses":[{"text":"Eine kritische Gegenprüfung der Windows-Fassung fehlt in den meisten bereitgestellten Quellen.","source":0}],
+  "audience":"Für Star-Trek-Fans und Liebhaber früher Film-Adaption.",
+  "sources":[{"title":"Gamesphere: Star Trek Generations Windows Review","url":"https://gamespheremagazine.com/2026/06/11/star-trek-generations-windows-review-a-bold-journey-through-the-final-frontier/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://gamespheremagazine.com/2026/06/11/star-trek-generations-windows-review-a-bold-journey-through-the-final-frontier/","attribution":"Gamesphere","changes":"Windows-Fassung und Filmrahmen geprüft."},{"title":"German Wikipedia: Star Trek Generations","url":"https://de.wikipedia.org/wiki/Star_Trek:_Generations","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Narrative Ausgangslage kontrolliert."}]
+}

@@ -1,0 +1,61 @@
+{
+  "gameId": "dogfight-air-duel-ms-dos",
+  "overview": "Dogfight: 80 Years of Aerial Warfare ist eine Kampfflugsimulation, die Luftgefechte verschiedener Epochen nebeneinanderstellt. Vom Doppeldecker bis zum Düsenjäger lassen sich Flugzeuge in Duellen und Missionen einsetzen; ein zusätzlicher Modus kombiniert Maschinen und Szenarien frei. Das Spiel erschien 1993 für DOS und trägt in Nordamerika den Titel Air Duel: 80 Years of Dogfighting.",
+  "facts": [
+    "Genre: Kampfflugsimulation mit Luftduellen und Missionsauswahl.",
+    "Beschriebene Fassung: MS-DOS; weitere Umsetzungen erschienen für Amiga und Atari ST.",
+    "Entwickler: Vektor Grafix; Publisher: MicroProse.",
+    "Veröffentlichung: 1993.",
+    "Modi: Duell, Mission und frei kombinierbares What-if-Szenario.",
+    "Das Spiel bietet Ansichten aus dem Cockpit und von außen."
+  ],
+  "story": "Eine fortlaufende persönliche Geschichte steht nicht im Vordergrund. Stattdessen bilden Luftkämpfe und militärische Einsätze verschiedener Jahrzehnte den Rahmen der einzelnen Szenarien. Die Auswahl reicht vom Ersten Weltkrieg bis zu späteren Konflikten mit Düsenflugzeugen. Im Missionsmodus wählt man einen Schauplatz und eine Aufgabe; im What-if-Modus können Flugzeuge und Missionen auch anders kombiniert werden, als es der historische Zeitraum vorgibt. Damit verwendet das Spiel reale Epochen als Ausgangspunkt für einzelne Simulationen, erlaubt aber ausdrücklich auch alternative Zusammenstellungen.",
+  "gameplay": "Vor einem Flug wird zwischen unterschiedlichen Modi gewählt. Ein Duell konzentriert sich auf den Kampf zwischen zwei Flugzeugen. Im Missionsmodus stehen sechs Schauplätze und Aufgaben wie Patrouillen, Angriffe, Unterstützung und Verteidigung zur Auswahl. Bei moderneren Einsätzen kann auch die Bewaffnung bestimmt werden. Der What-if-Modus löst die feste Zuordnung zwischen Flugzeug und Mission und erlaubt Begegnungen zwischen Maschinen verschiedener Zeiten. So kann etwa ein älterer Propellerjäger gegen ein Düsenflugzeug antreten. Insgesamt stehen zwölf Flugzeuge zur Auswahl. Im Flug lässt sich zwischen Cockpit- und Außenansicht wechseln; Instrumente unterstützen die Orientierung. Die Szenarien verbinden damit die Auswahl eines Einsatzes mit der unmittelbaren Steuerung im Luftkampf. Wer nicht gegen den Computer antreten möchte, kann laut dem DOS-Rückblick auf La Cueva de los Clásicos auch einen Mehrspielermodus wählen.",
+  "strengths": [
+    { "text": "HOTUD gefällt der What-if-Modus, weil sich Flugzeuge aus unterschiedlichen Epochen gegenüberstellen lassen; auch die Möglichkeit zum Duell gegen eine andere Person wird hervorgehoben.", "source": 2 },
+    { "text": "Der Rückblick auf La Cueva de los Clásicos schätzt die Auswahl verschiedener Konflikte und Seiten sowie die unterschiedlichen Cockpits.", "source": 3 }
+  ],
+  "weaknesses": [
+    { "text": "Der Autor von La Cueva de los Clásicos empfindet die Missionsaufgaben als ähnlich und bemängelt die wenig abwechslungsreiche Landschaft sowie den Klang.", "source": 3 },
+    { "text": "Auch die Steuerung erforderte nach seiner Erfahrung eine Eingewöhnung, obwohl mehrere Eingabegeräte unterstützt werden.", "source": 3 }
+  ],
+  "audience": "Dogfight eignet sich für Interessierte an historischen Luftkampfsimulationen, die verschiedene Flugzeuggenerationen ausprobieren und ihre Einsätze variieren möchten. Wer gezielt einzelne Gefechte sucht, kann den Duellmodus wählen; der Missionsmodus ergänzt andere Aufgaben. Die freie Kombination von Flugzeugen und Szenarien ist besonders für Vergleiche reizvoll, ohne dass jede Zusammenstellung eine historische Begegnung darstellen soll.",
+  "sources": [
+    {
+      "title": "Wikipedia: Dogfight, Version vom 22.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Dogfight%3A_80_Years_of_Aerial_Warfare&oldid=272368336",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Fassungsangaben zusammengefasst."
+    },
+    {
+      "title": "GOG: Dogfight: 80 Years of Aerial Warfare",
+      "url": "https://www.gog.com/en/game/dogfight_80_years_of_aerial_warfare",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/dogfight_80_years_of_aerial_warfare",
+      "attribution": "GOG / MicroProse",
+      "changes": "Spielmodi und Flugzeuge abgeglichen."
+    },
+    {
+      "title": "HOTUD: Air Duel, bei My Abandonware",
+      "url": "https://www.myabandonware.com/game/air-duel-80-years-of-dogfighting-22h",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.myabandonware.com/game/air-duel-80-years-of-dogfighting-22h",
+      "attribution": "Home of the Underdogs",
+      "changes": "DOS-Besprechung zusammengefasst."
+    },
+    {
+      "title": "La Cueva de los Clásicos: Dogfight",
+      "url": "https://cuevadeclasicos.org/comunidad/temas/como-es-dogfight-80-years-of-aerial-warfare-1993-dos.15363/",
+      "language": "Spanisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://cuevadeclasicos.org/comunidad/temas/como-es-dogfight-80-years-of-aerial-warfare-1993-dos.15363/",
+      "attribution": "IceDragonNET / La Cueva de los Clásicos",
+      "changes": "DOS-Rückblick zusammengefasst."
+    }
+  ]
+}

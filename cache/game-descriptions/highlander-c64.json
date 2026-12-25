@@ -1,0 +1,25 @@
+{
+  "gameId": "highlander-c64",
+  "overview": "Highlander ist ein Schwertkampfspiel zur gleichnamigen Filmvorlage. Die C64-Fassung konzentriert sich auf Duelle zwischen Connor MacLeod und weiteren Figuren aus dem Film. Drei Schauplätze und unterschiedliche Schläge bilden den Rahmen für Kämpfe gegen den Computer oder eine zweite Person.",
+  "facts": [
+    "Genre: Schwertkampfspiel.",
+    "Beschriebene Fassung: Commodore 64, 1986.",
+    "Publisher: Ocean Software.",
+    "Einzelspieler oder zwei Personen gleichzeitig.",
+    "Musik: Martin Galway."
+  ],
+  "story": "Das Spiel greift die Rivalität unsterblicher Schwertkämpfer aus dem Film Highlander auf. Als Connor MacLeod tritt man gegen mehrere bekannte Figuren der Vorlage an. Die Duelle spielen an verschiedenen Orten und zu unterschiedlichen Zeiten; ein früher Kampf dient zugleich dem Kennenlernen des Schwertkampfs. Statt einer ausführlichen Nacherzählung des Films stehen die einzelnen Begegnungen im Vordergrund. Die drei Abschnitte lassen sich laut C64-Wiki auch direkt laden. Der Film liefert damit Figuren und Schauplätze, während der Spielablauf auf die unmittelbaren Kämpfe reduziert ist.",
+  "gameplay": "Zwei Kämpfer stehen sich auf einem begrenzten Bildschirm gegenüber. Mit dem Joystick lassen sich Bewegungen, unterschiedliche Angriffe und Verteidigungsaktionen auslösen; die Kombination aus Richtung und Feuerknopf bestimmt dabei die Aktion. Auch eine kniende Haltung ist möglich. Anzeigen am unteren Bildschirmrand geben den Zustand der Kämpfer wieder. Solange eine Figur nicht getroffen wird, kann sich ihre Energie laut C64-Wiki wieder erholen. Die drei Abschnitte zeigen verschiedene Hintergründe und Gegner. Neben dem Spiel gegen den Computer ist ein Duell zu zweit möglich. Cheeky Commodore Gamer beschreibt den Umfang der Kämpfe als begrenzt und kritisiert die Reaktion der Steuerung. Der Schwerpunkt liegt somit nicht auf einer frei erkundbaren Filmwelt, sondern auf den direkt gesteuerten Schwertduellen.",
+  "strengths": [
+    {"text": "C64-Wiki-Nutzer Wecky nennt die Musik von Martin Galway als positiven Aspekt.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "Cheeky Commodore Gamer kritisiert den begrenzten Umfang der Kämpfe und eine unpräzise, träge wirkende Steuerung.", "source": 0},
+    {"text": "Wecky bemängelt im C64-Wiki ebenfalls die Kämpfe und die geringe Abwechslung zwischen den drei Abschnitten.", "source": 1}
+  ],
+  "audience": "Highlander ist vor allem für Interessierte an C64-Filmumsetzungen und frühen Duellspielen relevant. Die Bedienung bietet verschiedene Angriffs- und Verteidigungsrichtungen, die genannten Besprechungen beurteilen die Umsetzung der Kämpfe jedoch deutlich kritisch. Für gemeinsame Partien steht ein Modus für zwei Personen zur Verfügung.",
+  "sources": [
+    {"title": "Cheeky Commodore Gamer: Highlander", "url": "https://www.cheekycommodoregamer.co.uk/games/highlander/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.cheekycommodoregamer.co.uk/games/highlander/", "attribution": "Cheeky Commodore Gamer", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "C64-Wiki: Highlander", "url": "https://www.c64-wiki.de/wiki/Highlander", "language": "Deutsch", "license": "GNU FDL 1.2 oder später", "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen", "attribution": "C64-Wiki-Mitwirkende; Kommentar von Wecky", "changes": "Tatsachen und Einschätzungen zusammengefasst."}
+  ]
+}

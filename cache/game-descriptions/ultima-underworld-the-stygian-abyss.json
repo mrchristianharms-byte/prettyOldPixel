@@ -1,0 +1,11 @@
+{
+  "gameId":"ultima-underworld-the-stygian-abyss",
+  "overview":"Ultima Underworld: The Stygian Abyss ist ein 1992 erschienenes DOS-First-Person-Rollenspiel. Der Avatar steigt in eine Unterwelt hinab und rettet die entführte Tochter eines Barons.",
+  "facts":["Genre: First-Person-RPG.","MS-DOS-Fassung 1992.","Entwickler: Looking Glass; Publisher: Origin.","Einzelspieler.","Exploration, Magie, NPC-Interaktion und Echtzeitkampf."],
+  "story":"Die Stygische Tiefe beherbergt verschiedene Völker. Der Spieler rettet die entführte Tochter des Barons.",
+  "gameplay":"Die spielbare 3D-Umgebung unterstützt Springen, Schleichen und Magie. NPCs besitzen eigene Bedürfnisse und reagieren auf Spielerentscheidungen.",
+  "strengths":[{"text":"Hardcore Gaming 101 lobt die offene Welt, NPC-Interaktion und 3D-Technik.","source":0},{"text":"Freie Untersuchungen und das Metzelspiel werden als wegweisend beschrieben.","source":0}],
+  "weaknesses":[{"text":"Die Steuerung und technische Komplexität wirken für heutige Spielerinnen und Spieler sperrig.","source":0}],
+  "audience":"Für RPG-Fans, die frühe Echtzeit-3D-Unterwelten und große Freiräume mögen.",
+  "sources":[{"title":"Hardcore Gaming 101: Ultima Underworld","url":"https://hardcoregaming101.net/ultima-underworld-the-stygian-abyss/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://hardcoregaming101.net/ultima-underworld-the-stygian-abyss/","attribution":"Kurt Kalata / Hardcore Gaming 101","changes":"DOS-Fassung, 3D-Mechanik und Kritik zusammengefasst."},{"title":"German Wikipedia: Ultima Underworld","url":"https://de.wikipedia.org/wiki/Ultima_Underworld:_The_Stygian_Abyss","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"pirates-gold-genesis",
+  "overview":"Pirates! Gold ist die 1993 erschienene Sega-Genesis-Portierung von Sid Meiers Piratenspiel. Das Spiel bietet freie Karrieren, Seeschlachten, Duelle und die Jagd auf zehn berühmte Piratenquesten.",
+  "facts":["Genre: Action-RPG und Strategie.","Genesis-Fassung von 1993.","Entwickler: MPS Labs; Publisher: MicroProse.","Einzelspieler.","Freie Karibik-Kampagne."],
+  "story":"Der Spieler erstellt einen Piraten und entscheidet zwischen verschiedenen historischen Epochen. Neben Berühmtheit und Reichtum können Familienangehörige gerettet werden.",
+  "gameplay":"Segeln, Handel, Belagerungen, Duelle und Gouverneursaufträge wechseln sich ab. Das Alter begrenzt die Karriere.",
+  "strengths":[{"text":"Sega-16 lobt die damals ungewöhnliche Offenheit, das Genre-Mix und die verbesserte Präsentation.","source":0},{"text":"Brad Hates Games nennt die Freiheit und das Zielsystem besonders wegweisend.","source":1}],
+  "weaknesses":[{"text":"Die komplexe offene Struktur kann neue Spielerinnen und Spieler überfordern.","source":1}],
+  "audience":"Für Freikämpferinnen und Spieler mit Interesse an Piraterie, Strategie und Seefahrt.",
+  "sources":[{"title":"Sega-16: Pirates! Gold Review","url":"https://www.sega-16.com/2007/09/pirates-gold/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.sega-16.com/2007/09/pirates-gold/","attribution":"Glenn Uhlendorf / Sega-16","changes":"Genesis-Fassung und Bewertung zusammengefasst."},{"title":"Brad Hates Games: Pirates! Gold","url":"https://bradhatesgames.wordpress.com/2013/06/20/pirates-gold/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://bradhatesgames.wordpress.com/2013/06/20/pirates-gold/","attribution":"Brad Hates Games","changes":"Genesis-Fassung und offene Spielstruktur zusammengefasst."}]
+}

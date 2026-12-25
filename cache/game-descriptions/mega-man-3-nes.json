@@ -1,0 +1,11 @@
+{
+  "gameId": "mega-man-3-nes",
+  "overview": "Mega Man 3 ist ein NES-Plattformspiel von Capcom, das 1990 erschien. Mega Man erhält mit dem Slide und den neuen Rush-Helfern zusätzliche Bewegungsoptionen. Proto Man und zusätzliche Zwischenlevel erweitern die klassische Struktur.",
+  "facts": ["Genre: 2D-Actionplattformspiel.", "NES-Fassung von 1990.", "Entwickler und Publisher: Capcom.", "Einzelspieler.", "Slide, Rush-Utility und Proto-Man-Begegnungen."],
+  "story": "Mega Man hilft bei einem Friedensprojekt, das von Dr. Wily und Robotern gefährdet wird. Proto Man tritt als zweideutiger Gegner auf.",
+  "gameplay": "Die acht Robot-Master-Stufen können frei gewählt werden. Rush dient als Coil, Jet oder Marine. Zwischen den Hauptabschnitten folgen zusätzliche Stages. Nintendo Life kritisiert zwar Slowdown und unglückliche Waffen, IGN lobt aber die Präsentation.",
+  "strengths": [{"text":"Nintendo Life lobt Grafik, Musik, neue Bewegung und den variablen Einsatz von Rush.", "source": 2},{"text":"IGN betrachtet das Spiel als ausgewogene Erweiterung des Franchise-Systems.", "source": 0}],
+  "weaknesses": [{"text":"Nintendo Life kritisiert Slowdown, einige schwache Waffen und problematische Waffenhitboxen.", "source": 2}],
+  "audience": "Mega Man 3 ist für Fans der klassischen Serie geeignet, die neue Bewegungssysteme und zusätzliche Fortgangsphasen mögen.",
+  "sources": [{"title":"IGN: Mega Man 3 Review","url":"https://www.ign.com/articles/2008/11/10/mega-man-3-review","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.ign.com/articles/2008/11/10/mega-man-3-review","attribution":"Lucas M. Thomas / IGN","changes":"NES-Rückblick zusammengefasst."},{"title":"Nintendo Life: Mega Man 3 Review","url":"https://www.nintendolife.com/reviews/vc/mega_man_3_nes","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.nintendolife.com/reviews/vc/mega_man_3_nes","attribution":"Nintendo Life","changes":"NES-Fassung, Technik und Kritik zusammengefasst."},{"title":"English Wikipedia: Mega Man 3","url":"https://en.wikipedia.org/wiki/Mega_Man_3","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachenkontrolle zur NES-Fassung."}]
+}

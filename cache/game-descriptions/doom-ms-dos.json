@@ -1,0 +1,40 @@
+{
+  "gameId": "doom-ms-dos",
+  "overview": "Doom ist ein Ego-Shooter von id Software, der 1993 für MS-DOS erschien. Aus der Sicht eines Marines erkundet man verwinkelte Anlagen, findet Ausrüstung und kämpft gegen feindliche Kreaturen. Das Spiel verbindet schnelle Bewegung mit der Suche nach Wegen und Schlüsseln. Die ursprüngliche DOS-Ausgabe ist von späteren Portierungen und erweiterten Neuveröffentlichungen zu unterscheiden.",
+  "facts": [
+    "Genre: Ego-Shooter mit Science-Fiction- und Horrorelementen.",
+    "Beschriebene Fassung: das 1993 veröffentlichte MS-DOS-Spiel.",
+    "Entwickler: id Software; das Original wurde zunächst auch als Shareware verbreitet.",
+    "Spielmodi: Einzelspieler und Mehrspieler.",
+    "Spätere Sammlungen und Neuauflagen können zusätzliche Inhalte und Funktionen bieten."
+  ],
+  "story": "Ein auf einem Marsmond stationierter Marine sieht sich nach einem fehlgeschlagenen Experiment mit feindlichen Kreaturen konfrontiert. Die Forschungsanlagen und ihre Umgebung bilden den Ausgangspunkt des Kampfes. Während sich die Figur durch die einzelnen Bereiche bewegt, wird aus der militärisch-technischen Umgebung zunehmend ein von Horrorelementen geprägtes Szenario. Die Handlung liefert den Anlass für die einzelnen Abschnitte, bleibt aber gegenüber der Erkundung und den Kämpfen zurückhaltend. Jede Episode führt durch mehrere miteinander verbundene Schauplätze; über wichtige spätere Wendungen verrät die Ausgangslage noch nichts.",
+  "gameplay": "Gespielt wird aus der Ichperspektive. Die Figur bewegt sich durch Räume und Gänge, sucht Ausgänge und begegnet dabei unterschiedlichen Gegnern. Waffen, Munition und Hilfsmittel liegen in den Abschnitten bereit und müssen eingesammelt werden. Verschlossene Türen verlangen passende Schlüssel oder Schalter; dadurch führt der Weg nicht immer unmittelbar zum Ausgang. Verschiedene Höhen, bewegliche Elemente und versteckte Bereiche strukturieren die Karten. Im Mittelpunkt stehen Bewegung, Orientierung und der Umgang mit begrenzten Vorräten. Neben der Einzelspielerpartie unterstützt das DOS-Spiel auch gemeinsames Spiel und direkte Begegnungen mehrerer Spieler. Jimmy Maher hebt in seiner historischen Einordnung die Gestaltung der Levels hervor und unterscheidet die technische Darstellung des Spiels von einer vollständig dreidimensionalen Umgebung. Neuere Ausgaben können über die ursprüngliche DOS-Fassung hinausgehen.",
+  "strengths": [
+    {
+      "text": "Jimmy Maher hebt die Gestaltung der Levels und die Verbindung zugänglicher Steuerung mit erweiterten räumlichen Möglichkeiten gegenüber Wolfenstein 3D hervor.",
+      "source": 1
+    }
+  ],
+  "audience": "Doom richtet sich an Interessierte an frühen Ego-Shootern, die schnelle Gefechte mit der Erkundung verwinkelter Karten verbinden möchten. Der Horrorrahmen und die Gewaltdarstellung prägen das Spiel; die Schwerpunkte liegen auf Orientierung und unmittelbarer Action statt auf ausführlichen Gesprächen. Wer die historische DOS-Fassung kennenlernen möchte, sollte sie von den Funktionen und zusätzlichen Inhalten späterer Veröffentlichungen unterscheiden.",
+  "sources": [
+    {
+      "title": "Wikipedia: Doom, Version vom 21.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Doom_%281993%29&oldid=272360801",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst."
+    },
+    {
+      "title": "Jimmy Maher: Narratives of DOOM, The Digital Antiquarian (2020)",
+      "url": "https://www.filfre.net/2020/06/the-shareware-scene-part-5-narratives-of-doom/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.filfre.net/2020/06/the-shareware-scene-part-5-narratives-of-doom/",
+      "attribution": "Jimmy Maher / The Digital Antiquarian",
+      "changes": "Einordnung zusammengefasst."
+    }
+  ]
+}

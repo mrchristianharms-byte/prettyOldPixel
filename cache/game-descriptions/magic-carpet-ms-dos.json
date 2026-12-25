@@ -1,0 +1,11 @@
+{
+  "gameId": "magic-carpet-ms-dos",
+  "overview": "Magic Carpet ist ein 1994 erschienenes 3D-Actionspiel von Bullfrog für DOS. Der Spieler fliegt auf einem Teppich über große Landschaften, sammelt Mana und bekämpft Monster und Zauberer. Die Verbindung aus Flug, Zauberkampf und Gebietskontrolle ist ungewöhnlich.",
+  "facts": ["Genre: 3D-Action und Flugsimulation.", "MS-DOS-Fassung von 1994.", "Entwickler: Bullfrog; Publisher: Electronic Arts.", "Einzel- und Mehrspieler.", "Texturierte Außenlandschaften mit 50 Leveln."],
+  "story": "Die Welt Al Jahan wird von rivalisierenden Magiern und Kreaturen umkämpft. Der Spieler verteidigt eine eigene Burg, verbessert sie und erobert feindliche Gebiete. Eine starke zentrale Figurenhandlung fehlt.",
+  "gameplay": "Der magische Teppich erlaubt freies Fliegen in einer 3D-Umgebung. Zauber werden mit Mana eingesetzt. Beschädigte Monster hinterlassen Mana und alle verwüsteten Gebiete können wieder aufgebaut werden.",
+  "strengths": [{"text":"Old PC Gaming lobt die großen 3D-Landschaften, die Kreativität und die ausgewogene Schwierigkeit.", "source": 0}],
+  "weaknesses": [{"text":"Die Dichte des Geschehens und die vielen konkurrierenden Gegner können überwältigend wirken.", "source": 0}],
+  "audience": "Das Spiel richtet sich an DOS-Spielerinnen und Spieler, die schnelle Flugsysteme mit Zauberkampf und Eroberungsmechanik verbinden wollen.",
+  "sources": [{"title":"Old PC Gaming: Magic Carpet","url":"https://oldpcgaming.net/magic-carpet/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://oldpcgaming.net/magic-carpet/","attribution":"Old PC Gaming","changes":"DOS-Fassung, Spielablauf und Kritik zusammengefasst."},{"title":"English Wikipedia: Magic Carpet","url":"https://en.wikipedia.org/wiki/Magic_Carpet_(video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachen zur DOS-Ausgabe kontrolliert."}]
+}

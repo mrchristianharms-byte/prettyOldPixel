@@ -1,0 +1,55 @@
+{
+  "gameId": "bucky-o-hare-nes",
+  "overview": "Bucky O’Hare für das Nintendo Entertainment System ist ein seitlich scrollendes Actionspiel von Konami, in dem der namensgebende Hase seine entführte Besatzung befreien muss. Nach jeder Rettung steht eine weitere Figur mit eigenen Fähigkeiten zur Verfügung. Der Wechsel zwischen den Crewmitgliedern und die unterschiedlich gestalteten, gefährlichen Planeten prägen das Spiel; die hier beschriebene NES-Fassung ist nicht dasselbe Spiel wie die Arcade-Umsetzung.",
+  "facts": [
+    "Genre: Action-Plattformspiel mit Schusseinlagen.",
+    "Beschriebene Fassung: Nintendo Entertainment System.",
+    "Entwickler und Publisher: Konami.",
+    "Hardcore Gaming 101 nennt 1992 für die NES-Ausgabe; Veröffentlichungen unterscheiden sich regional.",
+    "Spielmodus: Einzelspieler.",
+    "Ein Passwortsystem erlaubt das spätere Fortsetzen des Fortschritts; nach einem Game Over bietet das Spiel außerdem eine Fortsetzungsfunktion."
+  ],
+  "story": "Bucky O’Hare ist Kapitän eines Raumschiffs und muss ohne seine Besatzung auskommen: Die Kröten haben Dead-Eye, Jenny, Blinky und Willy gefangen genommen und auf verschiedenen Planeten festgesetzt. Bucky begibt sich zunächst allein auf die Suche nach ihnen. Jeder gerettete Kamerad kann sich anschließend an der weiteren Mission beteiligen. Die Reise führt durch mehrere unterschiedlich gestaltete Gebiete, in denen sich die Crew der Krötenbedrohung stellt. Das Handbuch beschreibt als weiteres Ziel den Angriff auf den Magma Tanker. Der Konflikt spielt im sogenannten Aniverse, in dem die Kröten die Besatzung ihres Gegners ausschalten wollen. Im Vordergrund steht die Rettungsmission; wichtige spätere Wendungen und das Ende bleiben hier ausgespart.",
+  "gameplay": "Zu Beginn lässt sich aus vier Planeten ein Ziel wählen. Bucky läuft, springt und schießt sich durch die seitlich dargestellten Abschnitte und trifft dabei auf Hindernisse sowie Gegner. Nach einer erfolgreichen Rettung kann per Select zwischen den bereits verfügbaren Besatzungsmitgliedern gewechselt werden. Die Figuren besitzen unterschiedliche Waffen und Spezialfähigkeiten; diese werden durch Halten und Loslassen der Angriffstaste eingesetzt. Beispielsweise kann Bucky besonders hoch springen, während Blinky bestimmte Blöcke zerstören kann. Laut Hardcore Gaming 101 ist Blinky für das Vorankommen auf dem Eisplaneten erforderlich, sodass die freie Reihenfolge praktische Grenzen hat. Gesammelte Verbesserungen können die Spezialfähigkeiten verstärken. Nach einem verlorenen Leben oder Spielende helfen Fortsetzungs- und Passwortfunktionen beim erneuten Einstieg. Unterschiedliche Landschaften und Abschnittsarten sorgen dafür, dass neben dem Schießen auch präzise Sprünge und die Wahl einer geeigneten Figur wichtig sind.",
+  "strengths": [
+    {
+      "text": "Kurt Kalata lobt bei Hardcore Gaming 101 die abwechslungsreichen Abschnitte und das hohe Spieltempo der NES-Fassung.",
+      "source": 0
+    },
+    {
+      "text": "Kalata hebt außerdem die detaillierten Spielfiguren und die Musik positiv hervor.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Kalata kritisiert zahlreiche Situationen, in denen ein Fehler sofort zum Verlust eines Lebens führt und Gefahren zunächst schwer vorherzusehen sind.",
+      "source": 0
+    },
+    {
+      "text": "Die scheinbar freie Planetenwahl ist laut Kalata eingeschränkt, weil auf dem Eisplaneten eine zuvor zu befreiende Figur benötigt wird.",
+      "source": 0
+    }
+  ],
+  "audience": "Das NES-Spiel richtet sich an Fans schneller Action-Plattformspiele, die gern zwischen Figuren mit unterschiedlichen Fähigkeiten wechseln. Hardcore Gaming 101 vergleicht den Aufbau unter anderem mit Mega Man, betont aber auch das hohe Tempo und häufige sofort tödliche Situationen. Wer sich auf wiederholte Versuche einlässt, profitiert laut dem Rückblick von häufigen Kontrollpunkten; das Handbuch dokumentiert zudem Fortsetzen und Passwörter für spätere Spielrunden.",
+  "sources": [
+    {
+      "title": "Kurt Kalata: Bucky O’Hare (NES), Hardcore Gaming 101, 20.02.2015",
+      "url": "https://hardcoregaming101.net/bucky-ohare-nes/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://hardcoregaming101.net/bucky-ohare-nes/",
+      "attribution": "Kurt Kalata / Hardcore Gaming 101",
+      "changes": "NES-spezifischen Rückblick für Fakten und Fassungsabgrenzung gelesen; Einschätzungen zugeordnet und eigenständig zusammengefasst, keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "Konami: Bucky O’Hare, NES-Handbuch, 1992, S. 4–12 und 14–15",
+      "url": "https://www.thegameisafootarcade.com/wp-content/uploads/2017/02/Bucky-OHare-Game-Manual.pdf",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz für das Handbuch festgestellt",
+      "licenseUrl": "https://www.thegameisafootarcade.com/wp-content/uploads/2017/02/Bucky-OHare-Game-Manual.pdf",
+      "attribution": "Konami; digitalisierte NES-Anleitung",
+      "changes": "Handbuchseiten zum unabhängigen Abgleich von Ausgangslage, Planetenwahl, Figurenwechsel, Spezialfähigkeiten und Passwortfunktion gelesen; keine Textpassagen oder Bilder übernommen."
+    }
+  ]
+}

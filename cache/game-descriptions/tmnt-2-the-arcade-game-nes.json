@@ -1,0 +1,11 @@
+{
+  "gameId":"tmnt-2-the-arcade-game-nes",
+  "overview":"Teenage Mutant Ninja Turtles II: The Arcade Game ist ein NES-Beat-'em-up von Konami aus dem Jahr 1990. Vier Schildkröten bekämpfen die Foot Clan, um April O'Neil zu retten.",
+  "facts":["Genre: Side-Scrolling Beat-'em-up.","NES-Fassung 1990.","Entwickler und Publisher: Konami.","Einzel- oder Zweispieler.","Bosskämpfe, lineare Level."],
+  "story":"April wurde von Shredder entführt. Die vier Ninja Turtles verfolgen ihn durch Stadt, Kanalisation und Verstecke.",
+  "gameplay":"Der Spieler schlägt Gegner, nutzt Sprungtritte und Superangriffe. Zwei Spieler können kooperieren.",
+  "strengths":[{"text":"RetroGameMan lobt kooperative Spielbarkeit, Bosskämpfe und nostalgische Musik.","source":0},{"text":"Die NES-Fassung macht den Arcade-Titel zugänglich.","source":0}],
+  "weaknesses":[{"text":"HonestGamers kritisiert repetitive Gegner und sehr begrenzte Angriffsvarianten.","source":1},{"text":"RetroGameMan nennt starke Flimmer- und Monotonieprobleme bei vielen Gegnern.","source":0}],
+  "audience":"Geeignet für Koop-Fans und TMNT-Liebhaber, weniger für Spieler, die komplexe Beat-'em-ups wollen.",
+  "sources":[{"title":"Retro Game Man: TMNT The Arcade Game","url":"https://retrogameman.com/2018/07/20/nes-review-tmnt-the-arcade-game/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrogameman.com/2018/07/20/nes-review-tmnt-the-arcade-game/","attribution":"Retro Game Man","changes":"NES-Fassung, Koop und Kritik zusammengefasst."},{"title":"phediuk: TMNT 2 NES Review","url":"https://www.honestgamers.com/4878/nes/teenage-mutant-ninja-turtles-2-the-arcade-game/review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.honestgamers.com/4878/nes/teenage-mutant-ninja-turtles-2-the-arcade-game/review.html","attribution":"phediuk / HonestGamers","changes":"Wiederholungen, Moveset und Bosskämpfe zusammengefasst."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"task-force-1942-ms-dos",
+  "overview":"Task Force 1942: Surface Naval Action in the South Pacific ist eine 1992 erschienene MS-DOS-Seeschlacht-Simulation von MPS Labs. Der Spieler führt einzelne Schiffe oder eine Task Force der Alliierten oder der Imperialen Japanischen Marine rund um Guadalcanal.",
+  "facts":["Genre: taktische Seekriegs-Simulation.","MS-DOS-Fassung von 1992.","Entwickler: MPS Labs; Publisher: MicroProse.","Einzelspieler.","Einzelgefechte, Szenarioeditor und Guadalcanal-Kampagne."],
+  "story":"Die Kampagne bildet die Versorgung und den Kampf um Guadalcanal nach. Der Spieler entscheidet, ob Verstärkung und Nachschub die gegnerischen Küstenstützpunkte erreichen.",
+  "gameplay":"Die spielbare Seite umfasst US Navy und ANZAC-Streitkräfte oder die Kaiserliche Japanische Marine. Spieler steuern Schiffstabellen, Einzelschiffe, Geschützfeuer und landgestützte Luftaufklärung. Ein Szenarioeditor erlaubt freie Begegnungen.",
+  "strengths":[{"text":"Combined Fleet hebt das taktische Gameplay und den Szenarioeditor hervor.","source":0},{"text":"Die englische Wikipedia notiert positive Kritik an Grafik und Spieltiefe bei einer Bewertung von drei Plus-Sternen.","source":1}],
+  "weaknesses":[{"text":"Combined Fleet kritisiert die strategische Kampagne als zu leicht und die begrenzte Einbindung der Reparaturmöglichkeiten.","source":0},{"text":"Die Wikipedia-Rezeption nennt die Bedienung und taktische KI als Schwachpunkte.","source":1}],
+  "audience":"Geeignet für Spielerinnen und Spieler, die taktische Seekriegsgefechte und Guadalcanal-Operationen statt komplexer Ländersimulationen suchen.",
+  "sources":[{"title":"CombinedFleet: Task Force 1942","url":"https://combinedfleet.com/games.php","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://combinedfleet.com/games.php","attribution":"CombinedFleet.com","changes":"Taktische und strategische Einschätzung zusammengefasst."},{"title":"English Wikipedia: Task Force 1942","url":"https://en.wikipedia.org/wiki/Task_Force_1942","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassung, Kampagne und Kritik zusammengefasst."}]
+}

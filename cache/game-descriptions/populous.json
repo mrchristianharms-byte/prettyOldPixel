@@ -1,0 +1,11 @@
+{
+  "gameId":"populous",
+  "overview":"Populous ist ein 1989 erschienenes God-Game für DOS, Amiga und weitere Systeme. Der Spieler verändert Landschaften, vergrößert Anhänger und setzt Naturkatastrophen gegen einen gegnerischen Gott ein.",
+  "facts":["Genre: God-Game und Strategie.","DOS-Fassung von 1989.","Entwickler: Bullfrog; Publisher: Electronic Arts.","Einzel-, Mehrspieler und Level-Editor.","Isometrische Gottesimulation."],
+  "story":"Eine erzählte Handlung fehlt. Die Anhänger zweier Götter kämpfen um die komplette Welt.",
+  "gameplay":"Der Spieler glättet oder erhöht Terrain, erlaubt Häuserwachstum und nutzt Götterkräfte. Weitere Landschaften und Katastrophen werden im Verlauf verfügbar.",
+  "strengths":[{"text":"RetroFreaks nennt die indirekte Steuerung und das Ausbauprinzip außergewöhnlich und langfristig motivierend.","source":0}],
+  "weaknesses":[{"text":"Die späte Wiederholung vieler Karten und begrenzten Erweiterungen können eintönig wirken.","source":0}],
+  "audience":"Geeignet für Strategiefreunde, die indirekte Kontrolle und Landschaftsgestaltung mögen.",
+  "sources":[{"title":"RetroFreaks: Populous DOS Review","url":"https://retrofreakreviews.com/2018/03/09/populous-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrofreakreviews.com/2018/03/09/populous-review/","attribution":"RetroFreaks","changes":"DOS-Fassung und Spielmechanik zusammengefasst."},{"title":"German Wikipedia: Populous","url":"https://de.wikipedia.org/wiki/Populous_(Computerspiel)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Plattformtatsachen kontrolliert."}]
+}

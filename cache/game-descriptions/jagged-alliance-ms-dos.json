@@ -1,0 +1,54 @@
+{
+  "gameId": "jagged-alliance-ms-dos",
+  "overview": "Jagged Alliance ist ein rundenbasiertes Taktikspiel, in dem eine Gruppe angeheuerter Söldner eine Insel zurückerobern soll. Zwischen den Einsätzen werden Personal, Ausrüstung und Einnahmen verwaltet. Die DOS-Fassung verbindet die Planung auf einer Gebietskarte mit taktischen Gefechten und Figuren, die unterschiedliche Fähigkeiten mitbringen.",
+  "facts": [
+    "Genre: rundenbasierte Taktik mit Wirtschafts- und Rollenspielelementen.",
+    "Beschriebene Fassung: MS-DOS.",
+    "Entwickler: Madlab Software; Publisher: Sir-Tech.",
+    "Das DOS-Spiel erschien 1995.",
+    "Spielmodus: Einzelspieler; spätere DS-Fassung und Nachfolger sind eigenständige Veröffentlichungen."
+  ],
+  "story": "Schauplatz ist die Insel Metavira. Dort wird ein medizinisch wertvoller Baumsaft gewonnen, doch Lucas Santino hat Teile der Insel unter seine Kontrolle gebracht. Jack und Brenda Richards benötigen Hilfe, um das Gebiet zurückzugewinnen. Für diesen Auftrag wird eine Mannschaft aus Söldnern zusammengestellt. Die Insel ist in Sektoren unterteilt, deren Sicherung mit der Finanzierung der weiteren Einsätze zusammenhängt. Persönlichkeiten und Fähigkeiten der angeworbenen Figuren prägen die Arbeit der Gruppe. Die Ausgangslage gibt der Kampagne ihren Rahmen, ohne spätere Ereignisse vorwegzunehmen.",
+  "gameplay": "Vor einem Einsatztag werden Söldner angeworben, ausgerüstet und für Aufgaben eingeteilt. Manche bleiben zurück, um sich zu erholen, Verletzte zu versorgen oder Ausrüstung zu reparieren. Auf der Inselkarte wird entschieden, welche Sektoren angegangen und wie bereits gesicherte Gebiete geschützt werden. Einnahmen und laufende Kosten begrenzen die verfügbaren Möglichkeiten. In feindlichen Sektoren wechseln die Gefechte in ein rundenbasiertes System: Bewegungen und Angriffe verbrauchen Aktionspunkte. Deckung, Waffen und die Eigenschaften der einzelnen Figuren beeinflussen das Vorgehen. Der GOG-Nutzer lowyhong beschreibt die Verbindung zwischen Wirtschaft und Kämpfen als anspruchsvoll, weil Entscheidungen in einem Bereich Auswirkungen auf die anderen haben. Auch eroberte Gebiete können erneut bedroht werden.",
+  "strengths": [
+    {
+      "text": "Der GOG-Rezensent lowyhong lobt die taktischen Möglichkeiten der Gefechte und die unterschiedlichen Persönlichkeiten der Söldner.",
+      "source": 1
+    },
+    {
+      "text": "Positiv bewertet lowyhong außerdem die Sprachausgabe und die Möglichkeiten, Gegenstände und Umgebung im Kampf einzusetzen.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Lowyhong empfindet Kämpfe und wirtschaftliche Fehlentscheidungen als wenig verzeihend und den Einstieg entsprechend schwierig.",
+      "source": 1
+    },
+    {
+      "text": "Der Rezensent kritisiert die geringe Detailerkennbarkeit der Figuren und häufiges Scrollen bei der taktischen Planung.",
+      "source": 1
+    }
+  ],
+  "audience": "Jagged Alliance eignet sich für Fans rundenbasierter Gefechte, die auch an Personalplanung und längerfristigen wirtschaftlichen Entscheidungen interessiert sind. Lowyhong vergleicht den Anspruch mit anderen taktischen Spielen und warnt vor einem schwierigen Einstieg. Wer einen schnellen, wenig planungsintensiven Ablauf sucht, sollte dagegen die notwendige Einarbeitung und die Folgen verlorener Söldner berücksichtigen.",
+  "sources": [
+    {
+      "title": "Jagged Alliance: Kampf um Metavira, Wikipedia, Version 270441598",
+      "url": "https://de.wikipedia.org/w/index.php?title=Jagged_Alliance:_Kampf_um_Metavira&oldid=270441598",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende",
+      "changes": "DOS-Fassung und Ausgangslage abgeglichen."
+    },
+    {
+      "title": "lowyhong: Jagged Alliance, GOG-Nutzerrezension, 18.03.2009",
+      "url": "https://www.gog.com/en/game/jagged_alliance",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/jagged_alliance",
+      "attribution": "lowyhong / GOG",
+      "changes": "Tatsachen abgeglichen; Einschätzungen zugeordnet."
+    }
+  ]
+}

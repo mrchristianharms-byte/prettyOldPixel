@@ -1,0 +1,33 @@
+{
+  "gameId": "burning-steel-entscheidung-im-atlantik-ms-dos",
+  "overview": "Burning Steel: Entscheidung im Atlantik ist die deutsche Ausgabe der historischen DOS-Seestrategie Great Naval Battles: North Atlantic 1939–43. Sie versetzt die Spielenden in den Seekrieg des Zweiten Weltkriegs im Atlantik und stellt britische und deutsche Seestreitkräfte gegenüber; im Mittelpunkt stehen taktische Entscheidungen bei Gefechten zwischen großen Überwasserschiffen. Der ähnlich benannte vierte Teil der Reihe ist ein eigenständiges, später erschienenes Spiel.",
+  "facts": [
+    "Genre: historische Seegefechtssimulation und Strategie.",
+    "Plattform: MS-DOS; Jahr der ursprünglichen Ausgabe: 1992.",
+    "Entwickler: IO Design Group; Publisher der Originalausgabe: SSI.",
+    "Deutscher Titel: Burning Steel: Entscheidung im Atlantik; Originaltitel: Great Naval Battles: North Atlantic 1939–43."
+  ],
+  "story": "Der historische Rahmen ist der Seekrieg im Nordatlantik während des Zweiten Weltkriegs. Laut dem Vergleich auf Schnittberichte.com kann auf britischer oder deutscher Seite gespielt werden. Die deutsche Seite versucht, britische Nachschubwege zu unterbrechen; die britische Seite tritt den deutschen Seestreitkräften entgegen. Das Spiel behandelt damit keine frei erfundene Handlung mit festen Hauptfiguren, sondern militärische Auseinandersetzungen im historischen Umfeld.",
+  "gameplay": "Schnittberichte.com beschreibt taktische Entscheidungen und schnelles Handeln bei Gefechten zwischen Überwasserschiffen. Der Vergleich untersucht ausdrücklich die deutsche und die englische Ausgabe des ersten Spiels. Die deutsche Version unterscheidet sich demnach unter anderem durch ein entferntes Intro von der verglichenen englischen Ausgabe. Ein unabhängiger Erfahrungsbericht, der weitere Details der Bedienung und einzelner Szenarien gerade für diese Ausgabe absichert, liegt hier nicht vor. Funktionen und Bewertungen des späteren Great Naval Battles IV werden daher nicht übertragen.",
+  "audience": "Das Spiel richtet sich an Interessierte an historischen Seegefechten und älteren Strategiesimulationen. Wer einen Einstieg sucht, sollte beachten, dass der Vergleich auf Schnittberichte.com das Spiel als schwierig beschreibt. Die Aussagen zu Umfang und Bedienung bleiben bewusst begrenzt, weil der herangezogene Fassungsvergleich keine ausführliche Spielanleitung ersetzt.",
+  "sources": [
+    {
+      "title": "Schnittberichte.com: Burning Steel: Entscheidung im Atlantik, Fassungsvergleich vom 14.04.2016",
+      "url": "https://www.schnittberichte.com/schnittbericht.php?ID=617976",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.schnittberichte.com/schnittbericht.php?ID=617976",
+      "attribution": "-Der-Tribun / Schnittberichte.com",
+      "changes": "Vergleich der deutschen und englischen DOS-Fassung gelesen; Identität, Spielrahmen und Fassungsunterschied eigenständig formuliert, keine Bilder oder Artikelpassagen übernommen."
+    },
+    {
+      "title": "GamersGlobal: Burning Steel – Entscheidung im Atlantik",
+      "url": "https://www.gamersglobal.de/spiel/65953/burning-steel-entscheidung-im-atlantik",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gamersglobal.de/spiel/65953/burning-steel-entscheidung-im-atlantik",
+      "attribution": "GamersGlobal, Steckbrief von Michl Popichl",
+      "changes": "PC-Steckbrief zu Entwickler und Publisher sowie Reihenzuordnung gelesen; keine Texte oder Bilder übernommen."
+    }
+  ]
+}

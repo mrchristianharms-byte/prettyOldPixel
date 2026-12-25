@@ -1,0 +1,11 @@
+{
+  "gameId":"stronghold-ms-dos",
+  "overview":"Stronghold ist ein 1993 erschienenes Dungeons-&-Dragons-Aufbau- und Echtzeitstrategiespiel von Stormfront Studios für SSI. Der Spieler baut eine Fantasiestadt, verwaltet Ressourcen und versammelt nach Vierteln unterschiedliche Klassen zur Verteidigung.",
+  "facts":["Genre: Stadtbau, Echtzeitstrategie und Fantasy-Rollenspiel.","DOS-Fassung von 1993.","Entwickler: Stormfront Studios; Publisher: SSI.","Einzelspieler.","Stadtviertel, D&D-Klassen, Monster und Verteidigung."],
+  "story":"Die Handlung fehlt weitgehend zugunsten einer offenen Fantasistadt. Ziel ist die Entwicklung der Stadt und ihre Verteidigung gegen Angriffe.",
+  "gameplay":"Die Karte besteht aus dreieckigen Drahtgitter-Kacheln für Wasser, Ebenen, Berge und Hügel. Viertel erhalten eigene Architekturen und Bewohner. Magier, Priester, Diebe, Kämpfer, Elfen, Zwerge und Halblinge werden für Bau, Ausbildung oder Verteidigung eingesetzt.",
+  "strengths":[{"text":"Die Wikipedia-Rezeption hebt die Mischung aus Stadtentwicklung und klassenspezifischer Verteidigung hervor.","source":0},{"text":"Zufällige Karten und unterschiedliche Siegwege schaffen Abwechslung.","source":0}],
+  "weaknesses":[{"text":"Die zeitgenössische White-Wolf-Rezeption nennt lange und teils mühsame frühe Spielphasen.","source":0},{"text":"Die Mischung aus Aufbau und Kampf kann die Priorisierung erschweren.","source":0}],
+  "audience":"Geeignet für Fans von Dungeons-&-Dragons-Aufbaustrategie, die Stadtbau und Truppenverteidigung verbinden wollen.",
+  "sources":[{"title":"English Wikipedia: Stronghold (1993 video game)","url":"https://en.wikipedia.org/wiki/Stronghold_(1993_video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Spielmechanik und Rezeption zusammengefasst."},{"title":"German Wikipedia: Stronghold (1993)","url":"https://de.wikipedia.org/wiki/Stronghold_(Computerspiel,_1993)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"DOS-Fassung und Entwicklerdaten kontrolliert."}]
+}

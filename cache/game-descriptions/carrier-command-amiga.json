@@ -1,0 +1,50 @@
+{
+  "gameId": "carrier-command-amiga",
+  "overview": "Carrier Command verbindet auf dem Amiga Echtzeitstrategie mit direkter Fahrzeugsteuerung. An Bord eines futuristischen Flugzeugträgers konkurriert man mit einem gegnerischen Träger um eine Inselgruppe und deren Versorgung. Der Wechsel zwischen taktischer Übersicht und einzelnen Einsätzen gibt dem Spiel seinen besonderen Aufbau: Aufträge lassen sich planen, während Flugzeuge und Amphibienfahrzeuge auch unmittelbar gesteuert werden können. Die Beschreibung bezieht sich auf das Original von 1988, nicht auf spätere Neuauflagen.",
+  "facts": [
+    "Genre: Echtzeitstrategie mit Action- und Simulationselementen.",
+    "Beschriebene Fassung: Amiga; das Original erschien auch für Atari ST und später weitere Systeme.",
+    "Entwickler: Realtime Games Software; Publisher der Amiga-Fassung: Rainbird.",
+    "Erscheinungsjahr: 1988 für Amiga und Atari ST.",
+    "Spielmodus: Einzelspieler gegen einen computergesteuerten Gegner; die Bedienung erfolgt mit der Maus."
+  ],
+  "story": "Schauplatz ist eine Inselgruppe, deren Rohstoffe von zwei Seiten beansprucht werden. Ein eigener Flugzeugträger tritt gegen ein feindliches Schiff an; beide versuchen, ihren Einfluss über die Inseln auszudehnen. Dabei sind die Inseln nicht nur Kampfgebiete, sondern auch Teil eines Versorgungsnetzes. Das strategische Ziel ist es, genügend Unterstützung für den eigenen Verband zu sichern und den gegnerischen Träger auszuschalten. Eine persönliche Heldengeschichte steht hinter diesem Konflikt zurück.",
+  "gameplay": "Auf einer vergrößerbaren Karte werden Wege und Einsätze geplant. Für Angriffe und die Besetzung von Inseln stehen Flugzeuge vom Typ Manta und amphibische Walrus-Fahrzeuge zur Verfügung. Sie lassen sich über die Übersicht beauftragen oder unmittelbar steuern. Während ein Teil des Geschehens auf der Karte organisiert wird, rücken bei direkter Kontrolle die Bewegung und der Kampf einzelner Fahrzeuge in den Vordergrund. Die Amiga-Fassung wird über Symbole mit der Maus bedient. Im actionbetonten Einstieg beginnt der Einsatz nahe einer bereits besetzten gegnerischen Insel. Im umfangreicheren Strategiespiel starten die beiden Träger dagegen an entgegengesetzten Enden der Inselwelt und konkurrieren zunächst um neutrale Gebiete. Eingenommene Inseln helfen beim Aufbau einer Versorgung, die für weitere Operationen benötigt wird. So hängen das Vorgehen gegen Stellungen, die Erkundung und die Planung des Nachschubs zusammen. Der gegnerische Träger verfolgt seine Ziele gleichzeitig und setzt den eigenen Ausbau unter Druck.",
+  "strengths": [
+    {
+      "text": "Mallo von The King of Grabs hebt die Kombination aus strategischer Planung und direkter Kontrolle der Fahrzeuge hervor. Er hält die Amiga-Fassung auch heute noch für spielenswert.",
+      "source": 0
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Mallo kritisiert die Wegfindung bei automatischen Routen: Ohne Aufmerksamkeit können Fahrzeuge verunglücken oder der Träger auf Grund laufen.",
+      "source": 0
+    },
+    {
+      "text": "Im Vergleich zu späteren Umsetzungen fehlen der Amiga-Fassung laut Mallo einige Vereinfachungen der Bedienung und Ressourcenverwaltung.",
+      "source": 0
+    }
+  ],
+  "audience": "Carrier Command eignet sich für Menschen, die strategische Entscheidungen mit unmittelbaren Einsätzen verbinden möchten. Der Actionmodus bietet einen schnelleren Einstieg in die Gefechte, während der Strategiemodus den Aufbau eines Inselnetzes stärker gewichtet. Wer viele Abläufe automatisieren möchte, sollte die von Mallo angesprochenen Grenzen der Wegfindung berücksichtigen und Fahrzeugrouten im Blick behalten.",
+  "sources": [
+    {
+      "title": "Mallo: Carrier Command, Amiga (2022)",
+      "url": "https://thekingofgrabs.com/2022/11/13/carrier-command-amiga/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://thekingofgrabs.com/2022/11/13/carrier-command-amiga/",
+      "attribution": "Mallo / The King of Grabs",
+      "changes": "Tatsachen eigenständig formuliert; Einschätzungen zusammengefasst."
+    },
+    {
+      "title": "Wikipedia: Carrier Command, Version vom 07.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Carrier_Command&oldid=265004440",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Inhalt zusammengefasst und neu formuliert."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "gameId": "darkwing-duck-nes",
+  "overview": "Darkwing Duck ist ein NES-Actionspiel von Capcom nach der gleichnamigen Zeichentrickserie. Der titelgebende Held springt und kämpft sich durch mehrere Abschnitte, um die Verbrecherorganisation F.O.W.L. aufzuhalten und die Stadt St. Erpelsburg zu schützen. Neben seiner Gaspistole stehen ihm zusätzliche Waffen und sein Umhang als Schutz zur Verfügung; die Levelauswahl und die Verbindung aus Schießen und präzisen Sprüngen erinnern an andere Plattformspiele des Entwicklers.",
+  "facts": [
+    "Genre: Action-Plattformspiel mit seitlicher Ansicht.",
+    "Beschriebene Fassung: Nintendo Entertainment System; eine Game-Boy-Fassung erschien später.",
+    "Entwickler und Publisher: Capcom.",
+    "Das NES-Spiel erschien 1992 in Nordamerika und 1993 in Europa.",
+    "Spielmodus: Einzelspieler; die NES-Fassung bietet sieben Abschnitte.",
+    "Ausrüstung: Gaspistole, im Spiel auffindbare Spezialgeschosse und ein Umhang als Schutz vor Projektilen."
+  ],
+  "story": "Die Organisation F.O.W.L. bedroht St. Erpelsburg. Darkwing Duck stellt sich ihren Mitgliedern entgegen und sucht dafür verschiedene Schauplätze auf. Auf seinen Wegen begegnet er unter anderem Figuren aus der Fernsehserie. Die Rahmenhandlung liefert den Anlass für eine Reihe eigenständiger Einsätze, an deren Ende jeweils ein Gegner wartet. Der spielbare Held und die Bösewichte sind an die bekannte Zeichentrickwelt angelehnt; eine umfangreiche Geschichte steht gegenüber der Action in den einzelnen Abschnitten zurück.",
+  "gameplay": "Darkwing läuft und springt durch seitlich dargestellte Bereiche und setzt seine Gaspistole gegen Gegner ein. Zu Beginn stehen drei Abschnitte zur Wahl; nach deren Abschluss öffnet sich eine weitere Auswahl. Neben der Standardwaffe lassen sich spezielle Gasgeschosse und Pfeile finden. Mit dem Umhang kann sich Darkwing vor gegnerischen Projektilen schützen. Die Wege führen sowohl seitwärts als auch über verschiedene Höhen und verlangen den Umgang mit Hindernissen und wiederkehrenden Gegnern. Am Ende eines Abschnitts wartet ein größerer Kontrahent. Die Reihenfolge der anfangs verfügbaren Level kann dabei an die eigenen Vorlieben angepasst werden. Wer getroffen wird oder ein Leben verliert, muss den jeweiligen Abschnitt weiter bewältigen; ein Passwortsystem gibt es laut nexgam nicht. Die Besprechungen vergleichen den Aufbau mit Capcoms Mega-Man-Spielen, weisen aber zugleich auf eigenständige Elemente wie den als Schild einsetzbaren Umhang hin.",
+  "strengths": [
+    {
+      "text": "Retro Game Reviews begrüßt die Auswahl zwischen mehreren Abschnitten und sieht im schützenden Umhang eine interessante Ergänzung für Gefechte.",
+      "source": 1
+    },
+    {
+      "text": "Nexgam nennt die an der Fernsehserie orientierte Gestaltung und die Spezialwaffen als positive Eigenschaften der NES-Fassung.",
+      "source": 2
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Retro Game Reviews kritisiert eine ungleichmäßige Schwierigkeit, wiederkehrende Gegnertypen und eine als steif empfundene Steuerung.",
+      "source": 1
+    },
+    {
+      "text": "Nexgam bemängelt den hohen Schwierigkeitsgrad, technische Verlangsamungen und das fehlende Passwortsystem.",
+      "source": 2
+    }
+  ],
+  "audience": "Das Spiel richtet sich an Fans von NES-Plattformspielen, die Figuren aus der Zeichentrickserie mögen und mit Schießen, Ausweichen und präzisen Sprüngen vertraut sind. Die anfangs verfügbaren Abschnitte lassen sich in unterschiedlicher Reihenfolge angehen. Beide geprüften NES-Besprechungen sehen Ähnlichkeiten zu Mega Man. Sie beschreiben den Schwierigkeitsgrad allerdings als hoch beziehungsweise ungleichmäßig; wer einen entspannten Einstieg sucht, sollte sich auf Wiederholungen und anspruchsvolle Passagen einstellen.",
+  "sources": [
+    {
+      "title": "Wikipedia: Darkwing Duck, Version vom 07.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Darkwing_Duck_%28Computerspiel%29&oldid=265013444",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Fassungs- und Spielangaben zusammengefasst."
+    },
+    {
+      "title": "Retro Game Reviews: Disney's Darkwing Duck, NES (2021)",
+      "url": "https://www.retrogamesreview.co.uk/2021/11/disneys-darkwing-duck-nes-review.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.retrogamesreview.co.uk/2021/11/disneys-darkwing-duck-nes-review.html",
+      "attribution": "Retro Game Reviews",
+      "changes": "Tatsachen und Einschätzungen zusammengefasst."
+    },
+    {
+      "title": "nexgam: Darkwing Duck im Test",
+      "url": "https://www.nexgam.de/nes/darkwing-duck-nes",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.nexgam.de/nes/darkwing-duck-nes",
+      "attribution": "nexgam",
+      "changes": "Tatsachen und Einschätzungen zusammengefasst."
+    }
+  ]
+}

@@ -12,7 +12,7 @@ export function exportAppData(model, publicUrl) {
     viewDates,
     views: model.videos.map((video) => video.viewCount == null ? null : [video.viewCount, viewDateIndexes.get(video.viewCountFetchedAt) ?? null]),
     playlists: model.playlists.map(({ videos, ...playlist }) => ({ ...playlist, videos: videos.map((video) => video.id) })),
-    games: model.games.map(({ metadata, ...game }) => ({
+    games: model.games.map(({ metadata, backgroundDescription, ...game }) => ({
       ...game,
       metadata: {
         status: metadata?.status ?? "blocked",

@@ -1,0 +1,11 @@
+{
+  "gameId": "mega-man-2-nes",
+  "overview": "Mega Man 2 ist ein 1988 beziehungsweise 1989 erschienenes NES-Actionspiel von Capcom. Mega Man durchläuft acht wählbare Stufen, besiegt Robot Master und übernimmt deren Waffen. Das Spiel gilt als maßgebliche Weiterentwicklung der Serie.",
+  "facts": ["Genre: 2D-Actionplattformspiel.", "NES-Fassung.", "Entwickler und Publisher: Capcom.", "Einzelspieler.", "Acht Robot-Master-Stufen und passwortbasierter Spielstand."],
+  "story": "Dr. Wily greift die Welt mit acht neuen Robotern an. Mega Man muss sie besiegen und Wily in seiner Festung stoppen.",
+  "gameplay": "Der Spieler springt, schießt und wählt Waffen aus einem Menü. Besiegte Gegner geben Fähigkeiten mit unterschiedlicher Stärkeschwäche. E-Tanks, Passwortspeicher und Spezialwerkzeuge erweitern die Vorlage.",
+  "strengths": [{"text":"IGN nennt Grafik, Musik, Waffenvielfalt und das ausgewogene Gameplay herausragende Stärken.", "source": 0},{"text":"IGN bewertet die Robot-Master-Waffen als langlebig und kreativ.", "source": 0}],
+  "weaknesses": [{"text":"Mit der heutigen Perspektive ist die hohe Schwierigkeit für Neueinsteiger unmittelbar spürbar.", "source": 0}],
+  "audience": "Das NES-Spiel richtet sich an Fans präziser 2D-Action und wiederholbarer Bossstrategien.",
+  "sources": [{"title":"Lucas M. Thomas: Mega Man 2 Review","url":"https://www.ign.com/articles/2008/09/16/mega-man-2-review-2","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.ign.com/articles/2008/09/16/mega-man-2-review-2","attribution":"Lucas M. Thomas / IGN","changes":"NES-Rückblick und Bewertung zusammengefasst."},{"title":"English Wikipedia: Mega Man 2","url":"https://en.wikipedia.org/wiki/Mega_Man_2","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachenkontrolle zur NES-Fassung."}]
+}

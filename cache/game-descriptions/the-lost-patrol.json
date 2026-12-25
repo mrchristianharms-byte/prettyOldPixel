@@ -1,0 +1,11 @@
+{
+  "gameId":"the-lost-patrol",
+  "overview":"The Lost Patrol ist ein Vietnam-Kriegs-Adventure mit taktischen und grafischen Elementen. Der Spieler führt einen abgeschnittenen Trupp durch feindliches Gebiet.",
+  "facts":["Genre: Action-Adventure und Taktik.","Amiga- und MS-DOS-Fassungen.","Einzelspieler.","Vietnamkrieg, Truppführung und Survival."],
+  "story":"Eine amerikanische Patrouille steckt hinter feindlichen Linien fest. Moral, Munition und Orientierung bestimmen den Verlauf.",
+  "gameplay":"Das Spiel kombiniert Karten-/Routenentscheidungen mit direkten Actionsequenzen. Einheiten müssen Entscheidungen über Tempo, Ressourcen und Verstecke treffen.",
+  "strengths":[{"text":"Amiga Reviews beschreibt die fassungsbezogene Atmosphäre und den Survival-Charakter.","source":0},{"text":"Cheeky Commodore Gamer bestätigt die Film-/Kriegsgrundlage der Amiga-Fassung.","source":1}],
+  "weaknesses":[{"text":"Die früheren Amiga-Rezensionen nennen schwierige Steuerung und begrenzte Spieltiefe.","source":0}],
+  "audience":"Geeignet für Spielerinnen und Spieler, die kleine taktische Survival-Adventure bevorzugen.",
+  "sources":[{"title":"Amiga Reviews: The Lost Patrol","url":"https://www.amigareviews.leveluphost.com/lostpatr.htm","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.amigareviews.leveluphost.com/lostpatr.htm","attribution":"Amiga Reviews","changes":"Amiga-Fassung und Spielablauf zusammengefasst."},{"title":"Cheeky Commodore Gamer: The Lost Patrol","url":"https://www.cheekycommodoregamer.co.uk/games/the-lost-patrol/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.cheekycommodoregamer.co.uk/games/the-lost-patrol/","attribution":"Cheeky Commodore Gamer","changes":"Fassung und Themenkontext geprüft."},{"title":"English Wikipedia: Lost Patrol","url":"https://en.wikipedia.org/wiki/Lost_Patrol_(video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

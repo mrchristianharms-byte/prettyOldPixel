@@ -1,0 +1,77 @@
+{
+  "gameId": "darklands-ms-dos",
+  "overview": "Darklands ist ein Rollenspiel von MicroProse für MS-DOS, das eine Reise durch das Heilige Römische Reich des 15. Jahrhunderts mit fantastischen Vorstellungen verbindet. Eine selbst zusammengestellte Gruppe erkundet Städte und Landschaften, begegnet Raubrittern und Fabelwesen und löst Aufgaben auf unterschiedlichen Wegen, wobei ihre Fähigkeiten die verfügbaren Entscheidungen beeinflussen. Heiligenverehrung und Alchemie übernehmen dabei Aufgaben, die andere Fantasyspiele häufig klassischen Zaubersprüchen zuweisen.",
+  "facts": [
+    "Genre: Computer-Rollenspiel mit offener Spielwelt und Echtzeitkämpfen.",
+    "Plattform der Originalfassung: MS-DOS; Erstveröffentlichung 1992.",
+    "Entwickler: MPS Labs / MicroProse; Publisher des Originals: MicroProse.",
+    "Spielmodus: Einzelspieler mit einer Gruppe von bis zu vier Figuren.",
+    "Schauplatz: eine fantastisch ausgestaltete Version mitteleuropäischer Gebiete des 15. Jahrhunderts.",
+    "Die Figuren entwickeln Fähigkeiten durch ihre Vorgeschichte und im Verlauf der gemeinsamen Reise."
+  ],
+  "story": "Das Abenteuer spielt in einer Welt, die sich an Landschaften und Vorstellungen des spätmittelalterlichen Heiligen Römischen Reichs orientiert. Neben Städten und Landstraßen treten darin Fabelwesen und Wunder auf, die innerhalb der Spielwelt tatsächlich existieren. Diese Mischung ist eine Fantasydeutung historischer Überlieferungen, keine Darstellung des tatsächlichen Mittelalters. Eine Gruppe von Abenteurern reist durch das Land, nimmt Aufträge an und begegnet Gefahren. Die Erkundung verläuft nicht streng entlang einer vorgegebenen Route; das übergreifende Ziel tritt erst im Verlauf deutlicher hervor. Auch nach dessen Abschluss können weitere Aufgaben folgen.",
+  "gameplay": "Zu Beginn werden bis zu vier Figuren zusammengestellt. Bei der Erschaffung bestimmen Herkunft und frühere Tätigkeiten ihre Fähigkeiten und Ausrüstung. Längere Ausbildung bringt Erfahrung, lässt eine Figur aber auch älter werden. Auf Reisen und in Städten wechselt das Spiel zwischen Karten, Bildern und textbasierten Begegnungen, bei denen Entscheidungen und die Fähigkeiten der Gruppe eine Rolle spielen. Kämpfe laufen in Echtzeit ab und lassen sich anhalten, um neue Befehle zu geben. Verletzungen und Erschöpfung unterscheiden sich dabei: Eine erschöpfte Figur kann kampfunfähig werden, ohne bereits gestorben zu sein. Statt eines üblichen Zauberarsenals gibt es unter anderem alchemistische Rezepturen und die Anrufung von Heiligen. Zutaten und Kenntnisse helfen beim Herstellen von Tränken, während religiöse Unterstützung eine andere Art besonderer Fähigkeit bietet. Die Gruppe entscheidet selbst, welche Orte und Aufgaben sie aufsucht. Mit dem Alter verändern sich die Voraussetzungen der Figuren auch im weiteren Verlauf.",
+  "strengths": [
+    {
+      "text": "Die GOG-Rezension von Mothstatic hebt die verzweigten Textbegegnungen hervor, in denen unterschiedliche Fähigkeiten der Gruppenmitglieder berücksichtigt werden.",
+      "source": 2
+    },
+    {
+      "text": "Mothstatic gefällt die ungewöhnliche Verbindung aus historischem Schauplatz, Heiligen und Alchemie; die Einschätzung beruht ausdrücklich auf ersten Spielstunden.",
+      "source": 2
+    },
+    {
+      "text": "The CRPG Addict lobt die Figurenerstellung: Unterschiedliche Fähigkeiten beeinflussen dort die Herangehensweise an Aufgaben und Begegnungen.",
+      "source": 3
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Mothstatic beschreibt eine aufwendige Einarbeitung: Begriffe, Bedienung und Spielabläufe benötigen Zeit, während Geld zu Beginn knapp sein kann.",
+      "source": 2
+    },
+    {
+      "text": "The CRPG Addict kritisiert, dass sich wiederholbare Begegnungen mit der Zeit ähneln und die Städte nur wenig voneinander unterscheiden.",
+      "source": 3
+    }
+  ],
+  "audience": "Darklands eignet sich für Rollenspielfans, die gerne Figuren entwickeln, Texte lesen und eine offene Welt mit eigener Gruppe erkunden. Der historische Rahmen unterscheidet sich von vielen klassischen Fantasywelten, bleibt aber bewusst von damaligen Glaubensvorstellungen und Fabeln geprägt. Neben der Erkundung gehören die Zusammenstellung der Gruppe und taktische Entscheidungen im Kampf dazu. Mothstatic weist in einer ausdrücklich vorläufigen Besprechung darauf hin, dass der Einstieg Zeit und Geduld verlangt.",
+  "sources": [
+    {
+      "title": "Wikipedia: Darklands, Version vom 28.11.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Darklands&oldid=272578793",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst und neu formuliert."
+    },
+    {
+      "title": "Darklands auf Steam",
+      "url": "https://store.steampowered.com/app/327930/Darklands/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://store.steampowered.com/app/327930/Darklands/",
+      "attribution": "Ziggurat / Steam",
+      "changes": "Spielidentität und Grundprinzip abgeglichen."
+    },
+    {
+      "title": "Mothstatic: First Impressions, GOG-Rezension (2011)",
+      "url": "https://www.gog.com/en/game/darklands",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gog.com/en/game/darklands",
+      "attribution": "Mothstatic / GOG",
+      "changes": "Ersteindrücke zusammengefasst."
+    },
+    {
+      "title": "The CRPG Addict: Darklands, Summary and Rating (2019)",
+      "url": "https://crpgaddict.blogspot.com/2019/07/darklands-summary-and-rating.html",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://crpgaddict.blogspot.com/2019/07/darklands-summary-and-rating.html",
+      "attribution": "The CRPG Addict",
+      "changes": "Eigene Spielerfahrung des Autors zusammengefasst."
+    }
+  ]
+}

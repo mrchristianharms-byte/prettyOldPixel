@@ -1,0 +1,11 @@
+{
+  "gameId":"rescue-on-fractalus-c64",
+  "overview":"Rescue on Fractalus! ist ein Cockpit-Shooter für C64 und andere Systeme. Der Spieler landet auf einer feindlichen Landschaft und rettet abgewehrte Piloten.",
+  "facts":["Genre: 3D-Flugsimulation und Action.","C64-Fassung von 1985.","Entwickler: Lucasfilm, C64-Port Softalent.","Einzelspieler.","Fraktale Landschaft, Pilotenrettung und Verkleidungsgefahr."],
+  "story":"Der Spieler gehört zur Widerstandsbewegung und übernimmt eine Bergungsmission hinter feindlichen Linien.",
+  "gameplay":"Ein erstesperspektives Cockpit zeigt die Landschaft. Mit Radar werden Piloten gefunden. Nach der Landung müssen Aliens und echte Piloten unterschieden werden.",
+  "strengths":[{"text":"The King of Grabs lobt die Cockpitansicht, den taktischen Rettungsablauf und die frühe fraktale Grafik.","source":0},{"text":"C64-Wiki beschreibt die C64-Portierung und die Piloten-Missionsstruktur.","source":1}],
+  "weaknesses":[{"text":"Die C64-Fassung ist technisch begrenzter als spätere Systeme und verlangt präzise Sichtkontrollen.","source":0}],
+  "audience":"Geeignet für Retro-Flugsimulationfans, die eine Rettungsmission statt normaler Jagd bevorzugen.",
+  "sources":[{"title":"The King of Grabs: Rescue on Fractalus C64","url":"https://thekingofgrabs.com/2018/02/03/rescue-on-fractalus-commodore-64/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://thekingofgrabs.com/2018/02/03/rescue-on-fractalus-commodore-64/","attribution":"Mallo / The King of Grabs","changes":"C64-Fassung und Mechanik zusammengefasst."},{"title":"C64-Wiki: Rescue on Fractalus","url":"https://www.c64-wiki.de/wiki/Rescue_on_Fractalus!","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Portierung und Spielablauf kontrolliert."}]
+}

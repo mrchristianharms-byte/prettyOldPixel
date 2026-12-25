@@ -1,0 +1,10 @@
+{
+  "gameId":"rms-titanic-c64",
+  "overview":"RMS Titanic ist ein C64-Text-/Abenteuer- und Rettungs-Spiel rund um das legendäre Passagierschiff. Der Spieler erkundet Decks, Ereignisse und eine dramatische Schiffskatastrophe.",
+  "facts":["Genre: Abenteuerspiel.","C64-Fassung.","Einzelspieler.","Titanic-Thema.","Erkunden und Rettungsziele."],
+  "story":"Die Handlung setzt die Passagiere und das Geschehen des Titanic-Untergangs in den Mittelpunkt. Genauere Spielziele hängen von der Ausgabe ab.",
+  "gameplay":"Der Spieler navigiert durch Räume, sammelt Hinweise oder Gegenstände und löst Missionsaufgaben.","strengths":[{"text":"Die Lemon64-Seite bestätigt die C64-Ausgabe und das historische Setting als Alleinstellungsmerkmal.","source":0}],
+  "weaknesses":[{"text":"Eine unabhängige ausführliche Besprechung der C64-Fassung fehlt noch.","source":0}],
+  "audience":"Geeignet für C64-Abenteuerfans mit Interesse an historischer Katastrophenforschung.",
+  "sources":[{"title":"C64-Wiki: R.M.S. Titanic","url":"https://www.c64-wiki.com/wiki/R.M.S.Titanic","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.com/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Fassung und Metadaten kontrolliert."},{"title":"Lemon64: RMS Titanic","url":"https://www.lemon64.com/review/rms-titanic/1368","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.lemon64.com/review/rms-titanic/1368","attribution":"Lemon64","changes":"C64-Fassungsabgleich; keine ausführliche Wiedergabe."}]
+}

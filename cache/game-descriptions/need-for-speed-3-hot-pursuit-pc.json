@@ -1,0 +1,11 @@
+{
+  "gameId":"need-for-speed-3-hot-pursuit-pc",
+  "overview":"Need for Speed III: Hot Pursuit ist ein 1998 erschienenes PC-Rennspiel von Electronic Arts. Die Strecken lassen sich für Wetter, Verkehr und Gegnertypen einstellen. Das zentrale Alleinstellungsmerkmal ist der Wechsel zwischen Rennfahrer und Verfolger.",
+  "facts":["Genre: Arcade-Rennspiel.","PC-Fassung von 1998.","Entwickler und Publisher: Electronic Arts.","Einzelspieler und Mehrspieler.","Rennen, Knockout, Turnier und Hot Pursuit."],
+  "story":"Eine erzählte Kampagne fehlt. Der Fortschritt entsteht durch Siege, freigeschaltete Fahrzeuge und Strecken.",
+  "gameplay":"Der Spieler wählt Fahrzeuge und Strecken, angepasst für Wetter, Laps und Verkehr. Als Racer gilt es, vor der Polizei zu entkommen; als Cop werden Gegner durch Einsatzfahrzeuge und Straßensperren gestoppt.",
+  "strengths":[{"text":"GamingPastime lobt die Fahrzeugwahl, Mod-Unterstützung und die besonders spannende Hot-Pursuit-Rolle.","source":0},{"text":"Die PC-Fassung bietet mehrere Rennmodi und Streckenvarianten.","source":0}],
+  "weaknesses":[{"text":"GamingPastime bemängelt den Fahrstil mancher Gegner und die gegenüber neueren Spielen begrenzte Grafik.","source":0}],
+  "audience":"Interessiert an Arcade-Rennen, Polizeiverfolgungen und Tuning, ohne anspruchsvolle Simulation.",
+  "sources":[{"title":"GamingPastime: Need for Speed III PC Review","url":"https://gamingpastime.com/need-for-speed-3-hot-pursuit-pc-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://gamingpastime.com/need-for-speed-3-hot-pursuit-pc-review/","attribution":"Mike / GamingPastime","changes":"PC-Fassung und Bewertung zusammengefasst."},{"title":"German Wikipedia: Need for Speed III","url":"https://de.wikipedia.org/wiki/Need_for_Speed_III:_Hot_Pursuit","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachen zur PC-Ausgabe kontrolliert."}]
+}

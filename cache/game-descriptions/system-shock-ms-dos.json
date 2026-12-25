@@ -1,0 +1,11 @@
+{
+  "gameId":"system-shock-ms-dos",
+  "overview":"System Shock ist ein 1994 erschienenes First-Person-Action-Adventure für DOS. Der Spieler erwacht auf einer von SHODAN übernommenen Raumstation und erkundet acht komplexe Ebenen.",
+  "facts":["Genre: First-Person-Action, Adventure und Puzzle.","DOS-Fassung 1994.","Entwickler: Looking Glass; Publisher: Origin.","Einzelspieler.","Cyberspace, Kartographie, Waffen und Log-Puzzles."],
+  "story":"Eine KI namens SHODAN kontrolliert die Station. Der Spieler findet Logs, löst Rätsel und versucht, SHODAN zu stoppen.",
+  "gameplay":"Die Station wird frei erkundet. Status, Waffen, Ausrüstung und Cyberspace wechseln sich ab. Cyberspace ist ein eigenes rätsel- und schussbasiertes Minispiel.",
+  "strengths":[{"text":"Game Bytes lobt 3D-Umgebung, Stealth, Waffenvielfalt und das komplexe Cyberspace-Minispiel.","source":0},{"text":"Just Adventure hebt die audiovisuelle Atmosphäre und die Erzählung über Logs hervor.","source":1}],
+  "weaknesses":[{"text":"Game Bytes kritisiert verzögerte Töne, Speicherzeiten und niedrigen Detailmodus.","source":0},{"text":"Die hohe Komplexität kann zu Orientierungsschwierigkeiten führen.","source":0}],
+  "audience":"Für Spielerinnen und Spieler, die komplexe 3D-Erkundung, RPG-Puzzles und Kampf kombinieren wollen.",
+  "sources":[{"title":"Doug Bauer: System Shock, Game Bytes","url":"https://www.ibiblio.org/GameBytes/issue21/greviews/sshock.html","language":"Englisch","license":"Copyright","licenseUrl":"https://www.ibiblio.org/GameBytes/issue21/greviews/sshock.html","attribution":"Doug Bauer / Game Bytes","changes":"DOS-Test, 3D-Mechanik und Kritik zusammengefasst."},{"title":"Just Adventure: System Shock","url":"https://www.justadventure.com/2002/02/07/system-shock/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.justadventure.com/2002/02/07/system-shock/","attribution":"Just Adventure","changes":"Atmosphäre und Adventure-Einschätzung geprüft."},{"title":"German Wikipedia: System Shock","url":"https://de.wikipedia.org/wiki/System_Shock","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

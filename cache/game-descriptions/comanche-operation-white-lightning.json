@@ -1,0 +1,68 @@
+{
+  "gameId": "comanche-operation-white-lightning",
+  "overview": "Comanche: Operation White Lightning ist eine Hubschrauber-Flugsimulation von NovaLogic, die 1992 für MS-DOS erschien. Das Spiel verbindet Kampfeinsätze mit einer für seine Zeit ungewöhnlichen Landschaftsdarstellung: Die Voxel-Space-Technik erzeugt ein räumliches Gelände, über das der Hubschrauber fliegt. International heißt das Grundspiel Comanche: Maximum Overkill; die deutsche Ausgabe trägt einen anderen Untertitel und verändert die Beschreibung der Einsätze gegenüber der internationalen Fassung.",
+  "facts": [
+    "Genre: actionbetonte Hubschrauber-Flugsimulation.",
+    "Beschriebene Fassung: das 1992 erschienene MS-DOS-Grundspiel.",
+    "Entwickler: NovaLogic; Vertrieb der deutschen Ausgabe: Softgold.",
+    "Internationaler Titel: Comanche: Maximum Overkill.",
+    "Spielmodus: Einzelspieler; spätere Erweiterungen und die CD-Sammlung sind nicht Gegenstand dieser Beschreibung."
+  ],
+  "story": "Die Spielenden übernehmen das Cockpit eines Comanche-Hubschraubers und fliegen Kampfeinsätze. Die deutsche Ausgabe beschreibt den Einsatz gegen Drogenkartelle; die internationale Fassung verwendet einen anderen militärischen Hintergrund. Eine zusammenhängende persönliche Handlung steht in den hier geprüften Quellen nicht im Vordergrund. Die Einsätze bilden stattdessen den Rahmen für das Fliegen und Kämpfen über unterschiedlichen Landschaften.",
+  "gameplay": "Im Mittelpunkt stehen Hubschrauberflüge über räumlich dargestelltem Gelände. Die Landschaft entsteht mit NovaLogics Voxel-Space-Technik und unterscheidet die Darstellung von vielen zeitgenössischen Spielen. Stay Forever ordnet das Grundspiel eher als Actionspiel denn als detaillierte Simulation ein. Die deutsche Spielreihe zeigt zunächst Trainingsmissionen und danach weitere Einsätze. Spätere Missionsdisketten erweitern das Original; sie sind von der hier beschriebenen ursprünglichen DOS-Fassung zu unterscheiden.",
+  "strengths": [
+    {
+      "text": "Mallo von The King of Grabs hebt die Voxel-Landschaften und ihre eigenständige optische Wirkung hervor.",
+      "source": 1
+    },
+    {
+      "text": "Paul Kautz erinnert sich bei GameStar neben der Grafik positiv an das Fluggefühl.",
+      "source": 3
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "Kautz hält den spielerischen Umfang und die Simulationstiefe gegenüber detaillierteren Flugsimulationen für begrenzt.",
+      "source": 3
+    }
+  ],
+  "audience": "Comanche richtet sich an Interessierte an klassischen Hubschrauberspielen, die eine actionbetonte Umsetzung und frühe dreidimensionale Landschaftsdarstellung kennenlernen möchten. Stay Forever beschreibt das Spiel eher als Actiontitel denn als ausführliche Simulation. Wer vor allem eine umfassende Nachbildung aller Bedienabläufe eines echten Hubschraubers sucht, sollte diese Einordnung bei der Auswahl berücksichtigen.",
+  "sources": [
+    {
+      "title": "Stay Forever: Comanche (SF 120), 17.04.2022",
+      "url": "https://www.stayforever.de/podcast/comanche-sf-120",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.stayforever.de/podcast/comanche-sf-120",
+      "attribution": "Christian Schmidt und Gunnar Lott / Stay Forever",
+      "changes": "Begleittext und Spieldaten ausgewertet."
+    },
+    {
+      "title": "Mallo: Comanche: Maximum Overkill, PC (2018)",
+      "url": "https://thekingofgrabs.com/2018/01/04/comanche-maximum-overkill-pc/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://thekingofgrabs.com/2018/01/04/comanche-maximum-overkill-pc/",
+      "attribution": "Mallo / The King of Grabs",
+      "changes": "Tatsachen und Einschätzung zusammengefasst."
+    },
+    {
+      "title": "Wikipedia: Comanche: Operation White Lightning, Version vom 15.12.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Comanche%3A_Operation_White_Lightning&oldid=273075295",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Fassungsangaben zusammengefasst."
+    },
+    {
+      "title": "Paul Kautz: Comanche, GameStar (2025)",
+      "url": "https://www.gamestar.de/artikel/comanche-das-vergessene-grafikwunder-report,3412011.html",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gamestar.de/artikel/comanche-das-vergessene-grafikwunder-report,3412011.html",
+      "attribution": "Paul Kautz / GameStar",
+      "changes": "Persönliche Einschätzung im frei lesbaren Autorentext zusammengefasst."
+    }
+  ]
+}

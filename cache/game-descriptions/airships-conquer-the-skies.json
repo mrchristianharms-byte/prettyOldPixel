@@ -1,0 +1,51 @@
+{
+  "gameId": "airships-conquer-the-skies",
+  "overview": "Airships: Conquer the Skies ist ein Strategiespiel, in dem selbst entworfene Luftschiffe in einer Steampunk-Welt kämpfen. Konstruktion und Einsatz der Fahrzeuge greifen ineinander: Die Anordnung ihrer Bauteile bestimmt, wie die Besatzung sie betreibt und welche Möglichkeiten eine Flotte im Gefecht hat. Neben einzelnen Kämpfen gibt es einen Eroberungsmodus, in dem Städte, Forschung und der Bau neuer Fahrzeuge zusammenkommen. Spieler können auch gegeneinander antreten.",
+  "facts": [
+    "Genre: Echtzeitstrategie und Fahrzeugbau.",
+    "Plattform der Katalogzuordnung: Windows; weitere Fassungen für Mac und Linux.",
+    "Entwickler und Publisher: David Stark.",
+    "Version 1.0 erschien am 16. August 2018.",
+    "Einzelspieler und Mehrspieler; kooperative Kämpfe kamen mit einem späteren Update hinzu."
+  ],
+  "story": "Das Spiel nutzt eine Steampunk-Welt als Rahmen für den Bau und Einsatz von Fahrzeugen. Im Eroberungsmodus geht es um die Ausdehnung eines eigenen Reiches. Daneben stehen Gefechte mit anderen Spielern und Auseinandersetzungen mit Kreaturen der Spielwelt. Eine feste Handlung mit einzelnen Hauptfiguren ist für die hier beschriebenen Grundmechaniken nicht erforderlich.",
+  "gameplay": "Spieler entwerfen Fahrzeuge aus einzelnen Modulen und kommandieren sie anschließend im Kampf. Ein Luftschiff benötigt unter anderem Auftrieb, Antrieb, eine Brücke sowie Platz für Waffen und Vorräte. Die Anordnung wirkt sich darauf aus, welche Teile bei einem Treffer beschädigt werden können. Die Seitenansicht zeigt die Besatzung innerhalb der Schiffe bei ihren jeweiligen Aufgaben. Im Echtzeitgefecht können Fahrzeuge positioniert werden; Rammen und Entern sind weitere Möglichkeiten. Schiffe und Gelände sind zerstörbar, und die Besatzung versucht unter anderem Brände zu löschen. Neben Luftschiffen gibt es auch landgebundene Fahrzeuge. Im Eroberungsmodus verwaltet man Städte, finanziert neue Einheiten und erforscht weitere Bauteile. Kämpfe gegen andere Spieler sind über Internet oder lokales Netzwerk möglich. Ein späteres Update ergänzte kooperative Kämpfe und erweiterte den Eroberungsmodus. Die Beschreibung bezieht sich deshalb nicht ausschließlich auf den Funktionsumfang der ersten Version von 2018.",
+  "strengths": [
+    {"text": "Audish hebt bei Gold-Plated Games den zugänglichen Editor und die Vielfalt der möglichen Konstruktionen hervor.", "source": 1},
+    {"text": "Die Eroberungskampagne bietet laut dem Test zusätzliche strategische Aufgaben rund um Forschung und Städte.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "Im Test von 2018 führen Wegfindung und Kollisionen gelegentlich zu Frust; einzelne Gefechte können sich lange hinziehen.", "source": 1},
+    {"text": "Audish empfindet manche aus der zweidimensionalen Darstellung entstehenden Einschränkungen bei der Steuerung als umständlich.", "source": 1}
+  ],
+  "audience": "Das Spiel richtet sich an Interessierte an Strategie und Fahrzeugbau, die eigene Konstruktionen auch im Kampf einsetzen möchten. Neben Einzelspielerpartien sind gemeinsame und gegeneinander ausgetragene Gefechte möglich. Die Kritik von Gold-Plated Games bezieht sich auf den Stand von 2018; spätere Änderungen können einzelne Punkte beeinflussen.",
+  "sources": [
+    {
+      "title": "Airships: Conquer the Skies – Entwicklerseite",
+      "url": "https://www.zarkonnen.com/airships",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.zarkonnen.com/airships",
+      "attribution": "David Stark / Zarkonnen",
+      "changes": "Tatsachen ausgewertet und eigenständig formuliert."
+    },
+    {
+      "title": "Audish: Airships: Conquer the Skies, Gold-Plated Games, 30.08.2018",
+      "url": "https://goldplatedgames.com/2018/08/30/review-airships-conquer-the-skies/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://goldplatedgames.com/2018/08/30/review-airships-conquer-the-skies/",
+      "attribution": "Audish / Gold-Plated Games",
+      "changes": "Einschätzungen sinngemäß zusammengefasst."
+    },
+    {
+      "title": "Airships: Conquer the Skies – Presse-Factsheet",
+      "url": "https://www.zarkonnen.com/airships/press",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.zarkonnen.com/airships/press",
+      "attribution": "David Stark / Zarkonnen",
+      "changes": "Veröffentlichungsangaben zum Faktenabgleich ausgewertet."
+    }
+  ]
+}

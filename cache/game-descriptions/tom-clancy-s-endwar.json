@@ -1,0 +1,11 @@
+{
+  "gameId":"tom-clancy-s-endwar",
+  "overview":"Tom Clancy's EndWar ist ein Echtzeit-/Strategiespiel aus dem Jahr 2008 für mehrere Systeme. Der Spieler führt eine der drei Großmächte im hypothetischen Dritten Weltkrieg.",
+  "facts":["Genre: Echtzeit-Strategie.","PSP-Version als eigene Fassung.","Mehrere Fraktionen und Voice-Command-Modi."],
+  "story":"Ein globaler Konflikt zwischen USA, Europa und Russland führt zu einem Nuklear-/Strategiestrategiekrieg.",
+  "gameplay":"Einheiten werden über Karten und Befehle geführt. Die PSP-Fassung bietet vereinfachte Routen und Echtzeitkämpfe.",
+  "strengths":[{"text":"IGN beschreibt die Fraktionswahl und die taktische Kartenführung als Stärken.","source":0}],
+  "weaknesses":[{"text":"GameZone kritisiert vereinfachte PSP-Umsetzung und begrenzte Tiefenaufgaben.","source":1}],
+  "audience":"Geeignet für RTS-Einsteiger und PSP-Spieler mit Interesse an Tom-Clancy-Welt.",
+  "sources":[{"title":"IGN: Tom Clancy's EndWar PSP Review","url":"https://www.ign.com/articles/2008/12/22/tom-clancys-endwar-review","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.ign.com/articles/2008/12/22/tom-clancys-endwar-review","attribution":"IGN","changes":"PSP-Fassung und Kritik geprüft."},{"title":"Gamezone: Tom Clancy's EndWar Test","url":"https://www.gamezone.de/Tom-Clancys-EndWar-Spiel-39207/Tests/Tom-Clancys-EndWar-im-Gamezone-Test-992027/","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.gamezone.de/Tom-Clancys-EndWar-Spiel-39207/Tests/Tom-Clancys-EndWar-im-Gamezone-Test-992027/","attribution":"Gamezone","changes":"Deutsche PSP-Einschätzung geprüft."}]
+}

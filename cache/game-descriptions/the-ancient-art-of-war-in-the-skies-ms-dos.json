@@ -1,0 +1,11 @@
+{
+  "gameId":"the-ancient-art-of-war-in-the-skies-ms-dos",
+  "overview":"The Ancient Art of War in the Skies ist eine Flugsimulation und Luftkriegs-Strategie aus den 1990er Jahren. Der Spieler plant Einsätze, verwaltet Einheiten und führt Flugzeuge in taktischen Missionen.",
+  "facts":["Genre: Luftkriegsstrategie und Flugsimulation.","MS-DOS/Amiga-Fassung.","Entwickler und Publisher: Broderbund.","Einzelspieler.","Einsatzplanung, Flugzeugführung und taktische Missionen."],
+  "story":"Das Spiel übernimmt einen historischen oder fiktiven Luftkrieg als Rahmen. Eine umfangreiche Einzelhandlung steht nicht im Vordergrund.",
+  "gameplay":"Der Spieler plant Flugzeuggruppen und führt Missionen aus. Darstellung und Navigation verbinden Überblickskarte mit direkten Luftkämpfen.",
+  "strengths":[{"text":"RetroDelights fasst acht Amiga-Magazinurteile zusammen und zeigt eine breite Bandbreite von 39 bis 87 Prozent.","source":0},{"text":"Die Steam-Neuausgabe bestätigt die historische Strategieausrichtung.","source":1}],
+  "weaknesses":[{"text":"Die Magazinbeurteilungen gehen stark auseinander, was auf unterschiedliche taktische Tiefe und Präsentation hinweist.","source":0}],
+  "audience":"Geeignet für Fans von Luftkriegsplanung und historischer Strategieverknüpfung.",
+  "sources":[{"title":"RetroDelights: The Ancient Art of War in the Skies","url":"https://retrodelights.co.uk/games/the-ancient-art-of-war-in-the-skies/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrodelights.co.uk/games/the-ancient-art-of-war-in-the-skies/","attribution":"RetroDelights","changes":"Amiga-/Magazinurteile und Fassung zusammengefasst."},{"title":"Steam: The Ancient Art of War in the Skies","url":"https://store.steampowered.com/app/1704640/The_Ancient_Art_of_War_in_the_Skies/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://store.steampowered.com/legal/","attribution":"Steam/Publisher","changes":"Neuveröffentlichung und Spielgenre kontrolliert."},{"title":"English Wikipedia: The Ancient Art of War in the Skies","url":"https://en.wikipedia.org/wiki/The_Ancient_Art_of_War_in_the_Skies","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

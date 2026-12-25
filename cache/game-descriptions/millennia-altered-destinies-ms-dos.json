@@ -1,0 +1,11 @@
+{
+  "gameId": "millennia-altered-destinies-ms-dos",
+  "overview": "Millennia: Altered Destinies ist ein 1995/1996 erschienenes Science-Fiction-Abenteuer für DOS. Der Spieler reist mit dem XTM-Zeitmaschinenraumschiff durch Raum und Zeit, um vier Alienvölker zu entwickeln und die Galaxie vor einer Bedrohung zu retten.",
+  "facts": ["Genre: Science-Fiction-Abenteuer und Strategie.", "MS-DOS-Fassung.", "Entwickler und Publisher: Take-Two Interactive.", "Einzelspieler.", "Zeitreisen, Dialogbäume und Entwicklungsentscheidungen."],
+  "story": "Die Microids bedrohen die Echelon-Galaxie. Der Spieler pflanzt vier Emissare bei verschiedenen Spezies ein und greift in Krisen ein.",
+  "gameplay": "Eine Zeitkarte zeigt Krisen und Fortschritte der Völker. Der Spieler reist zum Krisenpunkt, spricht mit einem Emissar und entscheidet über Eingriffe. Entscheidungen verändern spätere Entwicklungen.",
+  "strengths": [{"text":"Old PC Gaming lobt das ungewöhnliche Zeit- und Evolutionskonzept sowie die dynamische Geschichte.", "source": 0}],
+  "weaknesses": [{"text":"Der Text kritisiert den Computerberater ANGUS als wenig hilfreich und die Live-Action-Alienkostüme als mäßig.", "source": 0}],
+  "audience": "Millennia eignet sich für SCI-FI-Abenteuerspielerinnen und Spieler, die Dialogentscheidungen und langfristige Konsequenzen mögen.",
+  "sources": [{"title":"Old PC Gaming: Millennia: Altered Destinies","url":"https://oldpcgaming.net/millennia-altered-destinies/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://oldpcgaming.net/millennia-altered-destinies/","attribution":"Old PC Gaming","changes":"DOS-Fassung, Zeitmechanik und Kritik zusammengefasst."}]
+}

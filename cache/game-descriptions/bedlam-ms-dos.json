@@ -1,0 +1,55 @@
+{
+  "gameId": "bedlam-ms-dos",
+  "overview": "Bedlam ist ein futuristisches Actionspiel von Mirage und GT Interactive, in dem ferngesteuerte Kampfeinheiten gegen außer Kontrolle geratene biomechanische Kreaturen eingesetzt werden. Die PC-Ausgabe von 1996 unterstützt MS-DOS und Windows 95. In der von GameSpot besprochenen PC-Fassung verbindet das Spiel schnelle Gefechte gegen zahlreiche Gegner und zerstörbare Gebäude mit der Ausrüstung mehrerer Einheiten und unterschiedlichen Missionszielen in einer schrägen Draufsicht.",
+  "facts": [
+    "Genre: Science-Fiction-Actionspiel mit schräger Draufsicht.",
+    "Beschriebene Ausgabe: PC-CD-ROM für MS-DOS und Windows 95, erschienen in den USA und Kanada.",
+    "Entwickler: Mirage Technologies; Publisher: GT Interactive.",
+    "Jahr: 1996 laut Verpackungseintrag.",
+    "Die Verpackung nennt bis zu drei unabhängig gesteuerte Kampfroboter.",
+    "Die beschriebene ursprüngliche PC-Ausgabe benötigt laut Verpackung eine Maus und ein CD-ROM-Laufwerk."
+  ],
+  "story": "In der Zukunft wurden biomechanische Wesen ursprünglich für alltägliche Arbeiten eingesetzt. Nach einer Mutation haben sie sich gegen ihre Erschaffer gewandt und die Kontrolle über den Planeten übernommen. Die Spielerin oder der Spieler führt ein Team bewaffneter, ferngesteuerter Einheiten gegen diese Bedrohung. Die Gegner werden in der GameSpot-Rezension als Biomex bezeichnet, die eigenen Fahrzeuge als Remote Assault Tanks oder kurz RATs. Ihr Einsatz führt durch umkämpfte Gebiete, in denen nicht nur feindliche Einheiten, sondern auch wichtige Einrichtungen angegriffen werden sollen. Die Ausgangslage bildet den Rahmen für einzelne Missionen; eine ausführliche Handlung oder spätere Wendungen stehen im überprüften Material nicht im Vordergrund.",
+  "gameplay": "Die Verpackung der PC-CD beschreibt bis zu drei unabhängig gesteuerte Kampfroboter, zerstörbare Umgebung, Waffen, Extras und Rätsel. In der von GameSpot besprochenen PC-Fassung werden die RATs vor einem Einsatz mit gekauften Waffen und zusätzlicher Ausrüstung bestückt. Genannt werden unter anderem Geschütze, Granaten und Bomben sowie defensive Ausrüstung. Die Missionen besitzen jeweils ein Hauptziel und weitere Aufgaben. Während des Gefechts lassen sich feindliche Anlagen und viele Objekte in der Umgebung beschießen. Der Test beschreibt außerdem Schalter, Kraftfelder und bewegliche Plattformen, die den Weg durch ein Gebiet beeinflussen. Gesteuert wird dort mit der Maus: Eine Taste bewegt die aktive Einheit, die andere feuert. Zwischen den RATs kann gewechselt werden. GameSpot vergleicht die schräge Draufsicht und das actionbetonte Vorgehen mit Crusader und Syndicate. Der Test selbst grenzt DOS und Windows nicht ausdrücklich voneinander ab; die Verpackung bestätigt beide Systeme für dieselbe PC-Ausgabe.",
+  "strengths": [
+    {
+      "text": "Tim McDonald hebt bei GameSpot die Auswahl an Waffen und die Möglichkeiten hervor, viele Objekte in der Umgebung zu zerstören.",
+      "source": 1
+    },
+    {
+      "text": "Der Rezensent beschreibt die Darstellung der Gebäude, animierten Gegner und Explosionen überwiegend positiv.",
+      "source": 1
+    }
+  ],
+  "weaknesses": [
+    {
+      "text": "McDonald bemängelt, dass die Perspektive das Unterscheiden verschiedener Ebenen erschweren kann.",
+      "source": 1
+    },
+    {
+      "text": "Den Wechsel zwischen mehreren RATs empfand er als schwierig; außerdem kritisiert er die mit der Zeit eintönige Darstellung.",
+      "source": 1
+    }
+  ],
+  "audience": "Bedlam eignet sich für Interessierte an schnellen Science-Fiction-Actionspielen, die ihre Einheiten vor Missionen ausrüsten und neben Gefechten auch Aufgaben im Gelände lösen möchten. GameSpot zieht Vergleiche zu Crusader und Syndicate, beschreibt Bedlam aber als stärker auf unmittelbare Action ausgerichtet. Wer mehrere Einheiten steuern möchte, sollte die vom Test angesprochenen Schwierigkeiten beim Wechsel und bei der räumlichen Orientierung im Einsatz berücksichtigen.",
+  "sources": [
+    {
+      "title": "Eli's Software Encyclopedia: Bedlam, PC-CD-ROM, GT Interactive, 1996, USA und Kanada",
+      "url": "https://elisoftware.org/wiki/Bedlam_(PC,_CD-ROM)_GT_Interactive_Software_-_1996_USA,_Canada_Release",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz für den Verpackungstext festgestellt",
+      "licenseUrl": "https://elisoftware.org/wiki/Bedlam_(PC,_CD-ROM)_GT_Interactive_Software_-_1996_USA,_Canada_Release",
+      "attribution": "GT Interactive, Verpackungsangaben; dokumentiert von Eli's Software Encyclopedia",
+      "changes": "Verpackung und Systemanforderungen der PC-CD zum DOS-/Windows-Fassungsabgleich gelesen; keine Werbetexte oder Bilder übernommen."
+    },
+    {
+      "title": "Tim McDonald: Bedlam Review, GameSpot, 01.05.2000",
+      "url": "https://www.gamespot.com/reviews/bedlam-review/1900-2538169/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gamespot.com/reviews/bedlam-review/1900-2538169/",
+      "attribution": "Tim McDonald / GameSpot",
+      "changes": "Test anhand von Biomex, RATs und Spielaufbau dem Spiel von 1996 zugeordnet; GameSpot verknüpft ihn fehlerhaft mit Bedlam von 1988. Einzelne Einschätzungen eigenständig und mit Zuordnung zusammengefasst, keine Testpassagen übernommen."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "gameId": "hanse-c64",
+  "overview": "Hanse ist eine deutsche Wirtschaftssimulation von Ralf Glau für den C64. Als Kaufmann in Lübeck verwaltet man Kontore, Schiffe und Handelswaren in der Ostsee. Wechselnde Warenpreise, Piraten, Wetter und Kriege beeinflussen Gewinne und Verluste. Die Präsentation ist schlicht, die Handelsmechanik wurde für ihre Zeit jedoch umfangreich ausgelegt.",
+  "facts": [
+    "Genre: Wirtschaftssimulation und Handel.",
+    "Beschriebene Fassung: Commodore 64, 1986.",
+    "Entwickler: Ralf Glau.",
+    "Publisher: Ariolasoft.",
+    "Bis zu sechs abwechselnde Spieler laut C64-Wiki."
+  ],
+  "story": "Der Spieler übernimmt die Aufgabe eines Kaufmanns im Lübeck des 14. Jahrhunderts und führt eine Reederei durch Handelsplätze an der Ostsee. Das Ziel ist der Reichtum und der Aufstieg zum Bürgermeister. Dabei sind Flottenbestand, Warenbestände und Familiennachfolge mit späteren Umständen verbunden. Eine erzählte Handlung mit festen Figuren ist nicht vorhanden; der Fortschritt entsteht durch Kontore, Handel und politische Stellung.",
+  "gameplay": "Schiffe transportieren Waren wie Pelze oder Salz zwischen Städten. Der Spieler beobachtet Preise, kauft günstig ein und verkauft dort, wo Nachfrage besteht. Die Schiffe benötigen Wartung und sind Wettergefahren oder Piratenangriffen ausgesetzt. Im Mehrspielermodus wechseln sich mehrere Kaufleute ab. Durch Vermögen und Status lassen sich höhere Funktionen erreichen. Nach dem Tod kann eine Nachfolgefigur die Führung übernehmen. Der C64-Artikel von Wortraub hebt den Suchtcharakter und die einfachen grafischen Mittel hervor.",
+  "strengths": [
+    {"text":"GameStar beschreibt die Zahlensystematik und das Aufstiegssystem als nachhaltige Pionierleistung der deutschen Wirtschaftssimulation.", "source": 2},
+    {"text":"Wortraub hebt den Reiz hervor, trotz kleiner Misserfolge immer wieder Vermögen aufzubauen.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text":"GameStar nennt die Grafik des Erscheinungsjahrs bescheiden und den Ton auf einfache Signale begrenzt.", "source": 2},
+    {"text":"C64-Wiki-Nutzer Dr Guru kritisiert die starke Rolle von Zufallsereignissen wie Wetter und Krieg.", "source": 0}
+  ],
+  "audience": "Hanse eignet sich für Liebhaber historischer Wirtschaftssimulationen und Mehrspielerrunden. Wer komplexe Menüs, Schiffsmanagement und langfristige Handelsziele mag, findet eine frühe deutsche Ausprägung des Genres. Die Präsentation ist für moderne Spieler jedoch schlicht.",
+  "sources": [
+    {"title":"C64-Wiki: Hanse","url":"https://www.c64-wiki.de/wiki/Hanse","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Spielmechanik und C64-Fassung zusammengefasst."},
+    {"title":"Wortraub: Classic Game-Tipp „Hanse“","url":"http://wortraub.com/?p=90","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"http://wortraub.com/?p=90","attribution":"Wortraub","changes":"Eigene Rückschau auf C64 zusammengefasst."},
+    {"title":"GameStar: Aufbauvorarbeiter Ralf Glau","url":"https://www.gamestar.de/artikel/hanse-vermeer-interview-aufbauvorarbeiter-ralf-glau-pionierarbeit-mit-frischhaltefolie,3333225.html","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.gamestar.de/artikel/hanse-vermeer-interview-aufbauvorarbeiter-ralf-glau-pionierarbeit-mit-frischhaltefolie,3333225.html","attribution":"Christian Genzel / GameStar","changes":"Historischen Kontext und Einschätzung zusammengefasst."}
+  ]
+}

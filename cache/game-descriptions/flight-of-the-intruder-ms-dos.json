@@ -1,0 +1,27 @@
+{
+  "gameId": "flight-of-the-intruder-ms-dos",
+  "overview": "Flight of the Intruder ist eine komplexe Luftkampfsimulation über Vietnam. Die DOS-Fassung ermöglicht Einsätze mit A-6 Intruder und F-4 Phantom, die Übernahme von vierzig und mehr Missionsrollen sowie die Ausarbeitung eigener Kampagnen. Die Simulation verlangt das Lesen umfangreicher Unterlagen und eine genaue Beherrschung von Navigation und Waffen.",
+  "facts": [
+    "Genre: Militärische Flugsimulation.",
+    "Beschriebene Fassung: MS-DOS beziehungsweise DOSBox.",
+    "Entwickler: Rowan Software.",
+    "Einzelspieler.",
+    "A-6 Intruder und F-4 Phantom; einzelne Missionen und eigene Planung."
+  ],
+  "story": "Das Spiel spielt 1972 während der Linebacker-Offensive in Nordvietnam. Der Spieler ist Teil einer größeren Operation vom Flugzeugträger und führt zusammen mit weiteren Flugzeugen Angriffe aus. Stephen Coonts’ Roman bildet den Rahmen, die Missionsabläufe werden als Einsatz und nicht als episodische Romanhandlung dargestellt. Der Erfolg hängt davon ab, ob Ziele erreicht und Flugzeuge sicher zurückgebracht werden.",
+  "gameplay": "Die Simulation bietet Cockpitansichten für die A-6 und die F-4 sowie Außenperspektiven. Der Spieler plant mit Karten, Zielen und Flugzeugen eigene Missionen oder folgt vorgegebenen Einsätzen. Mehrere Flugzeuge können in einer Operation kooperieren. Die Bedienung umfasst zahlreiche Tastaturbefehle für Navigation, Waffen und Fluggeräte. Compute kritisierte die begrenzte VGA-Farbpalette, lobte aber die detaillierten Instrumente und die flüssige Darstellung. Sparcie nennt Maus und Tastatur schwierig, das Cockpit unübersichtlich und die Kontrolle anspruchsvoll. Gleichzeitig nennt er automatische Trägerlandungen und Missile Evason als nützliche Funktionen.",
+  "strengths": [
+    {"text":"Bob Guerra lobt in Compute die authentischen Missionen, das umfassende Material und die detaillierten Cockpitinstrumente.", "source": 0},
+    {"text":"Sparcie nennt automatische Trägerlandungen und Missile Evason als bemerkenswerte technische Funktionen.", "source": 2}
+  ],
+  "weaknesses": [
+    {"text":"Compute empfiehlt das Spiel nicht Spielern, die unkomplizierte Simulationen oder viele Cockpitausblicke bevorzugen.", "source": 0},
+    {"text":"Sparcie kritisiert Maus- und Tastatursteuerung sowie die schwer verständlichen Cockpitanzeigen.", "source": 2}
+  ],
+  "audience": "Die Fassung eignet sich für erfahrene Flugsimulationsfans, die Einsatzplanung und komplexe Cockpitsteuerung akzeptieren. Gelegenheitsspieler sollten die Lernkurve und die fehlende intuitive Steuerung berücksichtigen. Das Spiel ist keine reine Arcade-Flugaktion.",
+  "sources": [
+    {"title":"Bob Guerra: Flight of the Intruder, Compute","url":"https://www.atarimagazines.com/compute/issue127/91_flight.php","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.atarimagazines.com/compute/issue127/91_flight.php","attribution":"Bob Guerra / Compute","changes":"DOS-Test und Einschätzungen zusammengefasst."},
+    {"title":"GOG: Flight of the Intruder","url":"https://www.gog.com/en/game/flight_of_the_intruder","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.gog.com/en/game/flight_of_the_intruder","attribution":"GOG","changes":"Produktdaten und Funktionen zum Abgleich ausgewertet."},
+    {"title":"Sparcie: Flight of the Intruder for DOS","url":"https://sparcie.wordpress.com/2013/04/15/flight-of-the-intruder-for-dos/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://sparcie.wordpress.com/2013/04/15/flight-of-the-intruder-for-dos/","attribution":"Sparcie","changes":"Eigene DOS-Erfahrung und Bewertung zusammengefasst."}
+  ]
+}

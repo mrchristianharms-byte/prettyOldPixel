@@ -1,0 +1,11 @@
+{
+  "gameId": "m1-tank-platoon-ms-dos",
+  "overview": "M1 Tank Platoon ist eine 1989 erschienene Mikroprose-Panzersimulation für DOS. Der Spieler führt einen Zug M1A1-Abrams im hypothetischen Krieg in Westdeutschland und wechselt zwischen Übersichtskarte und Panzerdisplay.",
+  "facts": ["Genre: Taktische Panzersimulation.", "MS-DOS-Fassung von 1989.", "Entwickler: MPS Labs; Publisher: MicroProse.", "Einzelspieler.", "Training, einzelne Gefechte und Kampagnen."],
+  "story": "Der Spieler übernimmt als junger Offizier einen US-Panzerzug während eines hypothetischen NATO-Warschauer-Pakt-Krieges. Eine persönliche Erzählhandlung fehlt; der Kriegsrahmen und die Missionen strukturieren den Verlauf.",
+  "gameplay": "Der Zug enthält vier M1A1-Panzer. Der Spieler nimmt die Rolle des Zugführers, Fahrers oder Richtschützen ein und gibt Befehle über Karten und Funk. Training, einzelne Gefechte und Kampagnen sind möglich. Die Missionsvielfalt umfasst Angriff, Verteidigung und Rückzug.",
+  "strengths": [{"text":"Alex Diaz-Granados lobt den umfangreichen Befehlssystemen, realistischen Ausrüstungsstatus und die Militärsimulation.", "source": 0}],
+  "weaknesses": [{"text":"Die Komplexität von Waffen, Karten und Besatzung stellt hohe Anforderungen an Einsteiger.", "source": 0}],
+  "audience": "M1 Tank Platoon richtet sich an Interessierte an taktischen Militärsimulationen mit realistischer Kommandoführung.",
+  "sources": [{"title":"Alex Diaz-Granados: M1 Tank Platoon Classic Game Review","url":"https://alexdiaz-granados.com/2022/05/23/old-gamers-never-die-m1-tank-platoon-classic-game-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://alexdiaz-granados.com/2022/05/23/old-gamers-never-die-m1-tank-platoon-classic-game-review/","attribution":"Alex Diaz-Granados","changes":"DOS-Fassung, Missionsablauf und Kritik zusammengefasst."},{"title":"German Wikipedia: M1 Tank Platoon","url":"https://de.wikipedia.org/wiki/M1_Tank_Platoon","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachen zur DOS-Ausgabe kontrolliert."}]
+}

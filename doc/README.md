@@ -680,6 +680,70 @@ erfordert zugleich aktualisierte Imports und Dokumentationsverweise.
 
 ### Spiele und bestätigte Playlist-Zuordnungen
 
+- Die recherchierten ADR-0018-Beschreibungen bestätigen für
+  [Whale's Voyage](../cache/game-descriptions/whale-s-voyage-ms-dos.draft),
+  [Winter Games](../cache/game-descriptions/winter-games.json),
+  [Wizardry: Proving Grounds of the Mad Overlord](../cache/game-descriptions/wizardry-proving-grounds-of-the-mad-overlord.json),
+  [Worms](../cache/game-descriptions/worms.json) und
+  [Zork I](../cache/game-descriptions/zork-i.json) die im Katalog hinterlegten
+  Plattformfassungen. Der lokale Dump bestätigt dieselben Plattformen;
+  „PC Booter“ zählt dabei als historische MS-DOS-Ausgabe.
+- Hintergrundtexte stehen entweder in der versionierten Datei
+  [`src/data/game-descriptions.json`](../src/data/game-descriptions.json)
+  als Liste `descriptions` oder einzeln unter `cache/game-descriptions/<gameId>.json`.
+  Pro `gameId` aus dem Spielkatalog ist insgesamt höchstens ein Eintrag zulässig;
+  eine Cachedatei enthält das Eintragsobjekt direkt. `overview` enthält den
+  Teaser; `facts` ist eine Liste von Kurzfakten, `story` beschreibt Setting und
+  Handlung, `gameplay` das Spielprinzip und `audience` die Zielgruppe.
+  `strengths` und `weaknesses` enthalten jeweils Objekte mit `text` und dem
+  nullbasierten Quellenindex `source`; sie erscheinen als belegte
+  Fremdeinschätzungen. Außer `overview` sind diese Felder optional.
+  Die angestrebten Textumfänge sind 60–120 Wörter für den Teaser, 50–100 für
+  Kurzfakten, 100–200 für Setting und Story, 130–260 für Gameplay, 100–200 für
+  Stärken und Schwächen zusammen und 60–120 für die Zielgruppe. Die Obergrenzen
+  gelten redaktionell; der Build prüft sie nicht. Reichen die Belege nicht,
+  dürfen Abschnitte kürzer sein oder fehlen; Angaben werden nicht erfunden.
+  Jeder Eintrag benötigt eine nicht
+  leere `sources`-Liste mit `title`, `url`, `language`, `license`,
+  `licenseUrl`, `attribution` und `changes`. URLs müssen HTTP oder HTTPS
+  verwenden. Bei Wikipedia ist die verwendete Artikelversion einschließlich
+  Autorenhistorie zu verlinken; Übersetzungen und andere Bearbeitungen sind
+  zu kennzeichnen. Herkunft und Rechte jedes konkreten Textes sind vor
+  Aufnahme redaktionell zu prüfen; MobyGames-Daten sind für diesen
+  Hintergrundabschnitt ausgeschlossen.
+- Der Offline-Build validiert die Dateien und zeigt vorhandene Texte samt
+  Quellen- und Lizenzangaben am Ende der Spieleseite und in deren Markdown.
+  Fehlende Spieleinträge sind zulässig; ungültige Einträge oder eine fehlende
+  Quelldatei stoppen den Build. Ein fehlendes
+  Cacheverzeichnis ist zulässig. Für ein bekanntes Spiel ohne aktuelle Spieleseite
+  wird kein Abschnitt erzeugt. Die App und API v1 enthalten die Texte nicht.
+  Weder Build noch Fetch-Tasks rufen dafür Quellen oder KI-Dienste ab.
+  Änderungen am Hintergrundtext ändern derzeit nicht das videoabhängige
+  Sitemap-`lastmod`.
+
+  Strukturbeispiel (Platzhalter, keine reale Quelle oder Freigabe):
+
+  ```json
+  {
+    "descriptions": [{
+      "gameId": "spiel-id",
+      "overview": "Geprüfte allgemeine Beschreibung.",
+      "facts": ["Genre: Beispiel"],
+      "story": "Geprüfte Handlung, falls bekannt.",
+      "gameplay": "Geprüfter Spielverlauf, falls bekannt.",
+      "strengths": [{ "text": "Belegte Fremdeinschätzung.", "source": 0 }],
+      "audience": "Belegte Zielgruppe.",
+      "sources": [{
+        "title": "Artikelname", "url": "https://example.org/artikel?oldid=1",
+        "language": "Englisch", "license": "Lizenzname",
+        "licenseUrl": "https://example.org/lizenz",
+        "attribution": "Urheberangabe oder Verweis auf Autorenhistorie",
+        "changes": "Zusammengefasst und ins Deutsche übersetzt"
+      }]
+    }]
+  }
+  ```
+
 - `/spiele/` zeigt qualifizierte Spiele alphabetisch, mit maximal 60 Spielen je
   Übersichtsseite. `/spiele/<slug>/` enthält die Spielinformationen, sämtliche
   Videos, Beschreibungen und einen gemeinsamen Player. Auch mehr als 60 Videos

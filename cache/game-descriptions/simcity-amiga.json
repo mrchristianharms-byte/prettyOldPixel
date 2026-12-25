@@ -1,0 +1,11 @@
+{
+  "gameId":"simcity-amiga",
+  "overview":"SimCity ist eine 1989 erschienene Städtebausimulation für Amiga und viele andere Systeme. Der Spieler legt Zonen fest, baut Infrastruktur und verwaltet Haushalt, Steuern und Katastrophen.",
+  "facts":["Genre: Städtebau-Simulation.","Amiga-Fassung der 1989er Veröffentlichung.","Entwickler: Will Wright/Maxis.","Einzelspieler.","Zonen, Versorgungsnetze, Haushalt und Katastrophen."],
+  "story":"Es gibt kein festes Narrativ. Der Spieler erschafft und verwaltet eine Stadt.",
+  "gameplay":"Wohn-, Gewerbe- und Industriegebiete werden mit Strom, Straßen, Polizei und Feuerwehr versorgt. Katastrophen können Stadtteile zerstören.",
+  "strengths":[{"text":"Die Spiele-Archäologen loben die Referenzversion auf Amiga für gute Grafik, Maussteuerung und digitale Soundeffekte.","source":0}],
+  "weaknesses":[{"text":"Die Amiga-Fassung bietet begrenzte Vorwarnungen und nutzt weniger Verwaltungsoptionen als spätere Teile.","source":0}],
+  "audience":"Für Bau- und Planungsfans, die Open-Ended-Strategie ohne festes Ziel suchen.",
+  "sources":[{"title":"Spiele-Archaeologen: SimCity","url":"https://www.spiele-archaeologen.de/games/simcity/","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.spiele-archaeologen.de/games/simcity/","attribution":"Bacon L'Orange / Spiele-Archaeologen","changes":"Amiga-Fassung, Systeme und Kritik zusammengefasst."},{"title":"German Wikipedia: SimCity","url":"https://de.wikipedia.org/wiki/SimCity_(1989)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Grundmechanik kontrolliert."}]
+}

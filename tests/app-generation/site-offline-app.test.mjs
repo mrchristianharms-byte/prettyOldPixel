@@ -59,7 +59,7 @@ test("JSON-Export erhält alle Inhalte und Referenzen ohne das Ausgangsmodell zu
   for (const playlist of data.playlists) assert.ok(playlist.videos.every((video) => data.videoById.get(video.id) === video));
   for (const game of model.games) {
     const hydrated = data.games.find((item) => item.id === game.id);
-    const { metadata, ...rest } = game;
+    const { metadata, backgroundDescription, ...rest } = game;
     assert.deepEqual(Object.fromEntries(Object.keys(rest).map((key) => [key, hydrated[key]])), rest);
     if (metadata?.status === "ready") {
       for (const field of ["releaseYear", "genres", "releases", "additionalReleases"]) {

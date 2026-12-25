@@ -1,0 +1,11 @@
+{
+  "gameId":"paradroid-c64",
+  "overview":"Paradroid ist ein 1985 erschienenes C64-Actionspiel von Andrew Braybrook. Der Spieler übernimmt droid 001 und erobert feindliche Roboter, um eine Sternenschiffsflotte zu säubern.",
+  "facts":["Genre: Action, Puzzle und Shoot ’em up.","C64-Fassung von 1985.","Entwickler: Graftgold; Publisher: Hewson.","Einzelspieler.","20 Decks und mehr als 400 Bildschirme."],
+  "story":"Die Crew eines Raumschiffs wurde von 24 Droidentypen verdrängt. Der Spieler kämpft deckweise gegen die Maschine.",
+  "gameplay":"Der Influence Device linkt sich mit feindlichen Droiden. Ein elektronisches Logikspiel entscheidet über Übernahme oder Verlust. Übernommene Droiden haben begrenzte Lebenszeit.",
+  "strengths":[{"text":"Retro Looney und Lemon64 loben die einzigartige Übernahme und die lange Spieltiefe.","source":0},{"text":"Das Röhren-/Lift-System macht das Erkunden der Decks nachvollziehbar.","source":0}],
+  "weaknesses":[{"text":"Retro Looney kritisiert die sachliche Grafik und die hohe Druckbelastung durch Selbstzerstörung.","source":0}],
+  "audience":"Für C64-Spieler, die Action mit taktischer Auswahl und Risikomanagement verbinden.",
+  "sources":[{"title":"Retro Looney: Paradroid C64","url":"https://retrolooney.co.uk/c64-reviews/c64-paradroid/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrolooney.co.uk/c64-reviews/c64-paradroid/","attribution":"Retro Looney","changes":"C64-Fassung, Übernahme und Kritik zusammengefasst."},{"title":"C64-Wiki: Rescue? no, Paradroid","url":"https://en.wikipedia.org/wiki/Paradroid","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Grundmechanik zur Fassungsabgrenzung kontrolliert."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"pirates",
+  "overview":"Sid Meier’s Pirates! ist ein offenes Piratenspiel für C64 und andere Systeme. Der Spieler segelt in der Karibik, kämpft zu See und an Land, handelt und arbeitet für Kolonialmächte.",
+  "facts":["Genre: Action, Strategie und RPG.","C64-Fassung 1987.","Entwickler und Publisher: MicroProse.","Einzelspieler.","Karibik, Seeschlachten, Duelle und Handelsdienste."],
+  "story":"Der Spieler erstellt einen jungen Piraten und sucht Ruhm, Reichtum und optional verschollene Familienangehörige.",
+  "gameplay":"Duelle, Stadtbesuche, Schiffskämpfe und Kolonialaufträge wechseln sich ab. Der Charakter altert und kann nicht ewig Karriere machen.",
+  "strengths":[{"text":"Retro-Gamer lobt die offene Piratenkarriere und den Mix aus Kämpfen, Handel und Aufträgen.","source":0}],
+  "weaknesses":[{"text":"Die C64-Fassung kann durch hohe Freiheit und späte Altersbegrenzung schwer zu zielen sein.","source":0}],
+  "audience":"Geeignet für Spielerinnen und Spieler, die offene Karrieren und historische Piraterie bevorzugen.",
+  "sources":[{"title":"C64-Wiki: Pirates","url":"https://www.c64-wiki.de/wiki/Pirates","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Fassung und Spielablauf zusammengefasst."},{"title":"Retro-Gamer: Sid Meier’s Pirates C64","url":"https://retro-gamer.net/2025/11/04/sid-meiers-pirates-commodore-64-review/","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retro-gamer.net/2025/11/04/sid-meiers-pirates-commodore-64-review/","attribution":"Retro-Gamer","changes":"C64-Rückblick und Kritik zusammengefasst."}]
+}

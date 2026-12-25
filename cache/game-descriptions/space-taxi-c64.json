@@ -1,0 +1,11 @@
+{
+  "gameId":"space-taxi-c64",
+  "overview":"Space Taxi ist ein C64-Actionspiel mit einfacher Darstellung. Der Spieler steuert ein Taxi durch eine zweidimensionale Plattformszene, nimmt Fahrgäste auf und bringt sie zu Zielpositionen.",
+  "facts":["Genre: Arcade und Action.","C64-Fassung.","Einzelspieler.","Passagier- und Zielmechanik.","Von Muse Software?"],
+  "story":"Keine erzählte Handlung. Ziel ist schneller und sicherer Transport.",
+  "gameplay":"Das Raumschiff kann auf Plattformen schweben und landen. Fahnen und Türen kennzeichnen Ziele.",
+  "strengths":[{"text":"C64-Wiki beschreibt Steuerung und das Ziel, Passagiere zu den richtigen Gates zu bringen.","source":0}],
+  "weaknesses":[{"text":"Die einfache Grafik und begrenzten Ziele können repetitiv wirken.","source":0}],
+  "audience":"Für kurze C64-Arcade-Sitzungen und frühe Plattformsimulationen.",
+  "sources":[{"title":"C64-Wiki: Space Taxi","url":"https://www.c64-wiki.de/wiki/Space_Taxi","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Fassung und Spielablauf zusammengefasst."},{"title":"German Wikipedia: Space Taxi","url":"https://de.wikipedia.org/wiki/Space_Taxi","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Grundspiel kontrolliert."}]
+}

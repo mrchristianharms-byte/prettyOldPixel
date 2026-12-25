@@ -1,0 +1,44 @@
+{
+  "gameId": "der-patrizier",
+  "overview": "Der Patrizier ist eine Wirtschaftssimulation im Umfeld der mittelalterlichen Hanse. Als Kaufmann handelt man zwischen Hafenstädten, baut eine Flotte auf und versucht, neben Vermögen auch politisches Ansehen in den Städten zu gewinnen. Das Spiel von Ascon erschien 1992 und wurde für verschiedene Heimcomputer umgesetzt; seine Handelsreisen verbinden wirtschaftliche Entscheidungen mit gesellschaftlichem Aufstieg und den Gefahren der Seefahrt.",
+  "facts": [
+    "Genre: Wirtschafts- und Handelssimulation mit politischen Elementen.",
+    "Plattformen im Katalog: Amiga, Atari ST und MS-DOS.",
+    "Veröffentlichung des ersten Spiels: 1992; Publisher: Ascon.",
+    "Spielmodi: Einzelspieler und Mehrspieler.",
+    "Schauplatz: der nordeuropäische Handelsraum zur Zeit der Hanse.",
+    "Das langfristige Ziel verbindet den Aufbau des Handelsunternehmens mit dem politischen Aufstieg."
+  ],
+  "story": "Das Spiel versetzt die Beteiligten in eine von Hansestädten geprägte Handelswelt des 13. und 14. Jahrhunderts. Ausgehend von einer kaufmännischen Laufbahn soll ein eigenes Unternehmen wachsen und politischen Einfluss gewinnen. Das Fernziel ist der Aufstieg zum Eldermann der Hanse. Der Verlauf einer Partie ergibt sich aus Handelsentscheidungen, Reisen und Beziehungen zu Städten und Konkurrenten; eine feste Erzählung mit vorgegebenen Wendungen steht nicht im Vordergrund. Die Darstellung nutzt die Geschichte der Hanse als Rahmen für eine spielerische Wirtschaftssimulation.",
+  "gameplay": "Handelsschiffe verbinden Städte im nord- und osteuropäischen Raum. Waren werden in einem Hafen eingekauft und andernorts verkauft; unterschiedliche Preise und knappe Güter beeinflussen die Geschäftsmöglichkeiten. Mit den Einnahmen lässt sich die eigene Flotte ausbauen und ausrüsten. Auf See können Piraten die Handelsfahrten gefährden, weshalb bewaffnete Schiffe und Mannschaften Bedeutung gewinnen. Wirtschaftlicher Erfolg allein genügt jedoch nicht für den politischen Aufstieg. Ansehen bei der Bevölkerung und Unterstützung in den Städten lassen sich etwa durch Spenden oder die Lieferung benötigter Waren gewinnen. Auch die Mitgliedschaft in einer Gilde und Beziehungen zum Stadtrat spielen eine Rolle. Wer Bürgermeister werden möchte, muss sowohl wirtschaftliche Mittel als auch politischen Rückhalt beachten. Das angestrebte Amt an der Spitze der Hanse verbindet diese Aufgaben zu einem langfristigen Ziel. Ob Handel, Seeschutz oder Politik im Vordergrund steht, hängt von den Entscheidungen der Beteiligten ab.",
+  "audience": "Der Patrizier richtet sich an Menschen, die Handelsrouten planen und wirtschaftliche mit politischen Entscheidungen verknüpfen möchten. Eine Partie bietet Aufgaben abseits des reinen Warenverkaufs: Die Flotte muss geschützt und das Ansehen in den Städten gepflegt werden. Auch das Verhältnis zu den Bewohnern und den Räten der Städte beeinflusst den Aufstieg. Geduld für langfristigen Aufbau und den Blick auf mehrere Orte ist dabei wichtiger als schnelle Reaktion.",
+  "sources": [
+    {
+      "title": "Wikipedia: Der Patrizier, Version vom 07.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Der_Patrizier_%28Computerspiel%29&oldid=265016155",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst und neu formuliert."
+    },
+    {
+      "title": "Christian Schmidt: Die Akte Ascaron (2009)",
+      "url": "https://www.gamestar.de/artikel/die-akte-ascaron-grosse-hits-grosse-reinfaelle,1958674.html",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.gamestar.de/artikel/die-akte-ascaron-grosse-hits-grosse-reinfaelle,1958674.html",
+      "attribution": "Christian Schmidt / GameStar",
+      "changes": "Spiel und Erscheinungsjahr abgeglichen."
+    },
+    {
+      "title": "Pretty Old Pixel: Der Patrizier, Folge 9",
+      "url": "https://www.youtube.com/watch?v=-I6QQj-n_-I",
+      "language": "Deutsch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.youtube.com/watch?v=-I6QQj-n_-I",
+      "attribution": "Pretty Old Pixel",
+      "changes": "Videobeschreibung zum Fassungsabgleich ausgewertet."
+    }
+  ]
+}

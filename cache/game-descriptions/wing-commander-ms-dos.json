@@ -1,0 +1,11 @@
+{
+  "gameId":"wing-commander-ms-dos",
+  "overview":"Wing Commander ist eine 1990 erschienene Weltraumschlacht-Simulation für DOS. Der Spieler kämpft als Pilot des Trägers Tiger's Claw gegen die Kilrathi und erlebt verzweigte Missionen.",
+  "facts":["Genre: Weltraumaction und Simulation.","DOS-Fassung von 1990.","Entwickler und Publisher: Origin Systems.","Einzelspieler.","39 Missionen, Flügelmannsteuerung und FMV/Animationssequenzen."],
+  "story":"Der Konflikt mit den Kilrathi bildet den Rahmen. Der Spieler steigt in der Staffel auf und erlebt Missionsergebnisse mit verzweigter Kampagne.",
+  "gameplay":"Zwischen Briefings, Hangarwahl und Gefechten wechseln sich Missionsanweisungen ab. Der Pilot steuert Jäger und nutzt Flügelleute.",
+  "strengths":[{"text":"Old PC Gaming lobt 3D-, Sound- und Kampagnebene sowie das Wiederholungsgewicht.","source":0},{"text":"Der Spiegel betont die cinematische Atmosphäre und realistische 1990er-Rezeption.","source":1}],
+  "weaknesses":[{"text":"Die 1990er-Sprites wirken heute ruckelig und die Handlung ist schlicht.","source":1}],
+  "audience":"Geeignet für Fans erzählerischer Weltraumkämpfe und früher Simulationen.",
+  "sources":[{"title":"Old PC Gaming: Wing Commander Review","url":"https://oldpcgaming.net/wing-commander-1-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://oldpcgaming.net/wing-commander-1-review/","attribution":"Old PC Gaming","changes":"DOS-Fassung, Kampagne und Kritik zusammengefasst."},{"title":"Der Spiegel: Klassiker-Check Wing Commander","url":"https://www.spiegel.de/netzwelt/games/retro-spiel-wing-commander-im-check-a-900261.html","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.spiegel.de/netzwelt/games/retro-spiel-wing-commander-im-check-a-900261.html","attribution":"Michael Hengst / Der Spiegel","changes":"Historische Rezeption und Zeitkritik zusammengefasst."},{"title":"English Wikipedia: Wing Commander","url":"https://en.wikipedia.org/wiki/Wing_Commander_(video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

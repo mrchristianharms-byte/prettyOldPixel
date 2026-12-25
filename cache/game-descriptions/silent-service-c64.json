@@ -1,0 +1,11 @@
+{
+  "gameId":"silent-service-c64",
+  "overview":"Silent Service ist eine U-Boot-Simulation für den C64 und andere Systeme. Der Spieler kommandiert ein US-U-Boot im Zweiten Weltkrieg und greift japanische Schiffe an.",
+  "facts":["Genre: U-Boot-Simulation.","C64-Fassung.","Entwickler und Publisher: MicroProse.","Einzelspieler.","Torpedoangriffe, Patrouille und taktische Karten."],
+  "story":"Keine erzählte Kampagnenhandlung. Die Simulation bildet einzelne Patrouillen im Pazifik des Zweiten Weltkriegs ab.",
+  "gameplay":"Der Spieler steuert Fahrposition, Sicht, Tauchgang und Torpedos. Ziele werden über Karten und Periskop gesucht.",
+  "strengths":[{"text":"C64-Wiki beschreibt die realistische Militärsimulation und die verschiedenen taktischen Missionen.","source":0}],
+  "weaknesses":[{"text":"Die Steuerung ist für Neueinsteiger komplex und verlangt Geduld.","source":0}],
+  "audience":"Für Liebhaber historischer U-Boot-Simulationen.",
+  "sources":[{"title":"C64-Wiki: Silent Service","url":"https://www.c64-wiki.de/wiki/Silent_Service","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Fassung und Mechanik zusammengefasst."},{"title":"German Wikipedia: Silent Service","url":"https://de.wikipedia.org/wiki/Silent_Service_(Computerspiel)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

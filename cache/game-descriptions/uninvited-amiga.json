@@ -1,0 +1,11 @@
+{
+  "gameId":"uninvited-amiga",
+  "overview":"Uninvited ist ein 1986/1987 erschienenes Point-and-Click-Adventure für Amiga und andere Systeme. Der Spieler sucht den Bruder in einem geisterhaften Anwesen.",
+  "facts":["Genre: Horror-Adventure.","Amiga-Fassung.","Einzelspieler.","Rätsel, Gegenstände und Todessituationen."],
+  "story":"Nach einem Autounfall erreicht der Spieler ein spukendes Herrenhaus und sucht seinen verschwundenen Bruder.",
+  "gameplay":"Das Spiel nutzt iconbasierte Aktionen und Inventar. Spezielle Gegenstände lösen Rätsel oder verhindern tödliche Situationen.",
+  "strengths":[{"text":"Just Adventure lobt Atmosphäre und die typisierte Survival-Adventurestruktur.","source":0},{"text":"Mansion Mania hebt die deutsche Fassungs-/Filmwirkung hervor.","source":1}],
+  "weaknesses":[{"text":"Viele Todesfallen und schwer erkennbare Gegenstände verlangen häufiges Speichern.","source":0}],
+  "audience":"Für Horror-Adventure-Fans, die unvermeidliche Triggertodesfälle und Puzzle-Raten akzeptieren.",
+  "sources":[{"title":"Just Adventure: Uninvited Review","url":"https://www.justadventure.com/2005/02/24/uninvited-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.justadventure.com/2005/02/24/uninvited-review/","attribution":"Just Adventure","changes":"Amiga-/Horror-Fassung und Kritik zusammengefasst."},{"title":"HonestGamers: Uninvited Amiga","url":"https://www.honestgamers.com/6774/amiga/uninvited/review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.honestgamers.com/6774/amiga/uninvited/review.html","attribution":"HonestGamers","changes":"Zusätzliche Amiga-Einschätzung geprüft."},{"title":"German Wikipedia: Uninvited","url":"https://de.wikipedia.org/wiki/Uninvited_(Computerspiel)","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

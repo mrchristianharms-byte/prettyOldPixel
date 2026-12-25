@@ -1,0 +1,11 @@
+{
+  "gameId":"noctropolis-ms-dos",
+  "overview":"Noctropolis ist ein 1994 erschienenes Gothic-Adventure für DOS. Peter Grey wird aus seiner realen Welt in die von seinem Lieblingscomic inspirierte Stadt Noctropolis gesogen und übernimmt die Rolle des Darksheer.",
+  "facts":["Genre: Gothic-Adventure.","DOS-Fassung von 1994.","Entwickler: Flashpoint Productions; Publisher: Electronic Arts.","Einzelspieler.","Point-and-Click, FMV und Handlungsrätsel."],
+  "story":"Peter Grey begegnet in seinem Comic Superhelden und Verbrechern. Nach der Ankunft in der Nachtstadt muss er Darksheer werden und die Villains besiegen.",
+  "gameplay":"Das Spiel nutzt eine Punkt-und-Klick-Schnittstelle mit Handlungsmenü und Inventar. Dialoge werden durch FMV begleitet, Gegenstände werden teilweise automatisch eingesetzt. Für einige Rätsel werden Recherchen oder Komplettlösungen nötig.",
+  "strengths":[{"text":"Just Adventure lobt die geschriebene Geschichte, Comic-Atmosphäre und die Bedienungsoberfläche.","source":0},{"text":"Topless Robot hebt die düsteren Hintergründe und den eigenständigen Ton hervor.","source":1}],
+  "weaknesses":[{"text":"Beide Quellen kritisieren verwirrende Dialogwege, Pixelhunten, abstrakte Rätsel und plötzliche Tode.","source":0},{"text":"FMV und digitalisierte Schauspieler wirken in der heutigen Wahrnehmung unruhig oder altmodisch.","source":1}],
+  "audience":"Für Retro-Adventure-Fans mit Interesse an Comics, Gothic und Puzzle-Schwierigkeit.",
+  "sources":[{"title":"Michal Necasek: Noctropolis Review","url":"https://www.justadventure.com/2004/01/11/noctroplis-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.justadventure.com/2004/01/11/noctroplis-review/","attribution":"Michal Necasek / Just Adventure","changes":"DOS-Fassung und Bewertung zusammengefasst."},{"title":"Chandon Kunz: Noctropolis, Backlog Quest","url":"https://www.toplessrobot.com/2022/09/backlog-txt-noctropolis-a-forgotten-gothic-adventure.php","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.toplessrobot.com/2022/09/backlog-txt-noctropolis-a-forgotten-gothic-adventure.php","attribution":"Chandon Kunz / Topless Robot","changes":"Äußere Mechaniken und Kritik zusammengefasst."}]
+}

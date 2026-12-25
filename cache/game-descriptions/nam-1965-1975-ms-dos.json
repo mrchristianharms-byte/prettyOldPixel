@@ -1,0 +1,11 @@
+{
+  "gameId": "nam-1965-1975-ms-dos",
+  "overview":"'Nam 1965-1975 ist ein Strategiespiel über den Vietnamkrieg. Der Spieler erfüllt gleichzeitig politische und militärische Aufgaben: Als Präsident werden Truppenentsendung und Wirtschaftshilfe entschieden, während eine Karte Südvietnams die Streitkräfte führt.",
+  "facts":["Genre: Strategie und Kriegsmanagement.","DOS-Fassung von 1991.","Entwickler: Matthew Stibbe; Publisher: Domark.","Einzelspieler.","Zeiträume von 1965 bis 1975."],
+  "story":"Die Kampagne bildet den Wandel des Vietnamkriegs zwischen 1965 und 1975 ab. Historische Ereignisse und militärische Lage sind der Rahmen für politische Entscheidungen.",
+  "gameplay":"Das Spiel verbindet eine strategische Karte mit politischen Optionen. Ein Spieltag entspricht laut deutschsprachigem Überblick fünf Sekunden Echtzeit. Der Spieler verteilt Einheiten und entscheidet über Verstärkungen und Unterstützung für Südvietnam.",
+  "strengths":[{"text":"Die deutsche Wikipedia beschreibt die Kombination aus strategischer Karte und politischem Entscheidungsspiel als besonderes Merkmal.","source":0}],
+  "weaknesses":[{"text":"Die historische Darstellung kann das komplexe Geschehen stark vereinfachen.","source":0}],
+  "audience":"Geeignet für Strategiefans, die einen überschaubaren Krieg zwischen Politik und militärischer Lage interessieren.",
+  "sources":[{"title":"’Nam 1965–1975, deutsche Wikipedia","url":"https://de.wikipedia.org/wiki/%E2%80%99Nam_1965%E2%80%931975","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachen zur DOS-Fassung zusammengefasst."}]
+}

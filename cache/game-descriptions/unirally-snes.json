@@ -1,0 +1,11 @@
+{
+  "gameId":"unirally-snes",
+  "overview":"Unirally (in Nordamerika Uniracers) ist ein 1994 erschienenes SNES-Rennspiel um Einräder. Der Spieler fährt Isometrie-/Racing-Level und führt Tricks aus.",
+  "facts":["Genre: Kunststück-Rennspiel.","SNES-Fassung 1994.","Einzel- und Mehrspielermodi.","Einräder, Sprünge und Hindernisse."],
+  "story":"Keine erzählte Handlung. Ziel ist das Durchfahren von Parcos und Erreichen von Zeiten.",
+  "gameplay":"Die Einräder bewegen sich auf Strecken mit Sprüngen, Rampen und Hindernissen. Tricks und die richtige Linie bestimmen den Erfolg.",
+  "strengths":[{"text":"Hardcore Gaming 101 lobt die originelle Einrad-Physik und den kompetitiven Mode.","source":0},{"text":"GameFAQs-Nutzer loben die Learn-by-Doing-Steuerung.","source":1}],
+  "weaknesses":[{"text":"Die isometrische Steuerung kann die Orientierung erschweren.","source":0}],
+  "audience":"Geeignet für SNES-Fans mit Interesse an ungewöhnlichen Tricky-Racing-Spielen.",
+  "sources":[{"title":"Hardcore Gaming 101: Unirally/Uniracers","url":"https://hardcoregaming101.net/unirally-uniracers-snes-1994/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://hardcoregaming101.net/unirally-uniracers-snes-1994/","attribution":"Kurt Kalata / Hardcore Gaming 101","changes":"SNES-Fassung und Physik zusammengefasst."},{"title":"GameFAQs: Uniracers Review","url":"https://gamefaqs.gamespot.com/snes/588824-uniracers/reviews/6193","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://gamefaqs.gamespot.com/snes/588824-uniracers/reviews/6193","attribution":"GameFAQs-Nutzer","changes":"Spielgefühl und Steuerung geprüft."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"pacific-strike-ms-dos",
+  "overview":"Pacific Strike ist ein 1994 erschienenes DOS-Flugsimulationsspiel von Origin. Der Spieler führt US-Jagdflüge im Zweiten Weltkrieg, insbesondere über dem Pazifik und Guadalcanal.",
+  "facts":["Genre: Militärische Flugsimulation.","DOS-Fassung von 1994.","Entwickler und Publisher: Origin Systems.","Einzelspieler.","Guadalcanal-Kampagne, Flugzeugführungs- und Sprachpaket."],
+  "story":"Der Spieler übernimmt Flüge im pazifischen Krieg und unterstützt Kampagne, Missionen und Staffelhandlungen.",
+  "gameplay":"Die Simulation enthält Waffeneinsätze, externe Kameras, Kampfflugzeuge und ausführliche digitale FX. Ein 1994er Test kritisiert das Laden von Sounds, Pausen und Framerates.",
+  "strengths":[{"text":"Game Bytes lobt die Grafik, Umgebung, Küstenlandschaften und breite deutsche/japanische Flugkampfstimmung.","source":0}],
+  "weaknesses":[{"text":"Der Test kritisiert digitale Sound-Wiedergabe, Pausen, marginale Framerate und wenig präzise Flugphysik.","source":0}],
+  "audience":"Geeignet für historische Flugsimulationsfans mit damaliger Hardwaretoleranz.",
+  "sources":[{"title":"Greg Cisko: Pacific Strike, Game Bytes","url":"http://www.ibiblio.org/GameBytes/issue20/greviews/pstrike.html","language":"Englisch","license":"Copyright","licenseUrl":"http://www.ibiblio.org/GameBytes/issue20/greviews/pstrike.html","attribution":"Greg Cisko / Game Bytes","changes":"1994er DOS-Test und Kritik zusammengefasst."},{"title":"German Wikipedia: Pacific Strike","url":"https://de.wikipedia.org/wiki/Pacific_Strike","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Kampagnentatsachen kontrolliert."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"raptor-call-of-the-shadows-ms-dos",
+  "overview":"Raptor: Call of the Shadows ist ein 1994 erschienenes vertikales DOS-Shoot-’em-up von Mountain King Studios. Der Spieler steuert einen mercenary jet gegen MegaCorp-Gegner.",
+  "facts":["Genre: Vertikaler Shooter.","DOS-Fassung von 1994.","Entwickler: Mountain King; Publisher: Apogee.","Einzelspieler.","27 Wellen in drei Sektoren."],
+  "story":"Ein Söldner bekämpft konkurrierende MegaCorporations.",
+  "gameplay":"Der Jet bewegt sich durch 27 Wellen. Credits ermöglichen Waffen und Schutzschilde. Kein Lebenssystem erlaubt das häufige Wiederstarten.",
+  "strengths":[{"text":"I Heart Old Games lobt detaillierte Grafik, faire Geschwindigkeit und hohe Wiederspielbarkeit.","source":0}],
+  "weaknesses":[{"text":"Die hohe Schwierigkeit und das Fehlen von Lives können Geduld fordern.","source":0}],
+  "audience":"Geeignet für schnelle Shooter-Fans mit Interesse an Upgrade-Systemen.",
+  "sources":[{"title":"I Heart Old Games: Raptor Review","url":"https://iheartoldgames.wordpress.com/2017/03/23/review-raptor-call-of-the-shadows/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://iheartoldgames.wordpress.com/2017/03/23/review-raptor-call-of-the-shadows/","attribution":"IHeartOldGames","changes":"DOS-Fassung und Mechanik zusammengefasst."}]
+}

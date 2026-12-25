@@ -1,0 +1,11 @@
+{
+  "gameId":"wing-commander-ii",
+  "overview":"Wing Commander II: Vengeance of the Kilrathi ist ein 1991 erschienenes DOS-Weltraum-Actionspiel von Origin. Der Pilotencharakter Christopher Blair wird nach dem Verlust der Tiger's Claw rehabilitiert.",
+  "facts":["Genre: Weltraumaction und Simulation.","DOS-Fassung von 1991.","Entwickler und Publisher: Origin Systems.","Einzelspieler.","Missionen, FMV/Animationsgeschichten und Wingmen."],
+  "story":"Blair gilt als möglicher Verräter und wird im Verlauf der Kampagne wieder in Operationen eingesetzt. Eine Mord- und Verratsgeschichte durchzieht die Missionen.",
+  "gameplay":"Missionen werden durch neue Schiffsfähigkeiten und Wingman-Dialoge ergänzt. Kampfsteuerung bleibt ähnlich zum Vorgänger.",
+  "strengths":[{"text":"PixelPacas lobt tiefere Geschichte, bessere Grafiken und die Missionserzählung.","source":0},{"text":"Eurogamer erinnert an die besondere Atmosphäre und Charakterporträts.","source":1}],
+  "weaknesses":[{"text":"Eurogamer kritisiert ruckelige 2D-Sprites, schwierige KI und fehlende Bestenliste.","source":1},{"text":"PixelPacas nennt Framerateprobleme bei vielen Gegnern.","source":0}],
+  "audience":"Für Fans narrativer Weltraumschlachten mit längerer Kampagnenerzählung.",
+  "sources":[{"title":"PixelPacas: Wing Commander II Review","url":"https://pixelpacas.com/wing-commander-ii-vengeance-of-the-kilrathi-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://pixelpacas.com/wing-commander-ii-vengeance-of-the-kilrathi-review/","attribution":"Marcus Estrada / PixelPacas","changes":"DOS-Fassung, Story und Kritik zusammengefasst."},{"title":"Eurogamer Erstkontakt: Wing Commander 2","url":"https://www.eurogamer.de/erstkontakt-wing-commander-2","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.eurogamer.de/erstkontakt-wing-commander-2","attribution":"Alexander Bohn-Elias / Eurogamer","changes":"Grafik, Steuerung und Kampagnenkritik zusammengefasst."},{"title":"German Wikipedia: Wing Commander 2","url":"https://de.wikipedia.org/wiki/Wing_Commander_2","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

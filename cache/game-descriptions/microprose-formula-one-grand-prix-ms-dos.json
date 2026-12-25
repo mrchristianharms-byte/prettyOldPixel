@@ -1,0 +1,11 @@
+{
+  "gameId": "microprose-formula-one-grand-prix-ms-dos",
+  "overview": "Formula One Grand Prix ist eine MS-DOS-Rennsimulation von Geoff Crammond aus dem Jahr 1992. Sie bildet reale 1991er Strecken, Teams und Fahrzeuge mit detailorientierter Fahrzeugphysik ab.",
+  "facts": ["Genre: Formel-1-Simulation.", "MS-DOS-Fassung von 1992.", "Entwickler: Geoff Crammond; Publisher: MicroProse.", "Einzelspieler.", "Qualifikation, Rennen und umfangreiche Fahrzeugabstimmung."],
+  "story": "Eine erzählerische Kampagne fehlt. Der Spieler startet in einer kompletten Saison und versucht, Meisterschaftspunkte zu sammeln.",
+  "gameplay": "Der Spieler passt Flügel, Reifen, Bremsen und Übersetzungen an. 16 Strecken und 35 Fahrer bilden eine realistische Saison. Fahrassistenz, Schwierigkeiten und Wetter beeinflussen die Lernkurve.",
+  "strengths": [{"text":"Lilura1 lobt den maßgeschneiderten Setupprozess, die realistische Fahrphysik und die umfangreiche Saison.", "source": 0}],
+  "weaknesses": [{"text":"Lilura1 nennt die DOS-Grafik weniger stilvoll als Amiga, und Hardware-FPS können die Darstellung stark beeinflussen.", "source": 0}],
+  "audience": "Das Spiel richtet sich an Rennsimulationsfans, die Setup-Arbeit und realistische Fahrzeugkontrolle suchen.",
+  "sources": [{"title":"Lilura1: Formula One Grand Prix MicroProse","url":"https://lilura1.blogspot.com/2022/02/Formula-One-Grand-Prix-MicroProse.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://lilura1.blogspot.com/2022/02/Formula-One-Grand-Prix-MicroProse.html","attribution":"Lilura1","changes":"DOS-Fassung, Technik und Kritik zusammengefasst."},{"title":"DOSBox compatibility: Formula One Grand Prix","url":"https://www.dosbox.com/comp_list.php?showID=559","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.dosbox.com/comp_list.php?showID=559","attribution":"DOSBox community","changes":"DOS-Kompatibilitätsabgleich."}]
+}

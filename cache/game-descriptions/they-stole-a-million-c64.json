@@ -1,0 +1,11 @@
+{
+  "gameId":"they-stole-a-million-c64",
+  "overview":"They Stole a Million ist ein C64-Heist-Planungsspiel aus den 1980er-Jahren. Der Spieler organisiert Einbrüche durch Ausrüstung, Gruppen und Strategie.",
+  "facts":["Genre: Strategie und Heist-Simulation.","C64-Fassung.","Einzelspieler.","Team- und Ausrüstungsplanung."],
+  "story":"Der Spieler plant und führt mehrere Diebesfälle in einer Stadt aus.",
+  "gameplay":"Crewmitglieder erhalten Aufgaben, Ausrüstung wird gewählt und Gebäude werden erkundet.",
+  "strengths":[{"text":"C64-Wiki beschreibt die Kombination aus Teamplanung und Einbruch als originelles Konzept.","source":0},{"text":"Die deutsche Quelle nennt das Spiel als frühe Strategie- und Heist-Simulation.","source":1}],
+  "weaknesses":[{"text":"Die Spieltiefe ist für heutige Maßstäbe begrenzt und die Steuerung unkomfortabel.","source":0}],
+  "audience":"Geeignet für Liebhaber früher Heist-/Strategieexperimente.",
+  "sources":[{"title":"German Wikipedia: They Stole a Million","url":"https://de.wikipedia.org/wiki/They_Stole_a_Million","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Grundspiel und C64-Fassung kontrolliert."},{"title":"C64-Wiki: They Stole a Million","url":"https://www.c64-wiki.de/wiki/They_Stole_a_Million","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Team-/Heistmechanik zusammengefasst."}]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"ufo-enemy-unknown-ms-dos",
+  "overview":"UFO: Enemy Unknown ist ein 1994 erschienenes rundenbasiertes Strategie-/Taktikspiel für DOS. X-COM verwaltet Basen, Forschung und globale Einsätze gegen Aliens.",
+  "facts":["Genre: Strategie, Basisverwaltung und rundenbasierte Taktik.","MS-DOS-Fassung 1994.","Entwickler: Mythos/Games; Publisher: MicroProse.","Einzelspieler.","Geoscape und taktische Missionen."],
+  "story":"Alien-UFOs greifen die Erde an. X-COM ist die internationale Verteidigungseinheit.",
+  "gameplay":"Strategieebene verwaltet Geld, UFO-Abfang und Forschung. Taktische Einsätze steuern kleine Soldatengruppen in Echt-/Rundenkämpfen.",
+  "strengths":[{"text":"Game Bytes lobt die Zeit- und Ressourcenlogik sowie die Tiefe der taktischen Missionen.","source":0}],
+  "weaknesses":[{"text":"Die hohe Komplexität kann neue Spielerinnen und Spieler überfordern.","source":0}],
+  "audience":"Für Fans taktischer Strategie mit globaler Verwaltungsbasis.",
+  "sources":[{"title":"Doug/Jack: UFO Enemy Unknown, Game Bytes","url":"https://www.ibiblio.org/GameBytes/issue19/greviews/ufo.html","language":"Englisch","license":"Copyright","licenseUrl":"https://www.ibiblio.org/GameBytes/issue19/greviews/ufo.html","attribution":"Game Bytes","changes":"DOS-Fassung und taktische Mechanik zusammengefasst."},{"title":"German Wikipedia: UFO Enemy Unknown","url":"https://de.wikipedia.org/wiki/UFO:_Enemy_Unknown","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungsdaten kontrolliert."}]
+}

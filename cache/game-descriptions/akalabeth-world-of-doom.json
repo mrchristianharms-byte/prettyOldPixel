@@ -1,0 +1,25 @@
+{
+  "gameId": "akalabeth-world-of-doom",
+  "overview": "Akalabeth: World of Doom ist ein frühes Computer-Rollenspiel von Richard Garriott, das zunächst für den Apple II erschien. Zwischen einer einfachen Oberwelt und unterirdischen Labyrinthen erfüllt die Spielfigur Aufträge für Lord British; die Verbindung aus Erkundung und Monsterjagd prägt das Spiel, das später auch als Vorgänger der Ultima-Reihe bezeichnet und in einer eigenen DOS-Fassung in die Ultima Collection aufgenommen wurde.",
+  "facts": [
+    "Genre: Computer-Rollenspiel.",
+    "Hier beschrieben: ursprüngliche Apple-II-Fassung.",
+    "Entwickler: Richard Garriott; späterer Vertrieb durch California Pacific.",
+    "Spielmodus: Einzelspieler.",
+    "Eine spätere DOS-Fassung erschien in der Ultima Collection."
+  ],
+  "story": "Im Land Akalabeth schickt Lord British die Spielfigur aus, um gefährliche Monster zu besiegen. Die Aufträge bilden den Rahmen für wiederholte Reisen in die unterirdischen Verliese. Eine ausführliche, in vielen Dialogen erzählte Geschichte steht dabei nicht im Mittelpunkt. Stattdessen entsteht der Fortschritt durch die erfüllten Aufgaben und die weitere Erkundung der Spielwelt. Akalabeth wird häufig als Vorgänger der Ultima-Reihe bezeichnet. Für die spätere Veröffentlichung in der Ultima Collection erhielt es den Zusatz Ultima 0; diese DOS-Fassung ist von der ursprünglichen Apple-II-Ausgabe zu unterscheiden.",
+  "gameplay": "Auf einer schlichten Oberweltkarte bewegt sich die Spielfigur durch das Land. Ein wesentlicher Teil des Spiels findet in Verliesen statt, die aus der Ich-Perspektive als einfache Drahtgitter dargestellt werden. Dort sucht man nach den Monstern, die Lord British als Ziele vorgibt. Nach einem erfüllten Auftrag führt der Weg zurück zu ihm, bevor ein weiterer Gegner folgt. Die wiederkehrende Abfolge aus Auftrag, Abstieg und Rückkehr bildet den Kern des Spiels. Die Darstellung wechselt dabei zwischen der Karte der Oberwelt, der räumlichen Ansicht des Verlieses und Text. Das ursprüngliche Spiel gehört zu einer frühen Entwicklungsphase des Computer-Rollenspiels; die spätere DOS-Ausgabe ergänzt nach Angaben der Quellen unter anderem Farbe und Musik. Diese Ergänzungen sollten nicht als Eigenschaften der ursprünglichen Apple-II-Fassung verstanden werden.",
+  "audience": "Interessant ist Akalabeth vor allem für Menschen, die die frühen Formen des Computer-Rollenspiels und die Vorgeschichte von Ultima kennenlernen möchten. Der Schwerpunkt liegt auf wiederholter Erkundung und Monsteraufträgen, nicht auf einer umfangreich inszenierten Handlung. Die schlichte Darstellung und die Trennung von Oberwelt und Drahtgitter-Verlies unterscheiden es deutlich von moderneren Rollenspielen.",
+  "sources": [
+    {
+      "title": "Akalabeth – deutschsprachige Wikipedia, Version vom 23. November 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Akalabeth&oldid=272402717",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Spielinformationen zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "gameId": "falcon-patrol-c64",
+  "overview": "Falcon Patrol ist ein seitlich scrollendes Luftkampfspiel für den Commodore 64. Als Pilot eines senkrecht startenden Flugzeugs verteidigt man Flugfelder gegen anfliegende Gegner. Zwischen den Angriffen muss die Maschine landen, um Treibstoff und Munition aufzufüllen. Das Spiel ist der erste Teil der Reihe; sein Nachfolger stellt andere Gegner und zusätzliche Einrichtungen in den Mittelpunkt.",
+  "facts": [
+    "Genre: seitlich scrollendes Actionspiel mit Luftkämpfen.",
+    "Beschriebene Fassung: Commodore 64; das C64-Wiki nennt 1983 als Erscheinungsjahr, der Katalog 1984.",
+    "Entwickler: Steve Lee; Publisher: Virgin Games.",
+    "Spielmodus: Einzelspieler.",
+    "Steuerung: Joystick oder Tastatur.",
+    "Die Fortsetzung Falcon Patrol II erschien 1984."
+  ],
+  "story": "Eine ausführliche Geschichte über einzelne Figuren steht nicht im Vordergrund. Den Rahmen bilden die Verteidigung mehrerer Flugfelder und die Angriffe feindlicher Flugzeuge. Als Pilot der Falcon Patrol startet man, um die herannahenden Maschinen abzufangen, bevor sie die Stützpunkte zerstören. Die Flugfelder sind zugleich wichtig für die Versorgung des eigenen Flugzeugs. Statt einer fortlaufenden Handlung entstehen die Situationen aus den wiederkehrenden Angriffswellen und dem Versuch, die Einsatzbereitschaft möglichst lange aufrechtzuerhalten.",
+  "gameplay": "Das eigene Flugzeug kann senkrecht starten, die Höhe ändern und nach links oder rechts fliegen. Ein Radar zeigt herannahende Gegner und die verbliebenen Flugfelder. Feindliche Maschinen müssen abgeschossen werden, während sie selbst das Flugzeug und die Stützpunkte angreifen. Treibstoff und Munition sind begrenzt; deshalb gehört es zum Ablauf, auf einem intakten Flugfeld zu landen und nachzutanken beziehungsweise nachzuladen. Währenddessen läuft der Angriff weiter. Mit fortschreitendem Spiel werden mehr Gegner eingesetzt und die Pausen zwischen den Angriffen kürzer. Die seitlich scrollende Landschaft wiederholt sich. James Monkman beschreibt den ersten Teil rückblickend als ein an Defender erinnerndes Spiel; sein Artikel behandelt hauptsächlich das spätere PC-Remake und dessen Erweiterungen.",
+  "strengths": [
+    { "text": "James Monkman hebt rückblickend die Beweglichkeit des Flugzeugs und das aus seiner Sicht gelungene Steuergefühl des C64-Originals hervor.", "source": 1 }
+  ],
+  "audience": "Falcon Patrol eignet sich für Interessierte an frühen C64-Actionspielen, die kurze Luftkämpfe mit dem Schutz von Bodenzielen verbinden möchten. Das Spiel verlangt, Gegner im Blick zu behalten und zugleich die Versorgung des eigenen Flugzeugs zu planen. Wer die Fortsetzung oder das PC-Remake kennt, sollte deren zusätzliche Gegner und Einrichtungen nicht automatisch im ersten Teil erwarten.",
+  "sources": [
+    {
+      "title": "C64-Wiki: Falcon Patrol",
+      "url": "https://www.c64-wiki.de/wiki/Falcon_Patrol",
+      "language": "Deutsch",
+      "license": "GNU FDL 1.2 oder später",
+      "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen",
+      "attribution": "C64-Wiki-Mitwirkende; Autorenhistorie beim Abruf nicht verfügbar",
+      "changes": "Tatsachen abgeglichen; keine Textübernahme."
+    },
+    {
+      "title": "James Monkman: Patrol Falcon, RGCD",
+      "url": "https://www.everygamegoing.com/larticle/Patrol-Falcon-000/30283/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.everygamegoing.com/larticle/Patrol-Falcon-000/30283/",
+      "attribution": "James Monkman / RGCD",
+      "changes": "Einordnung des C64-Originals zusammengefasst."
+    }
+  ]
+}

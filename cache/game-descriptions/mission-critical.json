@@ -1,0 +1,11 @@
+{
+  "gameId": "mission-critical",
+  "overview": "Mission Critical ist ein 1995 erschienenes Science-Fiction-Abenteuer von Legend Entertainment für DOS. Der Spieler ist der einzige Überlebende auf einem beschädigten Kriegsschiff und muss Reparatur, Verteidigung und eine geheime Mission bewältigen.",
+  "facts": ["Genre: Science-Fiction-Abenteuer mit Rätsel- und Strategieelementen.", "MS-DOS-Fassung von 1995.", "Entwickler und Publisher: Legend Entertainment.", "Einzelspieler.", "FMV-Einlagen, Schiffssysteme und Weltraumkämpfe."],
+  "story": "Das Raumschiff Lexington eskortiert eine geheimnisvolle Mission. Nach einem Angriff erwacht der Spieler als einziger Überlebender und setzt die mission fort.",
+  "gameplay": "Reparatur, Inventar, Raumschiffnavigation und taktische Drohnenkämpfe wechseln sich ab. Ein automatisierter Kampfmodus steht für Frust empfindliche Spieler zur Verfügung.",
+  "strengths": [{"text":"Old PC Gaming lobt die anspruchsvolle Handlung, die gut geschriebene Science-Fiction und die kämpferischen Einsatzmöglichkeiten.", "source": 0}],
+  "weaknesses": [{"text":"Die FMV-Schauspieler treten nur kurz auf, und der Spielablauf kombiniert unterschiedliche Genres.", "source": 0}],
+  "audience": "Das Spiel richtet sich an Adventure-Fans mit Interesse an Science-Fiction, Raumfahrt und technischen Rätseln.",
+  "sources": [{"title":"Old PC Gaming: Mission Critical review","url":"https://oldpcgaming.net/mission-critical-review/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://oldpcgaming.net/mission-critical-review/","attribution":"Old PC Gaming","changes":"DOS-Fassung und Spielablauf zusammengefasst."},{"title":"English Wikipedia: Mission Critical","url":"https://en.wikipedia.org/wiki/Mission_Critical_(video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Identität und Veröffentlichung kontrolliert."}]
+}

@@ -13,6 +13,9 @@ import { renderMarkdown } from "../../src/ai-bot-generation/site-markdown.mjs";
 import { gameStatistics } from "../../src/content-data/game-statistics.mjs";
 import { gameStatisticsYearSvg } from "../../src/site-generation/widget/game-statistics.mjs";
 import { videoListEntry } from "../../src/site-generation/widget/video-entry.mjs";
+import { exportAppData } from "../../src/app-generation/app-model.mjs";
+import { generateApi } from "../../src/ai-bot-generation/site-api.mjs";
+import { loadGameDescriptions } from "../../src/content-data/game-descriptions.mjs";
 
 const channel = { id: "UC-games", title: "Pretty Old Pixel" };
 const videoId = (index) => `g${String(index).padStart(10, "0")}`;
@@ -67,6 +70,44 @@ function metadataModel(count = 2) {
 }
 
 const graph = (html) => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/u)[1])["@graph"];
+
+test("zeigt geprüfte Hintergrundtexte mit Quellen in HTML und Markdown, nicht in App oder API", async (t) => {
+  const model = normalizeSources(fixture(), { games: [definition()] });
+  const game = model.games[0];
+  const directory = await mkdtemp(path.join(tmpdir(), "game-background-"));
+  t.after(() => rm(directory, { recursive: true, force: true }));
+  const file = path.join(directory, "descriptions.json");
+  await writeFile(file, JSON.stringify({ descriptions: [{
+    gameId: game.id,
+    overview: 'Ein <Spiel> & "mehr".', facts: ["Genre: Test"], story: "Eine Handlung.", gameplay: "Ein Spielverlauf.",
+    strengths: [{ text: "Gelobte <Mechanik>", source: 0 }], weaknesses: [{ text: "Kritisierte Steuerung", source: 0 }],
+    audience: "Eine Zielgruppe.",
+    sources: [{
+      title: "Quelle & Test", url: "https://example.org/article?oldid=1", language: "Englisch",
+      license: "Testlizenz", licenseUrl: "https://example.org/license", attribution: "Testautor",
+      changes: "Zusammengefasst und übersetzt",
+    }],
+  }] }));
+  await loadGameDescriptions(model, file);
+  const config = createSiteConfig();
+  const page = renderSite(model, config, config.href("assets/test.css")).get(`${game.route}index.html`);
+  assert.match(page.html, /Hintergrundinformationen zum Spiel/u);
+  assert.match(page.html, /Ein &lt;Spiel&gt; &amp; &quot;mehr&quot;\./u);
+  assert.match(page.html, /href="https:\/\/example\.org\/article\?oldid=1"/u);
+  assert.match(page.html, /Stärken &amp; Schwächen – Fremdeinschätzungen/u);
+  assert.match(page.html, /Gelobte &lt;Mechanik&gt; \(Quelle: <a href="https:\/\/example\.org\/article\?oldid=1"/u);
+  assert.ok(page.html.indexOf("Hintergrundinformationen zum Spiel") > page.html.indexOf("data-video-series"));
+  const markdown = renderMarkdown(page, config);
+  for (const text of ["Hintergrundinformationen zum Spiel", "Genre: Test", "Eine Handlung.", "Ein Spielverlauf.", "Gelobte <Mechanik>", "Kritisierte Steuerung", "Eine Zielgruppe.", "Testautor", "Testlizenz", "Zusammengefasst und übersetzt", "https://example.org/article?oldid=1"]) {
+    assert.ok(markdown.includes(text), text);
+  }
+  assert.ok(!Object.hasOwn(exportAppData(model, config.baseUrl).games[0], "backgroundDescription"));
+  const api = JSON.parse(generateApi(model, config).get("api/v1/content.json"));
+  assert.ok(!Object.hasOwn(api.games[0], "backgroundDescription"));
+  delete game.backgroundDescription;
+  assert.doesNotMatch(renderSite(model, config, config.href("assets/test.css")).get(`${game.route}index.html`).html,
+    /Hintergrundinformationen zum Spiel/u);
+});
 
 test("zeigt alle Spiele in einer zusätzlichen Tabelle nach erstem Videojahr und Titel", () => {
   const input = fixture(8);
@@ -756,6 +797,26 @@ test("Akalabeth behält Apple II als Hauptversion und zeigt Ultima Collection al
   assert.match(table, /<td><span class="release-country">United Kingdom<\/span><span class="release-country">United States<\/span><\/td>/u);
   assert.match(table, /Veröffentlichungen für Apple II, MS-DOS/u);
   assert.match(html, /<dt>Plattform<\/dt><dd>Apple II<\/dd>/u);
+});
+
+test("lädt Spielbeschreibungen aus dem Cacheverzeichnis des Offline-Modells", async (t) => {
+  const cacheDir = await mkdtemp(path.join(tmpdir(), "pixel-game-description-"));
+  t.after(() => rm(cacheDir, { recursive: true, force: true }));
+  const input = fixture();
+  for (const [file, data] of [
+    ["youtube-videos.json", input.videos], ["youtube-playlists.json", input.playlists],
+    ["blaetterabend-videos.json", input.magazines],
+  ]) await writeFile(path.join(cacheDir, file), JSON.stringify(data));
+  await mkdir(path.join(cacheDir, "game-descriptions"));
+  await writeFile(path.join(cacheDir, "game-descriptions/cadaver.json"), JSON.stringify({
+    gameId: "cadaver", overview: "Lokaler Hintergrundtext.", sources: [{
+      title: "Testquelle", url: "https://example.org/article", language: "Deutsch",
+      license: "Testlizenz", licenseUrl: "https://example.org/license", attribution: "Testautor", changes: "Zusammengefasst",
+    }],
+  }));
+  const model = await loadContentData(cacheDir, { games: [definition()] });
+  const config = createSiteConfig();
+  assert.match(renderSite(model, config, config.href("assets/test.css")).get("spiele/cadaver/index.html").html, /Lokaler Hintergrundtext\./u);
 });
 
 test("fehlender Metadatencache wird gemeldet; beschädigter Cache bricht das Laden ab", async (t) => {

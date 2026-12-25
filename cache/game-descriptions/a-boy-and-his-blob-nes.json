@@ -1,0 +1,42 @@
+{
+  "gameId": "a-boy-and-his-blob-nes",
+  "overview": "In diesem NES-Abenteuer erkundet ein Junge gemeinsam mit dem formwandelnden Blobert fremde und vertraute Orte. Statt Hindernisse allein zu überwinden, nutzt er die Verwandlungen seines Begleiters: Welche Süßigkeit die passende Hilfe liefert, ist ein wesentlicher Teil der Rätsel.",
+  "facts": [
+    "Genre: Rätsel- und Plattformspiel.",
+    "Fassung: Nintendo Entertainment System; später auch als Virtual-Console-Veröffentlichung.",
+    "Gestaltung: David Crane und Garry Kitchen; Veröffentlichung unter anderem durch Absolute Entertainment.",
+    "Erstveröffentlichung: 1989 in Nordamerika.",
+    "Spielmodus: Einzelspieler."
+  ],
+  "story": "Blobert stammt vom Planeten Blobolonia, dessen Bewohner unter einem Tyrannen leiden. Ein Junge schließt sich ihm an, um ihm zu helfen. Die Reise beginnt auf der Erde und führt das ungleiche Paar schließlich zu Bloberts Heimat. Die Geschichte bildet den Rahmen für die Suche nach Schätzen und Wegen durch die Spielwelt; entscheidend ist dabei, dass die beiden Figuren nur gemeinsam vorankommen.",
+  "gameplay": "Gesteuert wird der Junge in einer zweidimensionalen Ansicht. Blobert folgt ihm und kann durch verschiedene Bonbons seine Gestalt ändern. Je nach Sorte wird er etwa zur Leiter oder zu einer anderen Hilfe, mit der sich ein Hindernis überwinden lässt. Der Junge kann nicht selbst springen und ist deshalb auf seinen Begleiter angewiesen. Auf dem Weg erkundet das Duo zusammenhängende Bereiche, sammelt Schätze und weicht Gefahren aus. Die vorhandenen Bonbons müssen überlegt eingesetzt werden: Das Ausprobieren der Verwandlungen gehört ebenso zum Spiel wie die Entscheidung, welche Fähigkeit an einer bestimmten Stelle weiterhilft.",
+  "strengths": [
+    { "text": "Nintendo Life würdigte die ungewöhnliche Grundidee: Die unterschiedlichen Verwandlungen des Begleiters eröffnen vielfältige Möglichkeiten, Hindernisse zu überwinden.", "source": 1 },
+    { "text": "Der Test hob außerdem hervor, dass sich die Spielwelt im eigenen Tempo erkunden lässt und der Spieler nach Schätzen und Wegen suchen kann.", "source": 1 }
+  ],
+  "weaknesses": [
+    { "text": "Die offene Suche kann laut Nintendo Life mühsam wirken, besonders wenn mehr unmittelbare Action erwartet wird; auch die Steuerung benötige Eingewöhnung.", "source": 1 },
+    { "text": "Das Magazin bemängelte außerdem, dass sich die wenigen Musikstücke häufig wiederholen und die Klangeffekte wenig Abwechslung bieten.", "source": 1 }
+  ],
+  "audience": "Das Spiel richtet sich an Menschen, die lieber erkunden und mit ungewöhnlichen Werkzeugen experimentieren, als sich allein auf Sprünge und Kämpfe zu verlassen. Die Rätsel rund um Bloberts Verwandlungen unterscheiden das NES-Original von einem gewöhnlichen Plattformspiel; seine Steuerung erfordert nach Einschätzung von Nintendo Life etwas Eingewöhnung.",
+  "sources": [
+    {
+      "title": "A Boy and His Blob – deutschsprachige Wikipedia, Version vom 7. März 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=A_Boy_and_His_Blob&oldid=265007670",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    },
+    {
+      "title": "Nintendo Life: A Boy and His Blob: Trouble on Blobolonia Review",
+      "url": "https://www.nintendolife.com/reviews/2009/11/a_boy_and_his_blob_trouble_on_blobolonia_virtual_console",
+      "language": "Englisch",
+      "license": "Urheberrechtlich geschützt",
+      "licenseUrl": "https://www.nintendolife.com/terms",
+      "attribution": "Corbie Dillard, Nintendo Life, 26. November 2009",
+      "changes": "Als Fakten- und Rezensionsbeleg ausgewertet; keine Textübernahme."
+    }
+  ]
+}

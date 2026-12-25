@@ -1,0 +1,34 @@
+{
+  "gameId": "christoph-kolumbus-ms-dos",
+  "overview": "Christoph Kolumbus ist ein Wirtschafts- und Strategiespiel von Software 2000, das Seefahrt, Handel und den Aufbau von Kolonien verbindet. Ab 1492 führt man eine europäische Seemacht, erkundet eine zunächst unbekannte Karte und versucht, sich gegen andere Mächte durchzusetzen. Der Schwerpunkt liegt auf der Organisation von Expeditionen, Siedlungen und Warenströmen. Das Spiel behandelt die Expansion aus europäischer Perspektive; die bereisten Gebiete sind nicht menschenleer.",
+  "facts": [
+    "Genre: Wirtschafts- und Globalstrategie mit Seefahrt und Kolonieverwaltung.",
+    "Entwickler und Publisher der deutschen Originalausgabe: Software 2000.",
+    "Erscheinungsjahr: 1994; die Katalogseite bezieht sich auf MS-DOS.",
+    "Das Spiel erschien auch für Amiga und bietet Einzel- und Mehrspielerpartien.",
+    "Die englische Ausgabe trägt unter anderem den Titel Exploration."
+  ],
+  "story": "Ausgangspunkt ist das Jahr 1492. Die Spielenden wählen eine historische Seefahrerfigur und vertreten eine europäische Macht. Vom Heimathafen aus werden Expeditionen ausgerüstet, unbekannte Küsten auf der Spielkarte erkundet und Handelsmöglichkeiten gesucht. In den bereisten Gebieten bestehen bereits Siedlungen indigener Menschen; das Spiel erlaubt dort Handel oder militärische Eroberung. Rivalisierende europäische Mächte verfolgen eigene Ziele. Die historische Ausgangslage bildet den Rahmen für eine frei verlaufende Partie, in der wirtschaftliche und militärische Entscheidungen über den weiteren Verlauf bestimmen.",
+  "gameplay": "Zunächst wird im Heimathafen ein Schiff für die Fahrt vorbereitet. Auf einer Karte werden neue Gebiete erkundet; an Land können Mannschaften ausgeschifft und Siedlungen aufgebaut oder übernommen werden. Plantagen und Bergwerke liefern Waren, die zum Heimathafen gebracht und dort verkauft werden können. Mit den Einnahmen lassen sich weitere Schiffe, Truppen und Einrichtungen finanzieren. Neben der Verwaltung eigener Siedlungen müssen Transportwege und Begegnungen mit konkurrierenden Mächten berücksichtigt werden. Deren Schiffe und Siedlungen können angegriffen werden, wodurch wirtschaftliche und militärische Entscheidungen ineinandergreifen. Auch Handel ist ein Weg, mit den bereits ansässigen Menschen in Kontakt zu treten. Das langfristige Ziel besteht darin, die Konkurrenz zu übertreffen und innerhalb des vorgegebenen Zeitrahmens aufzusteigen. Neben Computergegnern sind auch menschliche Mitspielende möglich. Wer gegnerische Schiffe kapern will, kann zuvor einen Kaperbrief erwerben und dadurch Folgen für das eigene gesellschaftliche Ansehen vermeiden.",
+  "audience": "Das Spiel eignet sich für Menschen, die Aufbau, Transport und wirtschaftliche Planung in einem historischen Strategieszenario verbinden möchten. Gefragt ist Geduld für längere Expeditionen und die Abstimmung von Schiffen, Siedlungen und Ressourcen. Konflikte mit Konkurrenten gehören zum Spiel, sind aber Teil eines größeren wirtschaftlichen Rahmens. Eine verlässlich belegte Spielzeit für die DOS-Fassung liegt hier nicht vor.",
+  "sources": [
+    {
+      "title": "Wikipedia: Christoph Kolumbus, Version vom 07.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Christoph_Kolumbus_%28Computerspiel%29&oldid=265012232",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip zusammengefasst und neu formuliert."
+    },
+    {
+      "title": "MicroProse: Exploration auf Steam",
+      "url": "https://store.steampowered.com/app/3020300/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://store.steampowered.com/app/3020300/",
+      "attribution": "MicroProse Software / Steam",
+      "changes": "Neuauflage zum Spielabgleich herangezogen."
+    }
+  ]
+}

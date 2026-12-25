@@ -1,0 +1,25 @@
+{
+  "gameId": "highnoon-c64",
+  "overview": "High Noon ist ein Western-Actionspiel für den Commodore 64. Als Sheriff verteidigt man eine kleine Stadt gegen Banditen, die aus verschiedenen Richtungen angreifen. Die Spielrunden wechseln zwischen Schusswechseln auf einem überschaubaren Schauplatz und kurzen Duellen, bei denen die Reaktion zählt.",
+  "facts": [
+    "Genre: Western-Actionspiel.",
+    "Beschriebene Fassung: Commodore 64, 1984.",
+    "Publisher: Ocean Software.",
+    "Spielerfigur: Sheriff einer Westernstadt.",
+    "Gesteuert wird auf dem C64 mit dem Joystick."
+  ],
+  "story": "Die Handlung gibt dem Spiel einen einfachen Westernrahmen: Ein Sheriff soll die Bewohner einer Stadt vor Banditen schützen. Die Angreifer bedrohen unter anderem die Bank und Menschen aus dem Saloon. Eine ausführliche Erzählung mit Dialogen steht nicht im Mittelpunkt; stattdessen wird die Ausgangslage in mehreren aufeinanderfolgenden Actionrunden ausgespielt. Das Spiel greift Motive des Westernkinos auf und verwendet laut C64-Wiki eine Version der Melodie aus dem Film High Noon. Das Wiki weist zugleich darauf hin, dass die Handlung des Spiels keine umfassende Umsetzung des Films darstellt.",
+  "gameplay": "Der Sheriff bewegt sich über den Bildschirm und kann horizontal, vertikal und diagonal schießen. Banditen tauchen an verschiedenen Stellen auf und erwidern das Feuer. In späteren Runden kommen unter anderem Reiter und Angreifer mit Sprengstoff hinzu. Der Schauplatz bleibt zunächst die Stadt; der fünfte Abschnitt führt vor das Versteck der Banditen. Nach jeder Runde folgt ein Duell gegen einen einzelnen Gegner. Dort ist eine schnelle Reaktion auf das Ziehen der Waffe gefragt. Ein wiederkehrendes Detail ist der Bestatter, der gefallene Figuren abtransportiert. Nach dem fünften Abschnitt beginnt die Folge laut C64-Wiki erneut und es gibt ein zusätzliches Leben. Die Anforderungen entstehen vor allem durch Gegner aus verschiedenen Richtungen und den Wechsel zwischen Schusswechsel und Duell.",
+  "strengths": [
+    {"text": "Cheeky Commodore Gamer hebt die Richtungssteuerung, die wechselnden Gegner und den schwarzen Humor des Bestatters hervor.", "source": 0},
+    {"text": "C64-Wiki-Nutzer Rockford gefallen die Figuren, die Musik und die kleinen Animationen; Klaws nennt ebenfalls den Bestatter als besonderes Detail.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "C64-Wiki-Nutzer Robotron2084 und Blubarju empfinden das Spieltempo als zu langsam; Rockford gefällt gerade diese Geschwindigkeit.", "source": 1}
+  ],
+  "audience": "High Noon eignet sich für Fans kurzer C64-Actionspiele und klassischer Westernmotive. Die Regeln sind schnell erfasst, doch bei Angriffen aus mehreren Richtungen und in den Duellen ist Reaktion gefragt. Die Meinungen zum Tempo gehen auseinander: Während manche die gemächliche Bewegung schätzen, finden andere sie bremsend.",
+  "sources": [
+    {"title": "Cheeky Commodore Gamer: High Noon", "url": "https://www.cheekycommodoregamer.co.uk/games/high-noon/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.cheekycommodoregamer.co.uk/games/high-noon/", "attribution": "Cheeky Commodore Gamer", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "C64-Wiki: Highnoon", "url": "https://www.c64-wiki.de/wiki/High_Noon", "language": "Deutsch", "license": "GNU FDL 1.2 oder später", "licenseUrl": "https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen", "attribution": "C64-Wiki-Mitwirkende; Kommentare von Rockford, Klaws, Robotron2084 und Blubarju", "changes": "Tatsachen und Einschätzungen zusammengefasst."}
+  ]
+}

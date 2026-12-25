@@ -1,0 +1,27 @@
+{
+  "gameId": "dragon-s-lair-ms-dos",
+  "overview": "Dragon’s Lair ist die CD-ROM-Ausgabe des Laserdisc-Klassikers für DOS. Dirk the Daring muss gegen zeitlich genau ausgelöste Bedrohungen das Schloss Singes durchqueren und Prinzessin Daphne retten. Die adaptierte PC-Fassung enthält animierte Szenen und reduziert die Interaktion auf Richtungs-, Schwert- und Timingbefehle.",
+  "facts": [
+    "Genre: Animations- und Quick-Time-Arcade-Spiel.",
+    "Beschriebene Fassung: ReadySoft PC-CD-ROM, DOS, 1993.",
+    "Protagonist: Dirk the Daring.",
+    "Einzelspieler; Tastatur oder Joystick.",
+    "Technische Basis: VGA und mindestens 386 laut Verpackung."
+  ],
+  "story": "Der Ritter Dirk the Daring zieht in das Schloss des Drachen Singe, um Prinzessin Daphne zu befreien. Der Weg führt durch verschiedene gefährliche Räume und Szenen mit Monstern, Fallen und skurrilen Hindernissen. Die Handlung selbst ist knapp und orientiert sich am arcadigen Abenteuer. Zwischen den animierten Sequenzen steuert Dirk keine frei erkundete Umgebung, sondern führt zum richtigen Zeitpunkt eine kleine Auswahl von Befehlen aus.",
+  "gameplay": "Die CD-ROM zeigt den Verlauf als Zeichentricksequenzen. Der Spieler entscheidet, ob Dirk sich in eine Richtung bewegt, sein Schwert einsetzt oder eine Handlung ausführt. Eine falsche Eingabe löst eine Todesszene aus; eine passende Eingabe führt zur nächsten Szene. Die angeklickten PC-Tests bestätigen Tastatur und Joystick sowie Sound-Blaster-Unterstützung. Michael Levy lobt 1994 die flüssige Darstellung und die Nähe zu einem Cartoon. RetroArchives kritisiert dagegen die extremen Zeitfenster der DOS-CD-Version. Ein 1994er Test erwähnt ausgelassene Szenen, während die Verpackung als Mindestvoraussetzung einen 386er und 4 MB RAM nennt.",
+  "strengths": [
+    {"text": "Michael Levy lobt die Präsentation der PC-CD-ROM als außerordentlich cartoonartig und die Animation als weitgehend vollständig adaptiert.", "source": 2},
+    {"text": "RetroArchives hebt die im Vergleich zu anderen Versionen bessere technische Darstellung der DOS-CD-ROM hervor.", "source": 1}
+  ],
+  "weaknesses": [
+    {"text": "Levy kritisiert die geringe Komplexität und rasche Abnutzung, nachdem die knapp dreißig bis fünfundreißig Szenen gelernt sind.", "source": 2},
+    {"text": "RetroArchives kritisiert die extrem engen Timingfenster als die schwierigste Schwäche der PC-Portierung.", "source": 1}
+  ],
+  "audience": "Dragon’s Lair spricht Zuschauerinnen und Spieler an, die animierte Arcade-Sequenzen und das Lernen kurzer Reaktionsabläufe bevorzugen. Die CD-ROM-Fassung ist weniger für frei erkundende Adventure-Spieler geeignet. Wer Geduld beim wiederholten Ausprobieren und Memorieren besitzt, kann die 1993er PC-Adaption als historisches Multimedia-Spiel genießen.",
+  "sources": [
+    {"title":"RetroArchives: Dragon’s Lair, PC-CD-ROM","url":"https://retroarchives.fr/dragons-lair-advanced-microcomputer-systems/","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retroarchives.fr/dragons-lair-advanced-microcomputer-systems/","attribution":"RetroArchives","changes":"DOS-CD-ROM-Fassung und Fremdtest ausgewertet."},
+    {"title":"Michael Levy: Dragon’s Lair CD-ROM, Game Bytes, 1994","url":"http://www.ibiblio.org/GameBytes/issue18/greviews/dlair/dlair.html","language":"Englisch","license":"Copyright: Michael Levy / Game Bytes","licenseUrl":"http://www.ibiblio.org/GameBytes/issue18/greviews/dlair/dlair.html","attribution":"Michael Levy / Game Bytes","changes":"Einschätzungen sinngemäß zusammengefasst."},
+    {"title":"Eli’s Software Encyclopedia: Dragon’s Lair PC-CD-ROM","url":"https://elisoftware.org/wiki/Dragon%27s_Lair_(PC,_CD-ROM)_ReadySoft_-_1993_USA,_Canada_Release_(OEM)","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://elisoftware.org/wiki/Dragon%27s_Lair_(PC,_CD-ROM)_ReadySoft_-_1993_USA,_Canada_Release_(OEM)","attribution":"ReadySoft; Eli’s Software Encyclopedia","changes":"Verpackungsangaben und Systemanforderungen ausgewertet."}
+  ]
+}

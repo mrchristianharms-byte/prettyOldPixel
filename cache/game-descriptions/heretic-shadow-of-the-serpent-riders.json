@@ -1,0 +1,27 @@
+{
+  "gameId": "heretic-shadow-of-the-serpent-riders",
+  "overview": "Heretic: Shadow of the Serpent Riders ist die erweiterte DOS-Ausgabe von Heretics drei Episoden des Fantasy-Shooters sowie zwei zusätzlicher Episoden. Das Spiel nutzt eine modifizierte Doom-Technik, ersetzt deren Waffen und Gegner aber durch Magie, Bestien und besondere Gegenstände. Die robuste Action wird durch vertikales Blickfeld, Inventar und versteckte Wege ergänzt.",
+  "facts": [
+    "Genre: Fantasy-Ego-Shooter.",
+    "Beschriebene Fassung: MS-DOS, komplette Ausgabe.",
+    "Entwickler: Raven Software.",
+    "Erstveröffentlichung der Grundfassung: 1994.",
+    "Shadow of the Serpent Riders: GT Interactive-Ausgabe, zusätzliche Episoden."
+  ],
+  "story": "Der Spieler übernimmt den Elfenkrieger Corvus in einem von den Serpent Riders unterworfenen Reich. Die Handlung um Bruderschaften, die Sidhe und den Aufstand gegen D’Sparil bildet den Rahmen für die Episoden. Die Erzählung wird nicht in umfangreichen Zwischensequenzen erzählt. Stattdessen führt die Suche nach Schlüsseln und Ausgängen durch Burgen, Höhlen und Kathedralen.",
+  "gameplay": "Die Action orientiert sich am schnellen Vorstoß durch Levels. Waffen reichen von magischen Armbrüsten bis zu Stäben und fliegenden Geschosswaffen. Ein Inventar erlaubt Gegenstände wie die Wings of Wrath oder Morph Ovum. Das modifizierte Engine-System erlaubt Blickbewegungen nach oben und unten. Tom Clare lobt die Waffenvielfalt und das Tempo, kritisiert jedoch die deutliche Ähnlichkeit zu Doom und die wiederholten düsteren Räume. RetroMaggedon hebt die frühe Nutzung eines Inventars hervor, bemängelt aber verwirrende Maps und unkomfortable Tastaturbelegung.",
+  "strengths": [
+    {"text":"Tom Clare lobt die vielfältigen magischen Waffen, die Erkundungsoptionen und die sympathische Fantasy-Anmutung.", "source": 1},
+    {"text":"RetroMaggedon nennt das Tempo, die Farben und den frühen Inventaransatz als positive Merkmale.", "source": 2}
+  ],
+  "weaknesses": [
+    {"text":"Clare vergleicht die technische Nähe zu Doom als Ursache für fehlende Eigenständigkeit in manchen Bereichen.", "source": 1},
+    {"text":"RetroMaggedon kritisiert verwirrende Karten, fehlende WASD-Unterstützung in der damaligen Steuerung und kleine Designschwankungen.", "source": 2}
+  ],
+  "audience": "Heretic eignet sich für Fans früher 3D-Shooter, die eine Doom-ähnliche Geschwindigkeit mit Inventar und Fantasy-Waffen kombinieren möchten. Die Komplettausgabe bietet deutlich mehr Episoden als die ursprüngliche Shareware. Moderne Spieler sollten die alten Tastatur- und Kartengewohnheiten beachten.",
+  "sources": [
+    {"title":"Steam: Heretic: Shadow of the Serpent Riders","url":"https://store.steampowered.com/app/2390/Heretic_Shadow_of_the_Serpent_Riders/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://store.steampowered.com/legal/","attribution":"id Software / Steam","changes":"Paketumfang und Spielmodus ausgewertet."},
+    {"title":"The Pixel Empire: Heretic PC review","url":"https://www.thepixelempire.net/heretic-pc-review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.thepixelempire.net/heretic-pc-review.html","attribution":"Tom Clare / The Pixel Empire","changes":"Dos-Rückblick und eigene Bewertung zusammengefasst."},
+    {"title":"RetroMaggedon: Heretic DOS Review","url":"https://retromaggedon.com/index.php/1907-2/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retromaggedon.com/index.php/1907-2/","attribution":"tankMage / RetroMaggedon","changes":"DOS-Spezifische Mechaniken und Bewertung zusammengefasst."}
+  ]
+}

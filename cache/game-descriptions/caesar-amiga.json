@@ -1,0 +1,50 @@
+{
+  "gameId": "caesar-amiga",
+  "overview": "Caesar ist ein historisches Aufbauspiel von Impressions Games, in dem eine römische Provinz verwaltet und eine eigene Stadt entwickelt wird. Wohnungen, öffentliche Einrichtungen und Versorgung müssen mit den verfügbaren finanziellen Mitteln sorgfältig geplant werden; neben der Stadtentwicklung spielt auch die Sicherheit der Provinz eine Rolle. Das Spiel erschien für den Amiga; spätere Ausgaben und die Deluxe-Variante werden davon getrennt betrachtet.",
+  "facts": [
+    "Genre: Stadtaufbau und Provinzverwaltung im Römischen Reich.",
+    "Entwickler: Impressions Games; Plattform dieser Spieleseite: Amiga.",
+    "Weitere Plattformen sind Atari ST und MS-DOS.",
+    "Die ursprüngliche Ausgabe erschien 1992; später folgten weitere Fassungen und Caesar Deluxe.",
+    "Spielmodus: Einzelspieler laut Paizomen.",
+    "Angaben zum Publisher unterscheiden sich je nach Quelle und Ausgabe; eine eindeutige regionale Zuordnung bleibt offen."
+  ],
+  "story": "Die Spielenden übernehmen die Rolle eines römischen Statthalters und kümmern sich um eine Provinz des Reiches. Ziel ist es, die anvertraute Region zu entwickeln und sich für weitere Aufgaben zu empfehlen. Der Rückblick von SierraVault verweist hierzu auf das ursprüngliche Handbuch: Gute Verwaltung kann zur Beförderung und damit zur Verantwortung für eine weitere Provinz führen. Ein abschließender Aufstieg steht als langfristiges Ziel im Raum. Der historische Schauplatz liefert den Rahmen für den Stadtbau und die Verwaltung; eine fortlaufende Geschichte mit einzelnen Heldinnen oder Helden steht nicht im Vordergrund. Wichtiger sind die Entscheidungen darüber, wie die Bevölkerung versorgt und die Provinz geschützt wird.",
+  "gameplay": "Die deutsche Wikipedia beschreibt die Planung von Gebäuden und Infrastruktur, darunter Schulen, Tempel, Thermen und Aquädukte. Nach der Handbuchzusammenfassung bei SierraVault umfasst die Verwaltung sowohl eine Stadt- als auch eine Provinzansicht. Dort werden neben Wohnraum und Einrichtungen auch Verkehrswege und die Verteidigung berücksichtigt. Ausgaben und Einnahmen müssen dabei gegeneinander abgewogen werden. Laut der von SierraVault referierten Anleitung fließen unter anderem Frieden, Kultur und Wohlstand in die Beurteilung einer Provinz ein. Berater informieren demnach darüber, wie weit die Provinz bei diesen Zielen vorangekommen ist. Das Spiel verbindet so den räumlichen Aufbau mit übergeordneten Verwaltungszielen. Die herangezogene Seite referiert auch zeitgenössische Amiga-Besprechungen; deren Originaltexte und das verlinkte Handbuch waren beim Abruf nicht zugänglich. Deshalb werden ihre Angaben hier ausdrücklich als indirekt wiedergegeben und keine Details anderer Ports ungeprüft auf den Amiga übertragen.",
+  "strengths": [
+    {
+      "text": "SierraVault zufolge lobte Neil Jackson in Amiga Format die Kombination aus Strategie und Simulation; der Originaltest war nicht direkt zugänglich.",
+      "source": 2
+    }
+  ],
+  "audience": "Caesar eignet sich für Menschen, die historische Stadtaufbauspiele und die Planung von Versorgung und Infrastruktur mögen. Wer lieber einzelne Schlachten unmittelbar steuert, sollte den Schwerpunkt auf Verwaltung und Entwicklung berücksichtigen. SierraVault ordnet das Spiel in die Tradition von SimCity ein; die römische Provinz und ihre Verteidigung bilden dabei einen anderen Rahmen. Eine gesicherte Angabe zur Spielzeit der Amiga-Ausgabe liegt nicht vor.",
+  "sources": [
+    {
+      "title": "Wikipedia: Caesar (Computerspiel), Version vom 29.03.2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Caesar_%28Computerspiel%29&oldid=265711409",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die Versionsseite",
+      "changes": "Spielprinzip und Amiga-Zuordnung gelesen; aus ausgeschlossenen Quellen referierte Testangaben nicht verwendet."
+    },
+    {
+      "title": "Alexander Vandewalle: Caesar, Paizomen, 26.08.2020",
+      "url": "https://paizomen.com/2020/08/26/caesar/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://paizomen.com/2020/08/26/caesar/",
+      "attribution": "Alexander Vandewalle / Paizomen",
+      "changes": "Einordnung als Einzelspieler-Aufbauspiel und Plattformliste einschließlich Amiga geprüft; keine Artikelpassagen übernommen."
+    },
+    {
+      "title": "SierraVault: Caesar, Stand 04.12.2026",
+      "url": "https://mirror.sierravault.net/games/caesar/1992-caesar",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://mirror.sierravault.net/games/caesar/1992-caesar",
+      "attribution": "SierraVault; Handbuch und Neil Jackson / Amiga Format indirekt referiert",
+      "changes": "Handbuchzusammenfassung und indirekt wiedergegebene Amiga-Rezension gelesen; nicht zugängliche Originale nicht als selbst gelesen ausgegeben. Angaben aus ausgeschlossenen Quellen und fremde Formulierungen nicht übernommen."
+    }
+  ]
+}

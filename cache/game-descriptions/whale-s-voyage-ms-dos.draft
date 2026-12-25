@@ -1,0 +1,34 @@
+{
+  "gameId": "whale-s-voyage-ms-dos",
+  "overview": "Whale’s Voyage ist ein Weltraum-Rollenspiel für Amiga und MS-DOS aus den Jahren 1993/1994. Die vorhandenen Quellen reichen für eine neutrale ausführliche Beschreibung nicht aus; der Wikipedia-Artikel ist zusätzlich selbst als belegungsbedürftig gekennzeichnet.",
+  "facts": [
+    "Genre: Weltraum-RPG.",
+    "Amiga- und MS-DOS-Fassung.",
+    "Entwickler: neo Software; Publisher: Flair.",
+    "Einzelspieler.",
+    "Raumschiff, Handel, Kommunikation und Kämpfe."
+  ],
+  "story": "Eine fassungsspezifische Handlungsbeschreibung liegt ohne belastbare unabhängige Quelle nicht vor.",
+  "gameplay": "Die allgemeine Beschreibung nennt Raumreise, Handel und Kämpfe. Konkrete Systeme, Missionsstruktur und Spielgefühl bleiben für eine Veröffentlichung zu wenig abgesichert.",
+  "audience": "Noch nicht veröffentlicht: unabhängige Besprechungen und belastbare fassungsspezifische Quellen fehlen.",
+  "sources": [
+    {
+      "title": "German Wikipedia: Whale’s Voyage",
+      "url": "https://de.wikipedia.org/wiki/Whale%E2%80%99s_Voyage",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende",
+      "changes": "Fassungsdaten kontrolliert; wegen fehlender Einzelbelege keine Veröffentlichung."
+    },
+    {
+      "title": "Reddit-Thread: Whale's Voyage",
+      "url": "https://www.reddit.com/r/retrogaming/comments/1hhzinc/whales_voyage_for_dos_space_the_final_boredom/",
+      "language": "Englisch",
+      "license": "Keine freie Textlizenz festgestellt",
+      "licenseUrl": "https://www.reddit.com/r/retrogaming/comments/1hhzinc/whales_voyage_for_dos_space_the_final_boredom/",
+      "attribution": "Reddit-Nutzer",
+      "changes": "Nur als subjektive Nutzermeinung geprüft, nicht als Tatsachenbasis."
+    }
+  ]
+}

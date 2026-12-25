@@ -1,0 +1,11 @@
+{
+  "gameId":"tiny-toon-adventures-nes",
+  "overview":"Tiny Toon Adventures ist ein NES-Plattformspiel von Konami aus dem Jahr 1991. Buster Bunny rettet Babs Bunny vor Montana Max.",
+  "facts":["Genre: 2D-Plattformspiel.","NES-Fassung von 1991.","Entwickler und Publisher: Konami.","Einzelspieler.","Helpertiersystem mit Plucky, Hamton und Dizzy."],
+  "story":"Montana Max entführt Babs Bunny. Buster durchsucht mehrere Schauplätze und erreicht Montys Anwesen.",
+  "gameplay":"Der Spieler springt auf Gegner und nutzt einen Helfer, der höhere Sprünge oder andere Fähigkeiten bietet.",
+  "strengths":[{"text":"Die Retro-Seite lobt ein freundliches Charakterdesign und die Abwechslung von Weltmechaniken.","source":0}],
+  "weaknesses":[{"text":"HonestGamers kritisiert zu kurze Level, generische Mario-Ähnlichkeit und unvorhersehbare Gegner.","source":1},{"text":"Die Endphase wirkt klein und stellt wenig variierte Herausforderungen.","source":1}],
+  "audience":"Geeignet für junge Retro-Spielerinnen und -Spieler, aber weniger für Plattformfans, die Tiefe erwarten.",
+  "sources":[{"title":"Retro Game Man: Tiny Toon Adventures NES","url":"https://retrogameman.com/2018/10/13/review-tiny-toon-adventures/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retrogameman.com/2018/10/13/review-tiny-toon-adventures/","attribution":"Retro Game Man","changes":"NES-Fassung und Plattformmechanik geprüft."},{"title":"Rob Hamilton: Tiny Toon Adventures Review","url":"https://www.honestgamers.com/5312/nes/tiny-toon-adventures/review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.honestgamers.com/5312/nes/tiny-toon-adventures/review.html","attribution":"Rob Hamilton / HonestGamers","changes":"Kurzlevel, Genreklischees und Kritik zusammengefasst."}]
+}

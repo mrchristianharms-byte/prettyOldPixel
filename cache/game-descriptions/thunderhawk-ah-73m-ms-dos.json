@@ -1,0 +1,11 @@
+{
+  "gameId":"thunderhawk-ah-73m-ms-dos",
+  "overview":"Thunderhawk AH-73M ist eine Hubschrauber-Action-Simulation für MS-DOS und Amiga. Der Spieler fliegt einen Kampfhubschrauber in verschiedenen Einsätzen.",
+  "facts":["Genre: Hubschrauber-Action und Simulation.","MS-DOS/Amiga-Fassung.","Einzelspieler.","Dämmerschlacht, Bodenziele und Missionen."],
+  "story":"Eine erzählte Kampagne fehlt weitgehend. Das Spiel setzt auf militärische Einsätze und gegnerische Basen.",
+  "gameplay":"Der Spieler steuert einen AH-73M in Luftkampf, Zielbesuchen und Missionen. Waffen und Radar sind zentral.",
+  "strengths":[{"text":"Die Wikipedia-Fassung beschreibt die Hubschraubervielzahl und Missionen.","source":0}],
+  "weaknesses":[{"text":"Eine unabhängige ausführliche DOS-Besprechung fehlt noch.","source":0}],
+  "audience":"Geeignet für Retrofans von Hubschrauber-Shooter-Simulation.",
+  "sources":[{"title":"English Wikipedia: Thunderhawk","url":"https://en.wikipedia.org/wiki/Thunderhawk_(video_game)","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Grundspiel und Plattformen kontrolliert."},{"title":"Retro Arcade Memories: Thunderhawk Amiga","url":"https://retroarcadememories.wordpress.com/commodore-amiga/thunderhawk-ah-73m/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://retroarcadememories.wordpress.com/commodore-amiga/thunderhawk-ah-73m/","attribution":"Retro Arcade Memories","changes":"Amiga-Fassung geprüft; keine DOS-Übernahme."}]
+}

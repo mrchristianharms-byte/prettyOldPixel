@@ -1,0 +1,11 @@
+{
+  "gameId":"temple-of-apshai-c64",
+  "overview":"Temple of Apshai ist ein frühes C64-Rollenspiel aus den 1978er/1980er-Jahren. Der Spieler erkundet Dungeons und bekämpft Monster in Apshai.",
+  "facts":["Genre: Dungeon-RPG.","C64-Fassung 1983/1984.","Einzelspieler.","Text-/Grafik-Dungeon und Zufallsinventar."],
+  "story":"Der Held betritt das Dungeon-Tempelgebäude von Apshai und sucht Schätze und Abenteuer.",
+  "gameplay":"Ein Dungeon wird erkundet, Monster bekämpft und Gegenstände gesammelt.",
+  "strengths":[{"text":"Jimmy Maher beschreibt den Einfluss und die frühe Dungeon-Simulation als historisch bedeutsam.","source":0}],
+  "weaknesses":[{"text":"Die einfachen Grafiken und begrenzte Interaktion wirken aus heutiger Sicht zurückhaltend.","source":0}],
+  "audience":"Geeignet für Fans früher Dungeon-RPG-Historie.",
+  "sources":[{"title":"Jimmy Maher: Temple of Apshai","url":"https://www.filfre.net/2011/08/temple-of-apshai/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.filfre.net/2011/08/temple-of-apshai/","attribution":"Jimmy Maher / The Digital Antiquarian","changes":"Historischen Einfluss und Gameplay zusammengefasst."}]
+}

@@ -1,0 +1,26 @@
+{
+  "gameId": "aces-of-the-pacific-ms-dos",
+  "overview": "Aces of the Pacific ist eine historische Flugsimulation für MS-DOS, die Luftkämpfe im Pazifik während des Zweiten Weltkriegs zum Thema macht. Auf amerikanischer oder japanischer Seite stehen Trainingsflüge, historische Einsätze und Kampagnen zur Auswahl; verschiedene Flugzeugtypen und Aufgaben geben Gelegenheit, mehrere Perspektiven des Luftkriegs kennenzulernen, während Hintergrundinformationen im Spiel die Flugzeuge und Piloten der Zeit einordnen und die historischen Einsätze ergänzen.",
+  "facts": [
+    "Genre: historische Flugsimulation.",
+    "Plattform der beschriebenen Ausgabe: MS-DOS.",
+    "Entwickler: Dynamix; Publisher: Sierra.",
+    "Erscheinungsjahr: 1992.",
+    "Spielmodus: Einzelspieler.",
+    "Die Erweiterung WWII: 1946 ist nicht Teil dieser Beschreibung."
+  ],
+  "story": "Eine fortlaufende Geschichte um eine einzelne Hauptfigur steht nicht im Vordergrund. Stattdessen bildet der Krieg im Pazifik den historischen Rahmen für Einsätze auf amerikanischer oder japanischer Seite. Zu den nachspielbaren Ereignissen gehört der Angriff auf Pearl Harbor. Die Kampagnen führen durch verschiedene Abschnitte des Pazifikkriegs; daneben lassen sich einzelne historische Einsätze auswählen. Das Spiel ergänzt die Flüge um Hintergrundinformationen zu Flugzeugen sowie amerikanischen und japanischen Fliegerassen. Die später erschienene Erweiterung WWII: 1946 behandelt dagegen einen hypothetischen weiteren Kriegsverlauf und ist vom hier beschriebenen Grundspiel zu unterscheiden.",
+  "gameplay": "Vor einem Einsatz entscheidet man sich für eine Seite und einen der angebotenen Spielmodi. Trainingsmissionen ermöglichen Flüge außerhalb der Kampagnen; einzelne historische Einsätze und Luftschlachten lassen sich ebenfalls auswählen. Zu den verfügbaren Maschinen gehören unterschiedliche Militärflugzeuge der Zeit, darunter die amerikanische P-51 Mustang und die japanische Mitsubishi A6M Zero. Die Wahl der Seite verändert damit auch die Perspektive auf den historischen Konflikt. Wer mehrere Einsätze in einem größeren Zusammenhang spielen möchte, kann eine Kampagne wählen. Hintergrundinformationen im Spiel geben zusätzlichen Kontext zu den verwendeten Flugzeugen und historischen Piloten. Weitere Flugzeugtypen kamen mit der Erweiterung WWII: 1946 hinzu; sie sind nicht mit dem Angebot des ursprünglichen Grundspiels gleichzusetzen.",
+  "audience": "Das Spiel eignet sich für Interessierte an historischen Flugsimulationen und am Luftkrieg im Pazifik, die unterschiedliche Flugzeuge und Missionstypen ausprobieren möchten. Wer lieber einzelne Flüge spielt, kann historische Einsätze oder Trainingsmissionen wählen; wer einen längeren Zusammenhang sucht, findet ihn in der Kampagne. Eine gesicherte allgemeine Spielzeit oder Altersfreigabe für diese Ausgabe liegt hier nicht vor.",
+  "sources": [
+    {
+      "title": "Aces of the Pacific – deutschsprachige Wikipedia, Version vom 22. September 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Aces_of_the_Pacific&oldid=270709512",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Spielinformationen zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

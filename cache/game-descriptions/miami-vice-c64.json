@@ -1,0 +1,11 @@
+{
+  "gameId": "miami-vice-c64",
+  "overview": "Miami Vice ist ein C64-Actionspiel von 1986 nach der Fernsehserie. Die Spieler übernehmen Crockett und Tubbs, fahren durch Miami und suchen Hinweise auf Mr. J. Der Ablauf verbindet Stadtrouten, Verhöre und schnelle Aktionseinsätze.",
+  "facts": ["Genre: Action-Adventure.", "C64-Fassung von 1986.", "Entwickler: Canvas Software; Publisher: Ocean.", "Einzelspieler.", "Autofahrten, Verhöre und Zeitlimit."],
+  "story": "Crockett und Tubbs sollen einen Millionendeal von Mr. J verhindern. Informationen über Orte und Personen ergeben sich aus Gesprächen und Verhaftungen.",
+  "gameplay": "Eine Stadtkarte führt zu verschiedenen Orten. Unfallarme Fahrten sind notwendig, weil jeder Fehler Zeit und Energie kostet. Gefangene können Orte oder Namen verraten.",
+  "strengths": [{"text":"C64-Wiki und CCG nennen Martin Galway und die TV-Lizenz als optisch-musikalische Charakteristika.", "source": 0}],
+  "weaknesses": [{"text":"Die C64-Wiki kritisiert Zufall bei Hinweisen und die extrem schwierige Fahrzeugsteuerung.", "source": 0},{"text":"CCG nennt die Fahrten besonders unfallanfällig und unangenehm.", "source": 1}],
+  "audience": "Miami Vice richtet sich an C64-Fans, die Lizenzspiele mit Strafelementen und Zeitdruck suchen.",
+  "sources": [{"title":"C64-Wiki: Miami Vice","url":"https://www.c64-wiki.de/wiki/Miami_Vice","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"C64-Fassung und Kritik zusammengefasst."},{"title":"Cheeky Commodore Gamer: Miami Vice","url":"https://www.cheekycommodoregamer.co.uk/games/miami-vice/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.cheekycommodoregamer.co.uk/games/miami-vice/","attribution":"Cheeky Commodore Gamer","changes":"C64-Fassung und Fahrmechanik zusammengefasst."}]
+}

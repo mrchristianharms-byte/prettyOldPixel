@@ -1,0 +1,26 @@
+{
+  "gameId": "elite-plus-ms-dos",
+  "overview": "Elite Plus ist die erweiterte DOS-Ausgabe des Weltraumhandels- und Kampfspiels Elite. Der PC erhielt eine VGA-Fassung mit Farbdarstellung, Polygongrafik und der Möglichkeit, Handel, Kopfgeldjagd und Erkundung in einer offenen Galaxie zu verbinden. Die 1991er europäischen Versionen erschienen auf 5¼-Zoll- oder 3½-Zoll-Disketten; eine spätere CD-Ausgabe ist eine Neuveröffentlichung.",
+  "facts": [
+    "Genre: Weltraumhandel, Erkundung und Kampfsimulation.",
+    "Beschriebene Fassung: PC-MS-DOS, Europa 1991.",
+    "Entwickler: Chris Sawyer beziehungsweise Realtime Games Software.",
+    "Publisher: MicroProse unter Rainbird.",
+    "Einzelspieler; VGA und bis zu 256 Farben je nach Fassung."
+  ],
+  "story": "Die Handlung greift die offene Struktur von Elite auf. Der Spieler verfügt über ein Raumschiff und bewegt sich zwischen Sternensystemen. In Verbindung mit Handel, Kämpfen und Frachtaufgaben entsteht die eigene Laufbahn. Eine fest vorgegebene Missionenkette steht nicht im Vordergrund. Das Material der ursprünglichen DOS-Ausgabe nennt weder eine abgeschlossene Spielfigurngeschichte noch eine feste Kampagne, die mit der späteren Frontier-Reihe verwechselt werden darf.",
+  "gameplay": "Reisen erfolgen in einem dreidimensional wirkenden Raum mit ausgefüllten Polygonen. Auf dem Computer können mehrere Funktionen und Ausrüstungen genutzt werden, darunter Handelswaren, Waffen, Antrieb und Kartenhilfe. Die Oberfläche besteht aus Cockpitansicht und der Auswahl von Handels-, Navigations- oder Kampfsituationen. Die Beliebtheit der offenen Struktur entsteht aus der Freiheit, die Rolle eines Händlers, Kopfgeldjägers oder Explorers zu wählen. The King of Grabs lobt die Farbigkeit, die Geschwindigkeit der Polygone und die Eignung als beste Wahl zur Wiedergabe von Elite auf dem PC. Die PC-Fassung verlangt allerdings Kenntnisse der jeweiligen Kontroll- und Navigationssysteme.",
+  "strengths": [
+    {"text": "The King of Grabs nennt die farbige VGA-Darstellung und die schnellen ausgefüllten Polygone als besondere Stärken der PC-Fassung.", "source": 2},
+    {"text": "FrontierAstro beschreibt eine umfangreiche Neuauflage mit vollständigerem Manual und klaren europäischen sowie US-Verpackungsvarianten.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text": "Die freie Spielstruktur kann für Einsteiger undurchsichtiger wirken als eine linear geführte Weltraumkampagne; belegt ist das in den gelesenen Zusammenfassungen nicht als direkter zeitgenössischer Test.", "source": 2}
+  ],
+  "audience": "Elite Plus richtet sich an Spielerinnen und Spieler, die Handelsstrategien, Navigation und Weltraumkämpfe in einer offenen Struktur kombinieren möchten. Die fassungsbezogene Erweiterung ist besonders für Liebhaber früher VGA-Spiele interessant. Die Ausgabe von 1991 unterscheidet sich von späteren CD-Neuauflagen.",
+  "sources": [
+    {"title":"FrontierAstro: Elite Plus","url":"https://www.frontierastro.co.uk/Elite/eliteplus.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.frontierastro.co.uk/Elite/eliteplus.html","attribution":"FrontierAstro","changes":"Fassung und Veröffentlichung zusammengefasst."},
+    {"title":"Centre for Computing History: Elite Plus (Empire)","url":"https://www.computinghistory.org.uk/det/46145/Elite-Plus-(Empire)/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.computinghistory.org.uk/det/46145/Elite-Plus-(Empire)/","attribution":"Centre for Computing History","changes":"CD-Fassung und Museumseintrag zum Abgleich ausgewertet."},
+    {"title":"The King of Grabs: Elite Plus, PC","url":"https://thekingofgrabs.com/2018/01/08/elite-plus-pc/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://thekingofgrabs.com/2018/01/08/elite-plus-pc/","attribution":"Mallo / The King of Grabs","changes":"Eigene Einschätzungen zur PC-Fassung zusammengefasst."}
+  ]
+}

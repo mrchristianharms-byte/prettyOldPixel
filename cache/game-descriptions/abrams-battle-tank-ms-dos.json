@@ -1,0 +1,24 @@
+{
+  "gameId": "abrams-battle-tank-ms-dos",
+  "overview": "Abrams Battle Tank versetzt Spieler in einen amerikanischen Kampfpanzer und verbindet dessen Besatzungsplätze mit missionsbasierten Gefechten. Die DOS-Simulation konzentriert sich auf ein einzelnes Fahrzeug: Vorbereitung, Zielerfassung und der Einsatz der Bewaffnung bestimmen den Ablauf.",
+  "facts": [
+    "Genre: Panzersimulation.",
+    "Plattformen: zunächst MS-DOS; später erschien eine gesonderte Genesis-Fassung.",
+    "Entwickler: Dynamix; Publisher der DOS-Ausgabe: Electronic Arts.",
+    "Veröffentlichung: 1988 für MS-DOS.",
+    "Spielmodus: Einzelspieler."
+  ],
+  "gameplay": "Die Simulation bildet die vier Positionen der Panzerbesatzung ab. Laut Wikipedia folgen die Missionen einem festen Ablauf und sind eher actionorientiert. Im Mittelpunkt steht ein einzelner M1 Abrams. Die Genesis-Umsetzung unterscheidet sich technisch von der hier betrachteten DOS-Fassung.",
+  "audience": "Das Spiel könnte für Interessierte an frühen Fahrzeug- und Panzersimulationen geeignet sein, die sich mit einem einzelnen Gefährt und missionsorientierten Gefechten beschäftigen möchten.",
+  "sources": [
+    {
+      "title": "Abrams Battle Tank – englischsprachige Wikipedia, Version vom 13. Februar 2026",
+      "url": "https://en.wikipedia.org/wiki/Abrams_Battle_Tank?oldid=1338111073",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia contributors; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Ins Deutsche übertragen, zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "gameId":"star-control-ii-ur-quan-masters",
+  "overview":"Star Control II ist ein 1992 erschienenes Weltraum-RPG für DOS und später offene Neuauflagen. Der Spieler erkundet eine riesige Galaxie, führt Gespräche und rekrutiert außerirdische Völker.",
+  "facts":["Genre: Space-RPG und Action.","DOS-Fassung 1992.","Entwickler: Toys for Bob; Publisher: Accolade.","Einzelspieler.","Erkundung, Dialoge, Ressourcen und Schiffskämpfe."],
+  "story":"Nach der Niederlage der Alliance kehrt die Forschungstruppe zur Erde zurück. Der Spieler muss Allianzen gegen das Ur-Quan-Reich bilden.",
+  "gameplay":"Planeten werden mit einem Landfahrzeug erkundet und Ressourcen gesammelt. Rassen werden dialogbasiert kontaktiert. Kämpfe folgen einem Arcade-Combat-Modell.",
+  "strengths":[{"text":"Hardcore Gaming 101 lobt die enorme Story, Alien-Dialoge und die große Galaxie.","source":0},{"text":"Mining- und Combat-Systeme werden als sehr variabel beschrieben.","source":0}],
+  "weaknesses":[{"text":"Mining kann monoton sein und die kleine PC-Sichtfeld kann das Landen erschweren.","source":0}],
+  "audience":"Für RPG- und Weltraumfans mit Geduld für Exploration und Charaktergespräche.",
+  "sources":[{"title":"Hardcore Gaming 101: Star Control II","url":"https://hardcoregaming101.net/star-control-ii/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://hardcoregaming101.net/star-control-ii/","attribution":"Kurt Kalata / Hardcore Gaming 101","changes":"DOS-Fassung, Story und Kritik zusammengefasst."},{"title":"German Wikipedia: Star Control","url":"https://de.wikipedia.org/wiki/Star_Control","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Reihentatsachen kontrolliert."}]
+}

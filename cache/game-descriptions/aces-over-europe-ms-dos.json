@@ -1,0 +1,26 @@
+{
+  "gameId": "aces-over-europe-ms-dos",
+  "overview": "Aces over Europe verlegt die Reihe der historischen Flugsimulationen von Dynamix in den europäischen Luftraum des Zweiten Weltkriegs. Die DOS-Ausgabe bietet Einsätze auf deutscher, britischer oder amerikanischer Seite; neben einzelnen Missionen verbindet ein Karrieremodus mehrere Aufgaben zu einem längeren Spielverlauf, von Patrouillen und Abfangjagden bis zu Angriffen auf Ziele am Boden und auf See, wobei verschiedene Flugzeuge der Zeit zur Auswahl stehen.",
+  "facts": [
+    "Genre: historische Flugsimulation.",
+    "Plattform der beschriebenen Ausgabe: MS-DOS.",
+    "Entwickler: Dynamix; Publisher: Sierra.",
+    "Erscheinungsjahr: 1993.",
+    "Spielmodus: Einzelspieler.",
+    "Vorgänger der Reihe: Aces of the Pacific."
+  ],
+  "story": "Der Schauplatz ist Westeuropa in der Endphase des Zweiten Weltkriegs, 1944 und 1945. Anstelle einer Geschichte mit festen Hauptfiguren stehen militärische Einsätze verschiedener Luftstreitkräfte im Mittelpunkt. Die Wahl der deutschen, britischen oder amerikanischen Seite bestimmt die Perspektive auf den Konflikt. Das Spiel ist der Nachfolger von Aces of the Pacific, das den Pazifikkrieg behandelt. Beide Spiele nutzen historische Kriegsschauplätze als Rahmen für ihre Missionen; sie erzählen dabei nicht dieselbe Handlung weiter.",
+  "gameplay": "Gespielt werden einzelne Missionen oder eine Karriere. Zu den Aufgaben zählen Patrouillen und Abfangjagden ebenso wie Angriffe auf Ziele am Boden, Schiffe und Fahrzeugkolonnen. Dafür stehen verschiedene Flugzeuge der Zeit zur Verfügung. Die Wahl der Luftstreitkraft verändert, auf welcher Seite man fliegt und welchen Einsatzbedingungen man begegnet. Je nach Auftrag gilt es, andere Flugzeuge abzufangen oder Ziele außerhalb des Luftkampfs anzugreifen. Neben dem Fliegen gehören damit unterschiedliche Arten von Einsätzen zum Ablauf. Das Spiel baut auf Aces of the Pacific auf; die Verlagerung nach Europa bringt andere Einsatzgebiete und Aufgaben mit sich. Über eine pauschale Schwierigkeit oder Spielzeit der DOS-Ausgabe lässt sich aus den hier ausgewerteten Quellen keine verlässliche Zahl ableiten.",
+  "audience": "Aces over Europe richtet sich an Interessierte an historischen Flugsimulationen, die Missionen aus unterschiedlichen Perspektiven spielen möchten. Wer den Vorgänger kennt, findet hier statt des Pazifikraums einen europäischen Schauplatz. Einzelmissionen erlauben kürzere Sitzungen, während der Karrieremodus mehrere Einsätze verbindet. Die historischen Kriegsparteien sind Teil der Simulation und keine Aussage über eine eigene Haltung des Kanals.",
+  "sources": [
+    {
+      "title": "Aces over Europe – deutschsprachige Wikipedia, Version vom 1. Juni 2026",
+      "url": "https://de.wikipedia.org/w/index.php?title=Aces_over_Europe&oldid=267591836",
+      "language": "Deutsch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Spielinformationen zusammengefasst und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

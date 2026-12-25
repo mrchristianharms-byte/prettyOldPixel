@@ -1,0 +1,26 @@
+{
+  "gameId": "ghettoblaster-c64",
+  "overview": "Ghettoblaster ist ein ungewöhnliches Rhythmus- und Stadtspiel für den C64. Rockin’ Rodney soll mit einem tragbaren Ghettoblaster und Kassetten Passanten zum Tanzen bringen. Dazu sucht er Batterien und Musikbänder und liefert die fertigen Demo-Tapes bei Interdisc ab. Bewegung, Lautstärke und Rhythmus bestimmen den Erfolg.",
+  "facts": [
+    "Genre: Rhythmus- und Arcade-Abenteuer.",
+    "Beschriebene Fassung: Commodore 64, 1985.",
+    "Publisher: Virgin Games.",
+    "Entwickler: Tony Gibson; Musik: Mark Harrison.",
+    "Einzelspieler; Joystick."
+  ],
+  "story": "Der Musikkurier Rockin’ Rodney erhält den Auftrag, neue Tapes durch die Stadt zu transportieren und die Bewohner von Funky Town zum Tanzen zu bringen. Die Demonstration der Musik soll Interesse erzeugen und Rodney zum Hauptquartier führen. Polizisten, Walkmen und andere Hindernisse können den Weg erschweren. Eine aufwendige Handlung ist nicht vorhanden; die Mission besteht aus dem wiederholten Sammeln und Präsentieren von Musik.",
+  "gameplay": "Rodney bewegt sich zwischen einzelnen Bildschirmen einer Stadt. In blinkenden Türen findet er Kassetten oder Batterien. Mit Noten und dem angeschalteten Ghettoblaster bringt er Passanten dazu, die Tanzbewegung auszuführen. Erst eine ausreichende Anzahl macht eine Kassette nutzbar. Danach muss Rodney das Tape zum Musikunternehmen zurückbringen. Lautstärke und Batterie beeinflussen die Einsatzdauer. Der The Commodore Zone-Artikel lobt Grafik und passende Tanzmusik, kritisiert jedoch die monotonen Wege sowie das abschließende Endbild.",
+  "strengths": [
+    {"text":"Der The Commodore Zone-Artikel lobt die farbigen Figuren, die passenden Straßen und die Tanzmusik.", "source": 1},
+    {"text":"C64-Wiki beziehungsweise Rombach betonen die einfache Bedienung und die besondere Mischung aus Musik und Bewegung.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text":"The Commodore Zone kritisiert die ständigen Rückwege und das Sammeln neuer Tapes als ermüdend.", "source": 1},
+    {"text":"Der Artikel nennt die abschließende Sequenz enttäuschend.", "source": 1}
+  ],
+  "audience": "Ghettoblaster ist für Sammler früher C64-Arcade-Experimente und Spieler geeignet, die ungewöhnliche Musikaufgaben bevorzugen. Die zu wiederholende Route und das langsame Aufbauen von Einfluss werden nicht jeden Spieler lange binden.",
+  "sources": [
+    {"title":"C64-Wiki: Ghettoblaster","url":"https://www.c64-wiki.de/wiki/Ghettoblaster","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Spielablauf zusammengefasst."},
+    {"title":"The Commodore Zone: Ghettoblaster","url":"https://www.the-commodore-zone.com/articlelive/articles/23/1/Ghettoblaster/Page1.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.the-commodore-zone.com/articlelive/articles/23/1/Ghettoblaster/Page1.html","attribution":"TCZ-Webmaster","changes":"Eigene Einschätzung und C64-Tatsachen zusammengefasst."}
+  ]
+}

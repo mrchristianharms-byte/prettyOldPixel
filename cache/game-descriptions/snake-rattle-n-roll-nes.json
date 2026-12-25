@@ -1,0 +1,11 @@
+{
+  "gameId":"snake-rattle-n-roll-nes",
+  "overview":"Snake Rattle'n'Roll ist ein isometrisches NES-Actionspiel von Rare aus dem Jahr 1990. Zwei Schlangen oder ein Einzelspieler fressen Nibbly-Pibblys und werden länger, bis eine Waage den Ausgang freigibt.",
+  "facts":["Genre: Isometrisches Actionspiel.","NES-Fassung von 1990.","Entwickler: Rare; Publisher: Nintendo.","Einzel- oder Zweispielermodus.","Elfter Stage und Highscore."],
+  "story":"Keine erzählte Handlung. Ziel ist das Durchqueren von elf isometrischen Räumen.",
+  "gameplay":"Die Schlangen bewegen sich auf einer rasterartigen isometrischen Fläche, fressen Kreaturen und benutzen Waagen. Sprünge, Steigung und die Kontrolle benötigen Übung.",
+  "strengths":[{"text":"Retro Games Review lobt Leveldesign, die Risikostruktur und die Musik.","source":0},{"text":"HonestGamers nennt grafische und soundseitige Eigenständigkeit positiv.","source":1}],
+  "weaknesses":[{"text":"Beide Quellen kritisieren verwirrende isometrische Sprünge und extrem hohe spätere Schwierigkeit.","source":0},{"text":"HonestGamers bemängelt die knappen Leben und Zeitlimits.","source":1}],
+  "audience":"Geeignet für erfahrene NES-Spieler, die isometrische Rätsel und hohe Geduldsanforderungen mögen.",
+  "sources":[{"title":"Retro Games Review: Snake Rattle 'n' Roll","url":"https://www.retrogamesreview.co.uk/2021/07/snake-rattle-n-roll-nes-review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.retrogamesreview.co.uk/2021/07/snake-rattle-n-roll-nes-review.html","attribution":"Retro Games Review","changes":"NES-Fassung und Kritik zusammengefasst."},{"title":"HonestGamers: Snake Rattle 'N Roll review","url":"https://www.honestgamers.com/2395/nes/snake-rattle-n-roll/review.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.honestgamers.com/2395/nes/snake-rattle-n-roll/review.html","attribution":"kingbroccoli / HonestGamers","changes":"NES-Mechanik und Schwächen zusammengefasst."},{"title":"English Wikipedia: Snake Rattle 'n' Roll","url":"https://en.wikipedia.org/wiki/Snake_Rattle_'n'_Roll","language":"Englisch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Tatsachenkontrolle."}]
+}

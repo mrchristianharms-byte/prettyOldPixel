@@ -1,0 +1,25 @@
+{
+  "gameId": "batman-return-of-the-joker-nes",
+  "overview": "Batman: Return of the Joker ist ein Actionspiel für das Nintendo Entertainment System, in dem Batman erneut gegen den Joker und dessen Gefolgsleute antritt. Die seitlich scrollenden Abschnitte verbinden Sprünge und Hindernisse mit Fernkampfangriffen; unterschiedliche Waffen und Gegner bestimmen den Weg durch die Spielabschnitte, während Passwörter und unbegrenzte Fortsetzungen nach einer Niederlage den erneuten Einstieg erleichtern und Raum für weitere Versuche lassen.",
+  "facts": [
+    "Genre: seitlich scrollendes Actionspiel mit Sprung- und Schussabschnitten.",
+    "Beschriebene Plattform: Nintendo Entertainment System.",
+    "Entwickler und Publisher: Sunsoft.",
+    "Spielmodus: Einzelspieler.",
+    "Andere Fassungen: Die Game-Boy-Fassung unterscheidet sich; auf dem Sega Genesis erschien ein Remake."
+  ],
+  "story": "Der Joker ist zurück und Batman macht sich auf den Weg, um ihn aufzuhalten. Zunächst stehen ihm dessen Helfer im Weg; die Verfolgung führt durch unterschiedliche Schauplätze. Die NES-Version setzt nicht einfach die Handlung der anderen Fassungen gleich: Sie besitzt eigene Spielabschnitte, durch die sich Batman bis zum Versteck seines Gegners vorarbeitet. Der Rahmen dient vor allem als Ausgangspunkt für die Action. Details späterer Begegnungen bleiben hier ausgespart.",
+  "gameplay": "In der NES-Fassung bewegt sich Batman seitlich durch die Abschnitte und setzt eine Fernkampfwaffe ein. Unterwegs lassen sich verschiedene Arten von Munition aufnehmen, die sich in ihrem Schussverhalten unterscheiden. Batman kann außerdem rutschen und so manche Gegner angreifen. Die Abschnitte wechseln zwischen Plattformpassagen und Kämpfen; einzelne stärkere Gegner unterbrechen den Weg. Es gibt eine begrenzte Anzahl an Leben, aber unbegrenzte Fortsetzungen. Mit Passwörtern lässt sich ein erreichter Abschnitt erneut anwählen. Das Spiel betont damit Schusswechsel stärker als die gesonderte Game-Boy-Fassung. Wer Waffenwechsel und Bewegung beherrscht, kann sich auf die unterschiedlichen Gegner und Situationen einstellen, ohne nach jedem gescheiterten Versuch vollständig neu beginnen zu müssen.",
+  "audience": "Die NES-Fassung eignet sich für Menschen, die seitlich scrollende Action mit Schusswaffen und kurzen Plattformpassagen mögen. Wer eher ein reines Sprungspiel erwartet, sollte den stärkeren Schwerpunkt auf Fernkämpfen beachten. Fortsetzungen und Passwörter helfen beim Üben einzelner Abschnitte; eine verlässliche allgemeine Angabe zur Spielzeit oder Altersfreigabe der beschriebenen Ausgabe liegt hier nicht vor.",
+  "sources": [
+    {
+      "title": "Batman: Return of the Joker – englischsprachige Wikipedia, Version vom 10. Dezember 2026",
+      "url": "https://en.wikipedia.org/w/index.php?title=Batman:_Return_of_the_Joker&oldid=1390727370",
+      "language": "Englisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Wikipedia-Mitwirkende; Autorenhistorie über die verlinkte Artikelversion",
+      "changes": "Angaben zur NES-Fassung zusammengefasst, ins Deutsche übertragen und neu formuliert; der Hintergrundtext steht unter CC BY-SA 4.0."
+    }
+  ]
+}

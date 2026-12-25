@@ -1,0 +1,11 @@
+{
+  "gameId":"oil-imperium-amiga",
+  "overview":"Oil Imperium, auch als Black Gold bekannt, ist eine rundenbasierte Wirtschaftssimulation für Amiga und C64. Bis zu vier Spieler bauen Bohrkonzerne auf, erschließen Öl und handeln mit Aktien.",
+  "facts":["Genre: Wirtschaftssimulation.","Amiga- und C64-Fassung 1989.","Entwickler: reLINE; Publisher: reLINE/Rainbird.","Ein bis vier Spieler.","Ölbohrung, Handel und Aktionen auf der Karte."],
+  "story":"Eine erzählerische Handlung fehlt. Ziel ist der Reichtum eines Ölmagnaten und die Übernahme des Marktes.",
+  "gameplay":"Spieler kaufen Land, bohren, transportieren Öl und verkaufen an wechselnde Märkte. Neben wirtschaftlichen Entscheidungen gibt es Actionsequenzen wie Bohrungen oder Sabotage.",
+  "strengths":[{"text":"C64-Wiki lobt das ausgewogene Rundenmodell und die Verbindung aus Handel und Action.","source":0}],
+  "weaknesses":[{"text":"Die komplexe Verwaltung und zufällige Ereignisse können das Wirtschaftsgeschehen unübersichtlich machen.","source":0}],
+  "audience":"Geeignet für Freunde deutscher Wirtschaftsspiele und Mehrspielergruppen.",
+  "sources":[{"title":"C64-Wiki: Oil Imperium","url":"https://www.c64-wiki.de/wiki/Oil_Imperium","language":"Deutsch","license":"GNU FDL 1.2 oder später","licenseUrl":"https://www.c64-wiki.de/wiki/C64-Wiki:Lizenzbestimmungen","attribution":"C64-Wiki-Mitwirkende","changes":"Amiga/C64-Fassung und Spielmechanik zusammengefasst."}]
+}

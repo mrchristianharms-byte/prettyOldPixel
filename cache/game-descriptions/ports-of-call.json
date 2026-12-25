@@ -1,0 +1,11 @@
+{
+  "gameId":"ports-of-call",
+  "overview":"Ports of Call ist eine 1987 erschienene Handelssimulation von Rolf-Dieter Klein und Martin Ulrich. Der Spieler bestellt Schiffe, transportiert Ladungen und versucht, Preise und Eventualitäten zu steuern.",
+  "facts":["Genre: Wirtschaftsimulation.","Amiga- und DOS-Fassung.","Entwickler: Rolf-Dieter Klein; Publisher: Aegis.","Einzel- und Mehrspieler je Ausführung.","Handel, Schiffbau und Weltwirtschaft."],
+  "story":"Es gibt keine klassische Handlung. Ziel ist der Aufbau einer erfolgreichen Reederei.",
+  "gameplay":"Der Spieler kauft Schiffe, wählt Ladungen und versorgt Häfen. Märkte, Wetter und Zwischenfälle verändern Gewinne.",
+  "strengths":[{"text":"Pixelbeschallung lobt die Wirtschaftstiefe und den frühen Mehrspielercharakter.","source":0}],
+  "weaknesses":[{"text":"Die Menüführung und lange Runden können moderne Spielerinnen und Spieler vor Geduldsschwierigkeiten stellen.","source":0}],
+  "audience":"Geeignet für Wirtschaftssimulationsfans mit Interesse an Frachtschifffahrt.",
+  "sources":[{"title":"Pixelbeschallung: Ports of Call Amiga","url":"https://www.pixelbeschallung.at/ports-of-call-amiga-1987/","language":"Deutsch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.pixelbeschallung.at/ports-of-call-amiga-1987/","attribution":"Pixelbeschallung","changes":"Amiga-Fassung und Kritik zusammengefasst."},{"title":"German Wikipedia: Ports of Call","url":"https://de.wikipedia.org/wiki/Ports_of_Call","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Plattformdaten kontrolliert."}]
+}

@@ -1,0 +1,25 @@
+{
+  "gameId": "knight-rider-c64",
+  "overview": "Knight Rider ist eine C64-Umsetzung der gleichnamigen Fernsehserie. Michael Knight und sein Fahrzeug KITT reisen zwischen Städten, um Hinweise auf eine Bedrohung zu sammeln. Das Spiel verbindet eine Kartenübersicht mit Fahrten aus der Cockpitperspektive und kurzen Abschnitten in Gebäuden.",
+  "facts": [
+    "Genre: Actionspiel mit Fahr- und Erkundungsabschnitten.",
+    "Beschriebene Fassung: Commodore 64.",
+    "Publisher: Ocean Software.",
+    "Veröffentlichung: 1986.",
+    "Steuerung: Joystick und Tastatur."
+  ],
+  "story": "Michael Knight und KITT erhalten den Auftrag, eine internationale Verschwörung aufzudecken. Eine Karte zeigt verschiedene Städte, zwischen denen das Team reisen kann. In den dortigen Gebäuden sind Hinweise auf die Pläne der Gegenseite zu finden. Je nach gewählter Mission geht es darum, eine drohende Tat zu verhindern. Die Ausgangslage greift Figuren und Fahrzeug der Fernsehserie auf, führt aber in eine eigenständige Folge von Fahrten und Suchaufgaben. Zeit und Beschädigungen begrenzen die Einsätze. Die Beschreibung bezieht sich auf Oceans C64-Spiel von 1986 und nicht auf spätere gleichnamige Spiele.",
+  "gameplay": "Zu Beginn wählt man eine Mission und auf der Übersichtskarte ein Reiseziel. Während der Fahrt kann man selbst das Lenken übernehmen oder KITT fahren lassen und stattdessen auf angreifende Hubschrauber zielen. Eine Anzeige informiert über die Entfernung zum Ziel. Nach der Ankunft führt ein Gebäudeabschnitt aus anderer Perspektive über den Bildschirm: Michael muss an bewaffneten Gegnern vorbei eine Einrichtung durchqueren. Am Ende erhält er einen Hinweis, bevor das nächste Ziel gewählt wird. Dieser Wechsel aus Karte, Fahrt und Gebäude wiederholt sich, bis die Aufgabe gelöst ist oder Zeit beziehungsweise Fahrzeugzustand den Einsatz beenden. Im C64-Test von Zzap!64 wird die Fahrt als wenig herausfordernd beschrieben. Die zugehörige Videobeschreibung des Katalogs nennt ausdrücklich das C64-Spiel von Ocean.",
+  "strengths": [
+    {"text": "Zzap!64 bezeichnet die Idee, während der Fahrt zwischen Lenken und dem Zielen auf Angreifer zu wählen, als interessante Option.", "source": 0}
+  ],
+  "weaknesses": [
+    {"text": "Gary Penn von Zzap!64 empfindet die Fahrten als wenig abwechslungsreich und kaum herausfordernd.", "source": 0},
+    {"text": "Richard Eddy und Julian Rignall kritisieren im selben C64-Test die Gestaltung und den Spielablauf; Rignall findet insbesondere die Wege zwischen den Orten ermüdend.", "source": 0}
+  ],
+  "audience": "Das Spiel ist vor allem für Interessierte an frühen Serienumsetzungen auf dem C64 und an der Darstellung von KITT als Spielfahrzeug interessant. Wer abwechslungsreiche Fahrmechanik erwartet, sollte die deutliche zeitgenössische Kritik von Zzap!64 berücksichtigen. Die Mischung aus Navigation, Fahrt und kurzen Gebäudeabschnitten unterscheidet den Ablauf von einer reinen Rennsimulation.",
+  "sources": [
+    {"title": "Gary Penn, Richard Eddy und Julian Rignall: Knight Rider, Zzap!64, 1986", "url": "https://codetapper.com/c64/zzap-reviews/knight-rider-zzap-review/", "language": "Englisch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://codetapper.com/c64/zzap-reviews/knight-rider-zzap-review/", "attribution": "Zzap!64; Transkription bei Codetapper", "changes": "Tatsachen und Einschätzungen zusammengefasst."},
+    {"title": "Pretty Old Pixel: Knight Rider, re.consider", "url": "https://www.youtube.com/watch?v=eF4Mlroykxo", "language": "Deutsch", "license": "Keine freie Textlizenz festgestellt", "licenseUrl": "https://www.youtube.com/", "attribution": "Pretty Old Pixel", "changes": "Videobeschreibung zum Fassungsabgleich ausgewertet."}
+  ]
+}

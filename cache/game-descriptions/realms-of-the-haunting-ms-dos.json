@@ -1,0 +1,11 @@
+{
+  "gameId":"realms-of-the-haunting-ms-dos",
+  "overview":"Realms of the Haunting ist ein 1996 erschienenes DOS-Mix aus First-Person-Action und Adventure. Adam Randall untersucht eine Villa, entdeckt Portalwelten und bekämpft Dämonen.",
+  "facts":["Genre: Horror-Action und Adventure.","DOS-Fassung von 1996.","Entwickler: Gremlin Interactive.","Einzelspieler.","2.5D-Welten, FMV, Rätsel und Waffen."],
+  "story":"Adam sucht nach seinem Vater und gerät in einen Kampf zwischen Gut und Böse. Ein Dämonenprophet versucht, die Welt zu erobern.",
+  "gameplay":"Der Spieler erkundet verwobene Innenräume, sammelt Rätselobjekte und bekämpft Gegner. FMV-Figuren liefern Hinweise.",
+  "strengths":[{"text":"PC Gamer lobt atmosphärische Karte, starke Figurenführung und die ungewöhnliche Mischung aus Adventure und Shooter.","source":0}],
+  "weaknesses":[{"text":"Max Utmost kritisiert lenkungsarme Gegner, langsamen Schluss und die überlange Predigtlage.","source":1},{"text":"Just Adventure nennt das FMV- und Puzzle-Modell altmodisch.","source":2}],
+  "audience":"Geeignet für Horror-Retrofans, die Rätsel und spätere Action kombinieren wollen.",
+  "sources":[{"title":"Richard Cobbett: Realms of the Haunting","url":"https://www.pcgamer.com/crap-shoot-realms-of-the-haunting/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.pcgamer.com/crap-shoot-realms-of-the-haunting/","attribution":"Richard Cobbett / PC Gamer","changes":"DOS-Fassung, Atmosphere und Kritik zusammengefasst."},{"title":"Max Utmost: Review - Realms of the Haunting","url":"https://maxutmost.com/review-realms-of-the-haunting/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://maxutmost.com/review-realms-of-the-haunting/","attribution":"Max Utmost","changes":"Adventure/Combat-Einschätzung zusammengefasst."},{"title":"German Wikipedia: Realms of the Haunting","url":"https://de.wikipedia.org/wiki/Realms_of_the_Haunting","language":"Deutsch","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","attribution":"Wikipedia-Mitwirkende","changes":"Fassungs- und Plattformdaten kontrolliert."}]
+}
