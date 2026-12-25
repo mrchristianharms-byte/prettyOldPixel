@@ -1,7 +1,6 @@
 # ADR 0018: Hintergrundinformationen auf Spieleseiten
 
-- Status: **In Umsetzung**; 158 von 159 Spielbeschreibungen sind veröffentlicht,
-  1 weiterer Eintrag ist Entwurf und kein Spiel fehlt ohne Cachedatei.
+- Status: **In Umsetzung**; alle 159 Spielbeschreibungen sind veröffentlicht.
 - Datum: 2026-12-23.
 - Betrifft ADR 0002, 0003, 0006, 0009, 0011 und 0013.
 - Umfang: manuell gepflegte, gegebenenfalls KI-unterstützt erstellte
@@ -56,18 +55,50 @@ Cadaver deutsche und englische Wikipedia-Seiten mit demselben Wikidata-Eintrag
 ## Aktueller Bearbeitungsstand, 25.12.2026
 
 Der aktuelle Stand wird durch die Cachedateien bestimmt:
-158 Spiel-IDs besitzen eine veröffentlichbare `.json`-Datei,
-ein Spiel besitzt eine `.draft`-Datei und
+159 Spiel-IDs besitzen eine veröffentlichbare `.json`-Datei,
+kein Spiel besitzt eine `.draft`-Datei und
 kein Spiel besitzt weder `.json` noch `.draft`.
 
 | Status | Anzahl | Bedeutung |
 |---|---:|---|
-| Erstellt | 158 | Eine `cache/game-descriptions/<gameId>.json` wird beim Build geladen. |
-| Entwurf | 1 | Eine `cache/game-descriptions/<gameId>.draft` bleibt vom Build ausgeschlossen. |
+| Erstellt | 159 | Eine `cache/game-descriptions/<gameId>.json` wird beim Build geladen. |
+| Entwurf | 0 | Keine `.draft`-Datei bleibt vom Build ausgeschlossen. |
 | Nicht gestartet | 0 | Für kein Spiel fehlt sowohl `.json` als auch `.draft`. |
 
-Der einzige Entwurf ist:
-`wetlands-ms-dos`.
+Es gibt keinen offenen Entwurf.
+
+### Wetlands: aktueller Recherchestand
+
+Die integrierte Wetlands-Recherche belegt eine Microsoft-DOS-Fassung über den Dokumentcode
+`NWC-MAN-WETLANDSDOSDCEV1` auf dem Steam-verlinkten Handbuch und einem
+Community-gescannten Handbuchupload. Der Community-Scan ist nicht unabhängig
+auf Provenienz geprüft. Das Handbuch belegt Joystick-Taste 1 als Feuer,
+Taste 2 als Rapid Fire, eine Rapid-Fire-Anzeige, Missionsziele, Punktzahl,
+Leben, Zonenstatus, die Modi `Career` und `Old Missions` sowie
+Tastaturbefehle für Menüs und Übersichtsfunktionen.
+Eine Maussteuerung, konkrete Waffenarten, Upgrades, Bosse oder Mindesttreffer-
+quoten sind daraus nicht belastbar.
+
+GOG und Steam bestätigen die 20 Levels, Einzelspieler, das Jahr 1995 und die
+DOSBox-Ausgabe mit John Cole und Phillip Nahj. Die abweichenden Katalogtage
+von GOG, Steam und GameSpot belegen keinen konkreten Veröffentlichungstag.
+Steam führt New World Computing als Entwickler der aktuellen Ausgabe und
+Ziggurat als Publisher auf; oldgame.cz nennt Hypnotix und New World Computing
+für das Original. Diese Rollen bleiben zwischen den Quellen offen.
+oldgame.cz ergänzt eine Retrospektive mit Turm-, Drohnen- und
+Streckenabschnitten, Zielquoten und einer kritischen Einschätzung. Die
+Rückschau ist undatiert und nennt keinen individuellen Autor.
+
+Die Suchquellen nennen die Terrorgruppe teils „Valarans“, teils „Volarins“.
+Die Schreibweise bleibt offen. Ebenso bleibt die durchschnittliche Spielzeit
+unbestimmt: Die GOG-Seite verweist auf ein HowLongToBeat-Aggregat und ein
+1:35:06 langer YouTube-Playthrough belegt keinen typischen Durchlauf.
+
+Wetlands ist nach der Recherche als JSON veröffentlicht. Das 1995er
+Releasejahr, die MS-DOS-Zuordnung, der Rail-Shooter-Charakter, die 20 Levels
+und die Grundsteuerung bleiben belegt. USK, durchschnittliche Spielzeit,
+konkrete Waffenarten, Maussteuerung, Bosse, Herstellerrollen des Originals
+und die genaue Fraktionsschreibweise bleiben unbekannt.
 
 Ältere Tabellen in diesem Dokument dokumentieren Zwischenstände,
 Rechercheergebnisse und frühere Entwurfsurteile. Bei Widersprüchen gilt
@@ -1612,7 +1643,7 @@ Railroad Tycoon.
 | Spiele-ID | Status | Neue Quellen und Ergebnis |
 |---|---|---|
 | `wario-blast-game-boy` | Erstellt | [The Game Hoard](https://thegamehoard.com/2018/02/13/wario-blast-featuring-bomberman-game-boy/) und [Obsolete Tears](https://www.obsolete-tears.com/wario-blast-nintendo-game-boy-test-1072.html) bestätigen Wario/Bomberman-Modi, Game-Boy-Soloaufbau und fehlenden Mehrspieler. |
-| `wetlands-ms-dos` | Entwurf | GOG und das DOS-Handbuch belegen 20 Levels, Einzelspieler, das DOS-Dokument, Joystick-Feuern/Rapid-Fire und die Modi Career und Old Missions. oldgame.cz ergänzt die Retrospektive mit Turm-, Drohnen- und Zielquotenabschnitten. Waffenarten, Maussteuerung, Bosse, genaue Zielwerte und eine zweite unabhängige Besprechung fehlen. |
+| `wetlands-ms-dos` | Erstellt | GOG, Steam und das Steam-verlinkte DOS-Handbuch belegen 20 Levels, Einzelspieler, das DOS-Dokument, Joystick-Feuern/Rapid-Fire und die Modi Career und Old Missions. oldgame.cz ergänzt die Retrospektive mit Turm-, Drohnen- und Zielquotenabschnitten. Waffenarten, Maussteuerung, Bosse, genaue Zielwerte und Herstellerrollen des Originals bleiben offen. |
 | `whale-s-voyage-ms-dos` | Erstellt | CRPG Addict belegt die britische DOS-Diskettenfassung, Story, Charaktererstellung, 22-Stunden-Durchlauf und Wertung 3,5/5. CD32- und Amiga-Einschätzungen bleiben getrennt ausgewiesen. |
 | `wing-commander-ms-dos` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/wing-commander-1-review/) und [Der Spiegel](https://www.spiegel.de/netzwelt/games/retro-spiel-wing-commander-im-check-a-900261.html) bestätigen Grafik, Missionen, Atmosphäre und Hardwareanforderungen. |
 | `wing-commander-ii` | Erstellt | [PixelPacas](https://pixelpacas.com/wing-commander-ii-vengeance-of-the-kilrathi-review/) und [Eurogamer](https://www.eurogamer.de/erstkontakt-wing-commander-2) bestätigen Storytiefe, Schiffswechsel und Retro-Steuerung. |

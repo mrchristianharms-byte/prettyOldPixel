@@ -1,0 +1,82 @@
+{
+  "gameId":"wetlands-ms-dos",
+  "overview":"Wetlands ist ein 1995 erschienenes Science-Fiction-Rail-Shooter-Spiel für MS-DOS. In einer überfluteten Zukunft jagt der Söldner John Cole den entkommenen Wissenschaftler Phillip Nahj. Das Spiel verbindet vorgegebene Strecken mit gezieltem Beschuss, animierten Sequenzen und Missionszielen.",
+  "facts":[
+    "Genre: Rail-Shooter beziehungsweise Shoot-'em-up.",
+    "Plattform: MS-DOS; GOG und Steam bieten eine DOSBox-Ausgabe.",
+    "Entwickler laut oldgame.cz: Hypnotix.",
+    "Publisher laut oldgame.cz: New World Computing.",
+    "Erscheinung: 1995; der genaue Veröffentlichungstag ist widersprüchlich.",
+    "Einzelspieler; Modi Career und Old Missions.",
+    "USK und durchschnittliche Spielzeit sind nicht belastbar belegt."
+  ],
+  "story":"Nach einem fehlgeschlagenen Atomtest liegt die Erde unter Dauerregen. Die Menschheit lebt in Unterwasserstädten und im Weltraum, während die Föderation gegen eine Terrorgruppe unter dem Wissenschaftler Phillip Nahj kämpft. Agent John Cole soll Nahj lebend finden. Die genaue Fraktionsschreibweise ist zwischen GOG, Steam und Wikipedia uneinheitlich.",
+  "gameplay":"Die Kamera bewegt sich überwiegend auf vorgegebenen Strecken, während der Spieler Gegner anvisiert und beschießt. Das Handbuch belegt Joystick-Taste 1 als Feuern und Taste 2 als Rapid Fire sowie HUD-Anzeigen für Energie, Rapid-Fire-Status, Missionsziele, Punktzahl, Leben und Zonenstatus. Career führt Zone für Zone voran, Old Missions wiederholt abgeschlossene Missionen. oldgame.cz beschreibt einen Turmabschnitt, einen Drohnenabschnitt, verzweigte Strecken und feste Zielquoten.",
+  "strengths":[
+    {"text":"Das Handbuch belegt eine klare HUD-Struktur mit Missionszielen, Lebensanzeige, Zonenstatus und zwei Spielmodi.","source":1},
+    {"text":"Die 20 beworbenen Levels sowie die animierten Zwischensequenzen und unterschiedlichen Actionumgebungen bieten Abwechslung.","source":0},
+    {"text":"Die Retrospektive lobt gezeichnete Animationen, Tempo und abwechslungsreiche Actionsequenzen.","source":3}
+  ],
+  "weaknesses":[
+    {"text":"Die Zielquoten können laut oldgame.cz zum Tod führen und wirken dadurch unfair.","source":3},
+    {"text":"Das lineare Gameplay bietet begrenzte freie Bewegung und kann als oberflächlich empfunden werden.","source":3},
+    {"text":"Waffenarten, Maussteuerung, Bosse, genaue Zielwerte und Schwierigkeitsstufen sind nicht belastbar belegt.","source":1}
+  ],
+  "audience":"Für Interessierte an älteren, einzelspielerorientierten Rail-Shootern mit Science-Fiction-Setting. Wer freie Bewegung oder eine komplexe Waffenvielfalt erwartet, ist mit diesem linearen Spielprinzip möglicherweise weniger zufrieden.",
+  "sources":[
+    {
+      "title":"Wetlands",
+      "url":"https://www.gog.com/en/game/wetlands",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.gog.com/en/game/wetlands",
+      "attribution":"GOG",
+      "changes":"Story, Release, 20 Levels, Einzelspieler, DOSBox-Ausgabe und Neuauflage kontrolliert."
+    },
+    {
+      "title":"Wetlands - Manual",
+      "url":"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1367160/manuals/Wetlands_Manual.pdf?t=1693592635",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://store.steampowered.com/app/1367160/Wetlands/",
+      "attribution":"Ziggurat / Steam",
+      "changes":"DOS-Dokumentcode, Joysticksteuerung, HUD, Career und Old Missions aus dem Steam-verlinkten Handbuch zusammengefasst."
+    },
+    {
+      "title":"Wetlands",
+      "url":"https://www.gamespot.com/games/wetlands/",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.gamespot.com/games/wetlands/",
+      "attribution":"GameSpot",
+      "changes":"Release-Datum und Genre-/Plattformkatalogdaten kontrolliert."
+    },
+    {
+      "title":"Wetlands - Action (1995)",
+      "url":"https://www.oldgame.cz/en/wetlands",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://www.oldgame.cz/en/wetlands",
+      "attribution":"oldgame.cz",
+      "changes":"DOS-Fassung, Setting, 20 Levels, Rail-Shooter-Mechanik und Kritik zusammengefasst."
+    },
+    {
+      "title":"Wetlands",
+      "url":"https://store.steampowered.com/app/1367160/Wetlands/",
+      "language":"Englisch",
+      "license":"Keine freie Textlizenz festgestellt",
+      "licenseUrl":"https://store.steampowered.com/app/1367160/Wetlands/",
+      "attribution":"Ziggurat / Steam",
+      "changes":"DOSBox-Ausgabe, 20 Levels, Einzelspieler und aktuelle Anbieterangaben kontrolliert."
+    },
+    {
+      "title":"Wetlands (video game)",
+      "url":"https://en.wikipedia.org/wiki/Wetlands_(video_game)",
+      "language":"Englisch",
+      "license":"CC BY-SA 4.0",
+      "licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution":"Wikipedia-Mitwirkende",
+      "changes":"Identität und Plattformbezug abgeglichen; keine alleinige Tatsachenbasis."
+    }
+  ]
+}
