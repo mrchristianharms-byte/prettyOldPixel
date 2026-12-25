@@ -1,0 +1,16 @@
+{
+  "gameId":"whale-s-voyage-ms-dos",
+  "overview":"Whale’s Voyage verbindet Science-Fiction-Rollenspiel, Weltraumhandel und klassische Dungeon-Erkundung. Eine vierköpfige Besatzung versucht, ein heruntergekommenes Raumschiff wieder flottzumachen und sich in einem fremden Sonnensystem durchzuschlagen.",
+  "facts":["Genre: Science-Fiction-Rollenspiel mit Handel und Adventure-Elementen.","Plattformen: Amiga, MS-DOS und Amiga CD32.","Gespielte DOS-Diskettenfassung: 1993.","Entwickler: Neo Software.","Publisher: Flair Software; Pro One Software für USA.","USK und genaue Releases pro Fassung sind offen."],
+  "story":"Die Handlung spielt im späten 24. Jahrhundert. Das Team erwirbt das heruntergekommene Raumschiff SS Whale und strandet mit begrenztem Treibstoff im Orbit des Planeten Castra.",
+  "gameplay":"Die Charaktererstellung wählt Eltern, Ausbildung und Fähigkeiten. Die Erkundung erfolgt aus einer dreidimensional wirkenden Ego-Perspektive, Handel und Gespräche wechseln sich mit Kämpfen und Rätseln ab.",
+  "strengths":[{"text":"Die originelle Charaktererstellung, die Verbindung aus Rollenspiel, Handel und Weltraumkampf sowie die Science-Fiction-Welt bieten ungewöhnliche Ansätze.","source":0}],
+  "weaknesses":[{"text":"Die Bedienoberfläche, Handelswirtschaft und Balance sind unausgewogen; Rätsel, Wiederholungen und Fortschrittsauslöser sorgen für Frustration.","source":0},{"text":"Ein CD32-Test kritisiert die mangelhafte Anpassung an das Gamepad.","source":2}],
+  "audience":"Für Liebhaber ungewöhnlicher Science-Fiction-Rollenspiele, die experimentieren und sich mit älteren Bedienkonzepten auseinandersetzen möchten.",
+  "sources":[
+    {"title":"Game 517: Whale's Voyage (1993)","url":"https://crpgaddict.blogspot.com/2024/06/game-517-whales-voyage-1993.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://crpgaddict.blogspot.com/2024/06/game-517-whales-voyage-1993.html","attribution":"Chester Boling / CRPG Addict","changes":"DOS-Diskettenfassung, Story und Charaktererstellung geprüft."},
+    {"title":"Whale's Voyage: Won!","url":"https://crpgaddict.blogspot.com/2024/07/whales-voyage-won-with-summary-and.html","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://crpgaddict.blogspot.com/2024/07/whales-voyage-won-with-summary-and.html","attribution":"Chester Boling / CRPG Addict","changes":"22-Stunden-DOS-Durchlauf, Schwierigkeit, Handel, UI, Rätsel und Balance zusammengefasst."},
+    {"title":"Test de Whale's Voyage CD32","url":"http://obligement.free.fr/articles/whalesvoyage_cd32.php","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"http://obligement.free.fr/articles/whalesvoyage_cd32.php","attribution":"Joystick / Obligement","changes":"CD32-Spielerfahrung, Gamepadkritik und Wertung 6/10 geprüft."},
+    {"title":"Whale's Voyage review from Amiga Power 33","url":"https://amr.abime.net/review_1462","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://amr.abime.net/review_1462","attribution":"Stuart Campbell / Amiga Power","changes":"CD32-Fassung, Ausgabe, Seiten und Wertung 55 Prozent bibliografisch geprüft."}
+  ]
+}

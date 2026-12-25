@@ -1,46 +1,16 @@
 {
-  "gameId": "wetlands-ms-dos",
-  "overview": "Wetlands ist ein 1995 erschienenes Science-Fiction-Rail-Shooter-Spiel von Hypnotix und New World Computing. Als Söldner John Cole jagt man in 20 Leveln den Terroristenführer Phillip Nahj.",
-  "facts": ["Genre: Science-Fiction-Rail-Shooter.","Plattform: MS-DOS.","Entwickler: Hypnotix; Publisher: New World Computing.","Erscheinungsjahr: 1995.","Einzelspieler.","20 Level und geschätzte 3,5 bis 4 Stunden Spielzeit laut GOG-Anzeige."],
-  "story": "Im Jahr 2495 fällt nach einem fehlgeschlagenen Atomtest beständiger Regen. Menschen leben in Unterwasserstädten und bekämpfen die Terrorgruppe Volarins unter Phillip Nahj.",
-  "gameplay": "Die Bewegung übernimmt weitgehend der Computer; der Spieler zielt und schießt mit Maus oder Joystick. Kämpfe finden im Weltraum, unter Wasser und zu Fuß statt.",
-  "audience": "Für Archiv-Sammler und Fans früher Rail-Shooter. Eine belastbare Vergleichs- oder Zielgruppeneinschätzung fehlt.",
-  "sources": [
-    {
-      "title": "ScummVM: Wetlands",
-      "url": "https://www.scummvm.org/news/20220506/",
-      "language": "Englisch",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "ScummVM",
-      "changes": "Story, 20 Level, Plattform und Projektreife zusammengefasst."
-    },
-    {
-      "title": "GOG: Wetlands",
-      "url": "https://www.gog.com/game/wetlands",
-      "language": "Englisch",
-      "license": "Keine freie Textlizenz festgestellt",
-      "licenseUrl": "https://www.gog.com/game/wetlands",
-      "attribution": "GOG",
-      "changes": "Händlerbeschreibung und geschätzte Spielzeit kontrolliert."
-    },
-    {
-      "title": "English Wikipedia: Wetlands",
-      "url": "https://en.wikipedia.org/wiki/Wetlands_(video_game)",
-      "language": "Englisch",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "Wikipedia-Mitwirkende",
-      "changes": "Identität, DOS-Fassung und Grundstruktur kontrolliert; keine Veröffentlichung freigegeben."
-    },
-    {
-      "title": "owiki: Wetlands",
-      "url": "https://owiki.org/wiki/Wetlands_(video_game)",
-      "language": "Englisch",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "attribution": "owiki-Mitwirkende",
-      "changes": "Zusätzlicher Plattform-/Identitätsabgleich; keine unabhängige Rezension."
-    }
+  "gameId":"wetlands-ms-dos",
+  "overview":"Wetlands ist ein ungewöhnlicher Rail-Shooter aus dem Jahr 1995, der schnelle Schießsequenzen mit animierten Zwischenszenen verbindet. In einer überfluteten Zukunftswelt jagt ein Söldner einen entflohenen Wissenschaftler.",
+  "facts":["Genre: Rail-Shooter.","Plattform: MS-DOS.","Entwickler: Hypnotix.","Publisher: New World Computing.","Release: 1995, genaues regionales Datum offen.","Einzelspieler.","USK unbekannt; Spielzeit bleibt ein individueller Durchlauf."],
+  "story":"Im Jahr 2495 ist die Erde durch einen fehlgeschlagenen Atomtest stark verändert. Menschen leben in Unterwasserstädten und kämpfen mit politischer und krimineller Instabilität. Der Söldner John Cole soll den Wissenschaftler Phillip Nahj aufspüren.",
+  "gameplay":"Wetlands folgt überwiegend dem Rail-Shooter-Prinzip. Der Weg ist vorgegeben, während Spieler Gegner anvisieren und ausschalten. Die 20 Levels bieten gelegentlich alternative Wege und besondere Sequenzen.",
+  "strengths":[{"text":"Eigenständige Comic-Optik, animierte Zwischenszenen und eine ungewöhnliche Science-Fiction-Welt werden hervorgehoben.","source":0}],
+  "weaknesses":[{"text":"Das lineare Gameplay bietet begrenzte Bewegung, harte Trefferquoten und weniger Tiefe als frei steuerbare Shooter.","source":0}],
+  "audience":"Für Fans früher CD-ROM-Spiele, animierter Science-Fiction und klassischer Rail-Shooter. Waffen, Maus-/Joystick-Steuerung und Bossmechaniken bleiben vor Veröffentlichung weiter zu prüfen.",
+  "sources":[
+    {"title":"Wetlands – Action (1995)","url":"https://www.oldgame.cz/en/wetlands","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.oldgame.cz/en/wetlands","attribution":"oldgame.cz","changes":"DOS-Fassung, Setting, 20 Levels, Rail-Shooter-Mechanik und Kritik zusammengefasst."},
+    {"title":"Wetlands, Presseindex","url":"https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1366&fic=medias","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=1366&fic=medias","attribution":"Abandonware France","changes":"Metadaten und Fundstellen zeitgenössischer Tests geprüft."},
+    {"title":"Wetlands PC Playthrough","url":"https://www.youtube.com/watch?v=spuo_XSIFGQ","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.youtube.com/watch?v=spuo_XSIFGQ","attribution":"NintendoComplete","changes":"Ein dokumentierter Durchlauf von rund 95 Minuten auf mittlerem Schwierigkeitsgrad geprüft."},
+    {"title":"Wetlands details","url":"https://www.metacritic.com/game/wetlands/details/","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.metacritic.com/game/wetlands/details/","attribution":"Metacritic","changes":"Handlungselemente als eingeschränkt belastbare Händlerbeschreibung geprüft."}
   ]
 }

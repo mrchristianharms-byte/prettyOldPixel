@@ -1,0 +1,15 @@
+{
+  "gameId":"sherman-m4-ms-dos",
+  "overview":"Sherman M4 versetzt Spieler an das Steuer amerikanischer Panzer im Zweiten Weltkrieg. Drei Kampagnen führen durch Nordafrika, die Normandie und die Ardennen. Statt ausschließlich selbst zu schießen, kommandiert man mehrere Fahrzeuge.",
+  "facts":["Genre: Panzer-Action-Simulation.","Plattform: MS-DOS.","Entwickler und Publisher: Loriciel.","Release: 1989, genauer DOS-Termin offen.","Einzelspieler; Mehrspielermodus nicht belastbar belegt.","USK und Spielzeit sind unbekannt."],
+  "story":"Das Spiel behandelt drei Schauplätze des Zweiten Weltkriegs: Nordafrika, die Normandie nach der Landung 1944 und die Ardennenoffensive. Eine durchgehende Geschichte mit ausgearbeiteten Figuren steht nicht im Mittelpunkt.",
+  "gameplay":"Spieler kontrollieren einen Verband von bis zu vier Sherman-Panzern. Ein Fahrzeug wird direkt gesteuert, die anderen Einheiten erhalten Befehle. Die gefüllten 3D-Polygone bieten Innenansichten und Außenperspektiven.",
+  "strengths":[{"text":"Für seine Entstehungszeit bietet die gefüllte 3D-Grafik, die Steuerung mehrerer Panzer und drei unterschiedliche Kampagnen einen direkten Zugang.","source":0},{"text":"Der zeitgenössische Amiga-Test lobt die Kampagnenstruktur und nennt Einstellungen zur Versorgung und zum Realismus.","source":2}],
+  "weaknesses":[{"text":"Die Simulation bietet weniger Tiefe als M1 Tank Platoon und vereinfacht die Besatzungsverwaltung.","source":0},{"text":"Abandonware France kritisiert begrenzte Landschaftsvielfalt und nur bedingt authentische Schauplätze.","source":0}],
+  "audience":"Für Retro-Fans, die frühe 3D-Panzersimulationen kennenlernen möchten. Anspruchsvolle Simulationsfans sollten den vereinfachten Mechaniken Rechnung tragen.",
+  "sources":[
+    {"title":"Sherman M4","url":"https://www.abandonware-france.org/ltf_abandon//ltf_jeu.php?id=453","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.abandonware-france.org/ltf_abandon//ltf_jeu.php?id=453","attribution":"Abandonware France","changes":"Kampagnen, Sichtmodi, Panzerkontrolle und Bewertung zusammengefasst."},
+    {"title":"Sherman M4","url":"https://www.homeoftheunderdogs.net/game.php?id=1695","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.homeoftheunderdogs.net/game.php?id=1695","attribution":"Home of the Underdogs","changes":"DOS-Jahr, vier Panzer und Vergleich mit M1 Tank Platoon geprüft."},
+    {"title":"Test de Sherman M4","url":"http://obligement.free.fr/articles/shermanm4.php","language":"Französisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"http://obligement.free.fr/articles/shermanm4.php","attribution":"Stéphane Lavoisard / Génération 4","changes":"Zeitgenössischer Amiga-Test mit Kampagnen und Einstellungen geprüft."}
+  ]
+}

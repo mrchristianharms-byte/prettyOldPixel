@@ -1,0 +1,15 @@
+{
+  "gameId":"the-complete-carriers-at-war-fleet-carrier-operations-in-world-war-ii-ms-dos",
+  "overview":"The Complete Carriers at War vereint mehrere anspruchsvolle Strategiespiele über den Seekrieg des Zweiten Weltkriegs. Statt einzelne Flugzeuge zu steuern, übernimmt man Verantwortung für Flotten, Flugzeugträger und Luftoperationen.",
+  "facts":["Genre: Historisches Marine-Wargame.","Plattform: MS-DOS.","Entwickler und Publisher: Strategic Studies Group.","Erscheinungsjahr: 1996.","Einzelspieler gegen KI; Hotseat nur in Community-Datenbank gelistet.","USK und konkrete Spielzeit sind unbekannt."],
+  "story":"Die Sammlung behandelt große Luft- und Seeschlachten des Zweiten Weltkriegs. Historische und hypothetische Gefechtssituationen werden nachgestellt, insbesondere in Pazifik und europäischen Kriegsschauplätzen.",
+  "gameplay":"Spieler geben Schiffen Bewegungsbefehle, organisieren Flugzeugträger und planen Angriffe. Flugzeuge werden vorbereitet, Jagdschutz eingeteilt und Aufklärungsmissionen organisiert. Das System wertet Luftangriffe und direkte Gefechte aus.",
+  "strengths":[{"text":"Die Sammlung bietet umfangreiche historische Szenarien, detaillierte Modellierung von Schiffen und Flugzeugen sowie einen zusätzlichen Szenarioeditor.","source":0},{"text":"Das Construction Kit ermöglicht laut zeitgenössischer Besprechung Szenario- und KI-Entwicklung ohne Programmierung.","source":2}],
+  "weaknesses":[{"text":"Die hohe Einstiegshürde, komplexe Zusammenhänge und der starke Planungsfokus können abschrecken.","source":0},{"text":"Bestimmte Gefechtsdarstellungen wirken abstrakt und weniger direkt als in actionorientierten Spielen.","source":0}],
+  "audience":"Für erfahrene Strategiespieler mit Interesse an historischer Seekriegsführung und eigenen Szenarien.",
+  "sources":[
+    {"title":"The Complete Carriers At War","url":"https://www.oldgamesitalia.net/recensioni/complete-carriers-war","language":"Italienisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://www.oldgamesitalia.net/recensioni/complete-carriers-war","attribution":"gters / OldGamesItalia","changes":"Unabhängige Rezension der vollständigen DOS-Sammlung mit Mechanik und Editor."},
+    {"title":"The Complete Carriers at War","url":"https://boardgamegeek.com/videogamecompilation/81219/the-complete-carriers-at-war","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://boardgamegeek.com/videogamecompilation/81219/the-complete-carriers-at-war","attribution":"BoardGameGeek Community","changes":"DOS, 1996, Bestandteile, Szenarien und Zusatzmaterial bibliografisch geprüft."},
+    {"title":"Carriers at War Construction Kit review","url":"https://grognard.com/reviews/caw-ckit.txt","language":"Englisch","license":"Keine freie Textlizenz festgestellt","licenseUrl":"https://grognard.com/reviews/caw-ckit.txt","attribution":"Mike Markowitz","changes":"Construction Kit, Editor, Szenarioentwicklung und technische Anforderungen geprüft."}
+  ]
+}
