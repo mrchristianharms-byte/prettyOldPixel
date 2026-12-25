@@ -93,6 +93,7 @@ Die Links im [ADR-Index](doc/adr/README.md) führen zu allen Entscheidungen.
 - **Belege statt Erfindungen:** Originaltitel und Beschreibungen erhalten.
   Unbekannte Metadaten bleiben unbekannt; Playlistnamen, Modellkonfidenz
   oder ähnliche Titel sind keine automatische redaktionelle Freigabe.
+  Archive.org nicht als Quelle oder Beleg verwenden.
   Spielemetadaten folgen der Dump-Pipeline und den ausdrücklich dokumentierten
   Ausnahmen. `confirmedSingle`, die zeitlich begrenzte Ausnahme für neue
   Reihen und unabhängige re.consider-Seiten nach ADR 0015 berücksichtigen.
