@@ -109,6 +109,31 @@ test("zeigt geprüfte Hintergrundtexte mit Quellen in HTML und Markdown, nicht i
     /Hintergrundinformationen zum Spiel/u);
 });
 
+test("zeigt die integrierten Quellen der neuen Spielbeschreibungen auf HTML- und Markdown-Seiten", async () => {
+  const model = await loadContentData(new URL("../../cache/", import.meta.url).pathname);
+  const config = createSiteConfig();
+  const pages = renderSite(model, config, "assets/test.css");
+  for (const gameId of [
+    "mortal-coil-adrenalin-intelligence",
+    "sherman-m4-ms-dos",
+    "whale-s-voyage-ms-dos",
+    "the-complete-carriers-at-war-fleet-carrier-operations-in-world-war-ii-ms-dos",
+  ]) {
+    const game = model.games.find((entry) => entry.id === gameId);
+    assert.ok(game?.backgroundDescription?.sources.length, gameId);
+    const page = pages.get(`${game.route}index.html`);
+    assert.match(page.html, /Hintergrundinformationen zum Spiel/u);
+    assert.match(page.html, /Quellen und Lizenz/u);
+    const markdown = renderMarkdown(page, config);
+    for (const source of game.backgroundDescription.sources) {
+      assert.ok(page.html.includes(source.url), `${gameId}: ${source.url}`);
+      assert.ok(page.html.includes(escapeHtml(source.title)), `${gameId}: ${source.title}`);
+      assert.ok(markdown.includes(source.url), `${gameId}: Markdown ${source.url}`);
+      assert.ok(markdown.includes(source.title), `${gameId}: Markdown ${source.title}`);
+    }
+  }
+});
+
 test("zeigt alle Spiele in einer zusätzlichen Tabelle nach erstem Videojahr und Titel", () => {
   const input = fixture(8);
   const dates = [
