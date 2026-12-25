@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-23T23:44:25.151Z",
-  "lastModified": "2026-12-23T23:44:25.151Z",
+  "fetchedAt": "2026-12-25T23:26:36.399Z",
+  "lastModified": "2026-12-25T23:26:36.399Z",
   "complete": true,
   "playlists": [
     {
@@ -231,7 +231,7 @@
         }
       ],
       "lastModified": "2026-12-23T23:44:25.151Z",
-      "checkedAt": "2026-12-23T23:44:25.151Z"
+      "checkedAt": "2026-12-25T23:26:36.399Z"
     },
     {
       "id": "PLKPrSm4Rptws",
@@ -9691,7 +9691,7 @@
       "title": "Specials",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLZW5k3rtbudqnW_WFbAu7gI9ws0EUVr0y",
-      "videoCount": 28,
+      "videoCount": 29,
       "videos": [
         {
           "position": 1,
@@ -9860,10 +9860,16 @@
           "videoId": "0EdCyMFCqwk",
           "title": "Weihnachts-Special 2026 mit Derk",
           "availability": "listed"
+        },
+        {
+          "position": 29,
+          "videoId": "MCCNQZsBGjA",
+          "title": "Wichteln 2026 - Teil 1",
+          "availability": "listed"
         }
       ],
-      "lastModified": "2026-12-22T01:28:32.057Z",
-      "checkedAt": "2026-12-23T23:44:25.151Z"
+      "lastModified": "2026-12-25T23:26:36.399Z",
+      "checkedAt": "2026-12-25T23:26:36.399Z"
     },
     {
       "id": "PLZW5k3rtbudqO_f5CFzzo22qgjkc3aE8C",

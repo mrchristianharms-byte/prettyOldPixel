@@ -5,11 +5,21 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "lastModified": "2026-12-23T18:00:21Z",
-  "fetchedAt": "2026-12-24T23:28:41.030Z",
+  "lastModified": "2026-12-25T18:00:11Z",
+  "fetchedAt": "2026-12-25T23:26:36.216Z",
   "complete": true,
   "viewsLastFullSyncAt": "2026-12-22T20:59:44.964Z",
   "videos": [
+    {
+      "id": "MCCNQZsBGjA",
+      "title": "Wichteln 2026 - Teil 1",
+      "description": "Eine schöne Weihnachtstradition bei den Pretty Old Pixel. Selmar und Alexander wichteln sich jeweils ein Spiel, das der andere noch nicht kennt. Diesmal wichtelt Selmar Alexander das Spiel Starglider. Viel Spaß beim Anschauen!\n\nJeden Dienstag und Freitag ab 20 Uhr auf Twitch.tv/PrettyOldPixel",
+      "duration": "PT36M49S",
+      "durationSeconds": 2209,
+      "publishedAt": "2026-12-25T18:00:11Z",
+      "viewCount": 90,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
+    },
     {
       "id": "oPGrMheNvvg",
       "title": "Ultima Underworld II [re.play - #7] Gobliiins [German]",
@@ -17,8 +27,8 @@
       "duration": "PT44M27S",
       "durationSeconds": 2667,
       "publishedAt": "2026-12-23T18:00:21Z",
-      "viewCount": 129,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 159,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "0EdCyMFCqwk",
@@ -27,8 +37,8 @@
       "duration": "PT24M23S",
       "durationSeconds": 1463,
       "publishedAt": "2026-12-21T18:00:18Z",
-      "viewCount": 265,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 287,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "bREmAonnRsk",
@@ -37,8 +47,8 @@
       "duration": "PT2H11M20S",
       "durationSeconds": 7880,
       "publishedAt": "2026-12-20T18:00:19Z",
-      "viewCount": 276,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 285,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "vqCq_g62cok",
@@ -47,8 +57,8 @@
       "duration": "PT1H35M38S",
       "durationSeconds": 5738,
       "publishedAt": "2026-12-18T18:00:28Z",
-      "viewCount": 698,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 708,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "iKZjv0YByiQ",
@@ -57,8 +67,8 @@
       "duration": "PT30M56S",
       "durationSeconds": 1856,
       "publishedAt": "2026-12-17T18:00:28Z",
-      "viewCount": 239,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 242,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "yMJKlcjQAbA",
@@ -67,8 +77,8 @@
       "duration": "PT41M1S",
       "durationSeconds": 2461,
       "publishedAt": "2026-12-16T18:05:47Z",
-      "viewCount": 205,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 206,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "yP_M8yIUDJM",
@@ -77,8 +87,8 @@
       "duration": "PT2H28M20S",
       "durationSeconds": 8900,
       "publishedAt": "2026-12-13T18:00:06Z",
-      "viewCount": 375,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 376,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "wHnjtuDdeb4",
@@ -88,7 +98,7 @@
       "durationSeconds": 1593,
       "publishedAt": "2026-12-11T18:00:25Z",
       "viewCount": 456,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "MCZ_MjCYESg",
@@ -98,7 +108,7 @@
       "durationSeconds": 2145,
       "publishedAt": "2026-12-09T18:00:38Z",
       "viewCount": 297,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "QgB7IxEuP6I",
@@ -107,8 +117,8 @@
       "duration": "PT41M5S",
       "durationSeconds": 2465,
       "publishedAt": "2026-12-08T18:00:03Z",
-      "viewCount": 535,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 536,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "5xqX_OdFBaE",
@@ -118,7 +128,7 @@
       "durationSeconds": 9036,
       "publishedAt": "2026-12-06T19:45:26Z",
       "viewCount": 338,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "n12rGhqh6jI",
@@ -127,8 +137,8 @@
       "duration": "PT33M1S",
       "durationSeconds": 1981,
       "publishedAt": "2026-12-04T18:00:06Z",
-      "viewCount": 286,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 287,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "_lEJad4DyzQ",
@@ -138,7 +148,7 @@
       "durationSeconds": 2040,
       "publishedAt": "2026-12-03T18:00:04Z",
       "viewCount": 343,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "M2JmqzdYmrQ",
@@ -148,7 +158,7 @@
       "durationSeconds": 2596,
       "publishedAt": "2026-12-02T18:00:01Z",
       "viewCount": 240,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "huwU_-ndP-A",
@@ -157,8 +167,8 @@
       "duration": "PT44M52S",
       "durationSeconds": 2692,
       "publishedAt": "2026-12-01T18:00:25Z",
-      "viewCount": 666,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 668,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "WR7kPTTuURM",
@@ -167,8 +177,8 @@
       "duration": "PT2H5M10S",
       "durationSeconds": 7510,
       "publishedAt": "2026-11-29T18:00:29Z",
-      "viewCount": 402,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 404,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "vHcgJGRhNt8",
@@ -178,7 +188,7 @@
       "durationSeconds": 2498,
       "publishedAt": "2026-11-24T18:00:36Z",
       "viewCount": 387,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "_zs5BPTKbKI",
@@ -187,8 +197,8 @@
       "duration": "PT2H13M55S",
       "durationSeconds": 8035,
       "publishedAt": "2026-11-22T18:00:11Z",
-      "viewCount": 518,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 519,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "69m9aSeJAu0",
@@ -197,8 +207,8 @@
       "duration": "PT11M13S",
       "durationSeconds": 673,
       "publishedAt": "2026-11-20T18:00:09Z",
-      "viewCount": 410,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 411,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "Z_UKTajsvvQ",
@@ -207,8 +217,8 @@
       "duration": "PT28M46S",
       "durationSeconds": 1726,
       "publishedAt": "2026-11-19T18:00:32Z",
-      "viewCount": 374,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 375,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "9WAwhlY584U",
@@ -218,7 +228,7 @@
       "durationSeconds": 4166,
       "publishedAt": "2026-11-18T18:30:15Z",
       "viewCount": 375,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "I9nWUuwS76I",
@@ -227,8 +237,8 @@
       "duration": "PT38M50S",
       "durationSeconds": 2330,
       "publishedAt": "2026-11-15T18:00:23Z",
-      "viewCount": 369,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 370,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "UOAZQWDd_XE",
@@ -237,8 +247,8 @@
       "duration": "PT28M58S",
       "durationSeconds": 1738,
       "publishedAt": "2026-11-13T18:00:26Z",
-      "viewCount": 359,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 360,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "y6A6QEB36Gw",
@@ -248,7 +258,7 @@
       "durationSeconds": 2021,
       "publishedAt": "2026-11-12T18:00:35Z",
       "viewCount": 508,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "7lSMVfCtNr4",
@@ -258,7 +268,7 @@
       "durationSeconds": 1606,
       "publishedAt": "2026-11-11T18:00:38Z",
       "viewCount": 253,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "cTlLvbz7n0s",
@@ -267,8 +277,8 @@
       "duration": "PT2H18M55S",
       "durationSeconds": 8335,
       "publishedAt": "2026-11-10T18:00:22Z",
-      "viewCount": 396,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 399,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "I7IQ5KtWxPw",
@@ -278,7 +288,7 @@
       "durationSeconds": 8991,
       "publishedAt": "2026-11-08T18:00:23Z",
       "viewCount": 767,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "j-H4uGAZ5Q0",
@@ -288,7 +298,7 @@
       "durationSeconds": 1912,
       "publishedAt": "2026-11-06T18:00:38Z",
       "viewCount": 288,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "X_oKNsvMVqg",
@@ -297,8 +307,8 @@
       "duration": "PT19M9S",
       "durationSeconds": 1149,
       "publishedAt": "2026-11-05T18:00:37Z",
-      "viewCount": 592,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 594,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "eqlwk2CCocE",
@@ -308,7 +318,7 @@
       "durationSeconds": 1667,
       "publishedAt": "2026-11-04T18:00:25Z",
       "viewCount": 264,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "y99Akilq6pw",
@@ -317,8 +327,8 @@
       "duration": "PT55M44S",
       "durationSeconds": 3344,
       "publishedAt": "2026-11-03T18:00:35Z",
-      "viewCount": 523,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 524,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "ayKvCb3xjtk",
@@ -328,7 +338,7 @@
       "durationSeconds": 9373,
       "publishedAt": "2026-11-01T18:00:30Z",
       "viewCount": 782,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "4Dob5L4cyhI",
@@ -337,8 +347,8 @@
       "duration": "PT3H9M7S",
       "durationSeconds": 11347,
       "publishedAt": "2026-10-31T18:00:20Z",
-      "viewCount": 181,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 182,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "7jSdUMXO_Dk",
@@ -347,8 +357,8 @@
       "duration": "PT1H14M16S",
       "durationSeconds": 4456,
       "publishedAt": "2026-10-29T18:00:14Z",
-      "viewCount": 197,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 198,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "g3qVlBsl_Io",
@@ -358,7 +368,7 @@
       "durationSeconds": 1061,
       "publishedAt": "2026-10-28T18:00:17Z",
       "viewCount": 389,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "iHz_Ese3e-4",
@@ -368,7 +378,7 @@
       "durationSeconds": 2183,
       "publishedAt": "2026-10-27T18:00:02Z",
       "viewCount": 567,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "X8JwO_7Ruco",
@@ -378,7 +388,7 @@
       "durationSeconds": 6851,
       "publishedAt": "2026-10-25T19:00:06Z",
       "viewCount": 475,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "nhRtSLbL-KA",
@@ -388,7 +398,7 @@
       "durationSeconds": 9333,
       "publishedAt": "2026-10-24T17:00:17Z",
       "viewCount": 192,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "-UBGU-GJfzY",
@@ -398,7 +408,7 @@
       "durationSeconds": 2399,
       "publishedAt": "2026-10-22T17:00:20Z",
       "viewCount": 245,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "myeiw2wTPBA",
@@ -408,7 +418,7 @@
       "durationSeconds": 1441,
       "publishedAt": "2026-10-21T17:00:28Z",
       "viewCount": 338,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "PjtS58grwiw",
@@ -417,8 +427,8 @@
       "duration": "PT53M40S",
       "durationSeconds": 3220,
       "publishedAt": "2026-10-20T10:00:06-07:00",
-      "viewCount": 758,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 759,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "63foHISC8ms",
@@ -428,7 +438,7 @@
       "durationSeconds": 9137,
       "publishedAt": "2026-10-18T10:00:20-07:00",
       "viewCount": 616,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "DNL_dv5Qjr0",
@@ -438,7 +448,7 @@
       "durationSeconds": 9891,
       "publishedAt": "2026-10-17T10:00:32-07:00",
       "viewCount": 180,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "wrVPWvnk2BI",
@@ -448,7 +458,7 @@
       "durationSeconds": 2091,
       "publishedAt": "2026-10-16T10:00:21-07:00",
       "viewCount": 351,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "xlO85KC9Eco",
@@ -458,7 +468,7 @@
       "durationSeconds": 3750,
       "publishedAt": "2026-10-14T10:00:03-07:00",
       "viewCount": 531,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "SyTedfpuc1I",
@@ -468,7 +478,7 @@
       "durationSeconds": 1746,
       "publishedAt": "2026-10-13T10:00:24-07:00",
       "viewCount": 344,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "MwXvXWBGq5Q",
@@ -478,7 +488,7 @@
       "durationSeconds": 9254,
       "publishedAt": "2026-10-10T10:00:23-07:00",
       "viewCount": 231,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "bvf27Rs6-lQ",
@@ -487,8 +497,8 @@
       "duration": "PT42M51S",
       "durationSeconds": 2571,
       "publishedAt": "2026-10-09T10:00:37-07:00",
-      "viewCount": 585,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCount": 586,
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "4k91ZCis0Lk",
@@ -498,7 +508,7 @@
       "durationSeconds": 2220,
       "publishedAt": "2026-10-08T10:00:30-07:00",
       "viewCount": 263,
-      "viewCountFetchedAt": "2026-12-24T23:28:41.174Z"
+      "viewCountFetchedAt": "2026-12-25T23:26:37.726Z"
     },
     {
       "id": "mP8zLDx4juc",
