@@ -1,6 +1,6 @@
 # ADR 0018: Hintergrundinformationen auf Spieleseiten
 
-- Status: **In Umsetzung**; alle 159 Spielbeschreibungen sind veröffentlicht.
+- Status: **Umgesetzt**; alle 159 Spielbeschreibungen sind veröffentlicht.
 - Datum: 2026-12-23.
 - Betrifft ADR 0002, 0003, 0006, 0009, 0011 und 0013.
 - Umfang: manuell gepflegte, gegebenenfalls KI-unterstützt erstellte
