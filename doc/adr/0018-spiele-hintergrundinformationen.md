@@ -1612,7 +1612,7 @@ Railroad Tycoon.
 | Spiele-ID | Status | Neue Quellen und Ergebnis |
 |---|---|---|
 | `wario-blast-game-boy` | Erstellt | [The Game Hoard](https://thegamehoard.com/2018/02/13/wario-blast-featuring-bomberman-game-boy/) und [Obsolete Tears](https://www.obsolete-tears.com/wario-blast-nintendo-game-boy-test-1072.html) bestätigen Wario/Bomberman-Modi, Game-Boy-Soloaufbau und fehlenden Mehrspieler. |
-| `wetlands-ms-dos` | Entwurf | oldgame.cz belegt Retrospektive, 20 Levels und einzelne Rail-Shooter-Mechaniken; Waffen, Maus-/Joystick-Steuerung, genaue Schwierigkeitswerte und eine vollständige Gegenrezension fehlen. |
+| `wetlands-ms-dos` | Entwurf | GOG und das DOS-Handbuch belegen 20 Levels, Einzelspieler, das DOS-Dokument, Joystick-Feuern/Rapid-Fire und die Modi Career und Old Missions. oldgame.cz ergänzt die Retrospektive mit Turm-, Drohnen- und Zielquotenabschnitten. Waffenarten, Maussteuerung, Bosse, genaue Zielwerte und eine zweite unabhängige Besprechung fehlen. |
 | `whale-s-voyage-ms-dos` | Erstellt | CRPG Addict belegt die britische DOS-Diskettenfassung, Story, Charaktererstellung, 22-Stunden-Durchlauf und Wertung 3,5/5. CD32- und Amiga-Einschätzungen bleiben getrennt ausgewiesen. |
 | `wing-commander-ms-dos` | Erstellt | [Old PC Gaming](https://oldpcgaming.net/wing-commander-1-review/) und [Der Spiegel](https://www.spiegel.de/netzwelt/games/retro-spiel-wing-commander-im-check-a-900261.html) bestätigen Grafik, Missionen, Atmosphäre und Hardwareanforderungen. |
 | `wing-commander-ii` | Erstellt | [PixelPacas](https://pixelpacas.com/wing-commander-ii-vengeance-of-the-kilrathi-review/) und [Eurogamer](https://www.eurogamer.de/erstkontakt-wing-commander-2) bestätigen Storytiefe, Schiffswechsel und Retro-Steuerung. |
