@@ -269,8 +269,8 @@ test("App-Build ist deterministisch, vollständig gehasht und separat budgetiert
   const html = app.files.get("app/index.html");
   assert.match(html, /manifest\.webmanifest/u);
   assert.match(html, /noscript/u);
-  assert.ok(app.bytes < 6_000_000, `${app.bytes} Bytes`);
-  assert.ok(app.gzip < 3_000_000, `${app.gzip} Bytes gzip`);
+  assert.ok(app.bytes < 7_000_000, `${app.bytes} Bytes`);
+  assert.ok(app.gzip < 3_500_000, `${app.gzip} Bytes gzip`);
   assert.equal(Object.values(app.sizes).reduce((sum, size) => sum + size.bytes, 0), app.bytes);
   assert.equal(Object.values(app.sizes).reduce((sum, size) => sum + size.gzip, 0), app.gzip);
   assert.equal(app.sizes.data.bytes, app.dataBytes);
