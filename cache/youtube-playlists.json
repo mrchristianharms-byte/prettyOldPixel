@@ -5,8 +5,8 @@
     "title": "Pretty Old Pixel",
     "url": "https://www.youtube.com/@PrettyOldPixel"
   },
-  "fetchedAt": "2026-12-25T23:26:36.399Z",
-  "lastModified": "2026-12-25T23:26:36.399Z",
+  "fetchedAt": "2026-12-26T22:48:54.264Z",
+  "lastModified": "2026-12-26T22:48:54.264Z",
   "complete": true,
   "playlists": [
     {
@@ -9691,7 +9691,7 @@
       "title": "Specials",
       "description": "",
       "url": "https://www.youtube.com/playlist?list=PLZW5k3rtbudqnW_WFbAu7gI9ws0EUVr0y",
-      "videoCount": 29,
+      "videoCount": 30,
       "videos": [
         {
           "position": 1,
@@ -9863,13 +9863,19 @@
         },
         {
           "position": 29,
+          "videoId": "e9Gpshz9Joc",
+          "title": "Wichteln 2026 - Teil 2",
+          "availability": "listed"
+        },
+        {
+          "position": 30,
           "videoId": "MCCNQZsBGjA",
           "title": "Wichteln 2026 - Teil 1",
           "availability": "listed"
         }
       ],
-      "lastModified": "2026-12-25T23:26:36.399Z",
-      "checkedAt": "2026-12-25T23:26:36.399Z"
+      "lastModified": "2026-12-26T22:48:54.264Z",
+      "checkedAt": "2026-12-26T22:48:54.264Z"
     },
     {
       "id": "PLZW5k3rtbudqO_f5CFzzo22qgjkc3aE8C",
